@@ -1,0 +1,14 @@
+# Local upstream clones / scratch space
+_awesome_sources/
+_sources/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
