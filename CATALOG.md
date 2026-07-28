@@ -1,530 +1,660 @@
 # Catalog
 
-Generated local navigation catalog for the migrated Hermes/OpenClaw collections in this repository.
+Generated catalog for the semantic `content/` library. Links point to reorganized local files whenever possible.
 
 ## Summary
 
-- Total entries: **1098**
+- Total entries: **1172**
 - agent-template: **199**
 - config: **11**
 - demo: **8**
-- resource: **760**
+- playbook: **19**
+- resource: **815**
 - skill: **19**
 - usecase: **101**
 
 ## Source Coverage
 
-| Source | Local Copy | Entries | Upstream Snapshot | License |
-|---|---|---:|---|---|
-| [Awesome Hermes Agent Use Cases](https://github.com/aliaihub/awesome-hermes-usecases) | [collections/awesome-hermes-usecases](collections/awesome-hermes-usecases/) | 72 | `8f5b79e5d161` | MIT |
-| [Awesome OpenClaw Use Cases ZH](https://github.com/AlexAnys/awesome-openclaw-usecases-zh) | [collections/awesome-openclaw-usecases-zh](collections/awesome-openclaw-usecases-zh/) | 61 | `bf9a8beb7211` | MIT |
-| [Awesome OpenClaw Agents](https://github.com/mergisi/awesome-openclaw-agents) | [collections/awesome-openclaw-agents](collections/awesome-openclaw-agents/) | 513 | `05820c51125e` | MIT |
-| [Awesome Hermes Agent](https://github.com/0xNyk/awesome-hermes-agent) | [collections/awesome-hermes-agent](collections/awesome-hermes-agent/) | 452 | `27389ad544f9` | CC BY 4.0 |
+| Source | Entries | Snapshot | License |
+|---|---:|---|---|
+| [Awesome Hermes Agent Use Cases](https://github.com/aliaihub/awesome-hermes-usecases) | 80 | `8f5b79e5d161` | MIT |
+| [Awesome OpenClaw Use Cases ZH](https://github.com/AlexAnys/awesome-openclaw-usecases-zh) | 62 | `bf9a8beb7211` | MIT |
+| [Awesome OpenClaw Agents](https://github.com/mergisi/awesome-openclaw-agents) | 576 | `05820c51125e` | MIT |
+| [Awesome Hermes Agent](https://github.com/0xNyk/awesome-hermes-agent) | 454 | `27389ad544f9` | CC BY 4.0 |
 
 <a id="usecase"></a>
 
 ## Use Cases
 
-### Awesome Hermes Agent Use Cases — usecases
+### hermes-agent — Awesome Hermes Agent Use Cases
 
-- [Android Device Control](collections/awesome-hermes-usecases/usecases/android-device-control.md) — **Class:** Ecosystem integration · **Confidence:** Medium-High · **Demo status:** Community repo
-- [Autonomous Penetration Testing with Kali](collections/awesome-hermes-usecases/usecases/autonomous-penetration-testing.md) — **Class:** Security skill · **Confidence:** High · **Demo status:** Public skill repository with simulated demo
-- [Autonovel — House of Bells](collections/awesome-hermes-usecases/usecases/autonovel-house-of-bells.md) — **Class:** Official production · **Confidence:** High · **Demo status:** Full pipeline repo
-- [Browser & Admin UIs](collections/awesome-hermes-usecases/usecases/browser-admin-uis.md) — **Class:** Ecosystem integration · **Confidence:** Medium · **Demo status:** Multiple UIs, uneven maturity
-- [China-Region LLM Endpoints (Kimi/Moonshot, MiniMax, z.ai/GLM)](collections/awesome-hermes-usecases/usecases/china-region-llm-endpoints.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Config patterns
-- [Creative: Screen Recording → Tutorial Video](collections/awesome-hermes-usecases/usecases/creative-screen-recording-video.md) — **Class:** Community showcase · **Confidence:** High · **Demo status:** Verified workflow
-- [Daily Briefing Bot](collections/awesome-hermes-usecases/usecases/daily-briefing-bot.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Runnable
-- [Dev: Local Model Quantization with TurboQuant](collections/awesome-hermes-usecases/usecases/dev-local-model-quantization.md) — **Class:** Community showcase · **Confidence:** High · **Demo status:** Verified workflow
-- [Dynamic Skill Dojo](collections/awesome-hermes-usecases/usecases/dynamic-skill-dojo.md) — **Class:** Self-improvement workflow · **Confidence:** High · **Demo status:** Public Hermes skill repository
-- [Enterprise Cloud Deployment (Bedrock / Azure AI Foundry / NVIDIA Build)](collections/awesome-hermes-usecases/usecases/enterprise-cloud-deployment.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Config patterns
-- [Enterprise Messaging (Feishu / WeCom)](collections/awesome-hermes-usecases/usecases/enterprise-messaging-feishu-wecom.md) — **Class:** Independent deployment · **Confidence:** High · **Demo status:** Case study
-- [ERPClaw: Plain-English ERP and Accounting](collections/awesome-hermes-usecases/usecases/erpclaw-plain-english-erp.md) — **Class:** Ecosystem integration
-- [Function-Calling Patterns (Hermes-Function-Calling)](collections/awesome-hermes-usecases/usecases/function-calling-patterns.md) — **Class:** Official companion · **Confidence:** High · **Demo status:** Companion repo
-- [GitHub PR Review (cron)](collections/awesome-hermes-usecases/usecases/github-pr-review-cron.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Docs + runbook
-- [GitHub PR Review (webhook)](collections/awesome-hermes-usecases/usecases/github-pr-review-webhook.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Docs + runbook
-- [Headless Daemon Server](collections/awesome-hermes-usecases/usecases/headless-daemon-server.md) — **Class:** Deployment pattern · **Confidence:** High · **Demo status:** Public deployment guide
-- [Hermes + Browser Harness on Hostinger VPS](collections/awesome-hermes-usecases/usecases/hermes-browser-harness-hostinger.md) — **Class:** Independent first-person deployment · **Confidence:** High · **Demo status:** Public gist, 54★ at writing
-- [Hermes iOS Native Engine](collections/awesome-hermes-usecases/usecases/hermes-ios-native-engine.md) — **Class:** Mobile companion · **Confidence:** High · **Demo status:** Public community project
-- [Hermes Kanban: Multi-Agent Swarm from Slack](collections/awesome-hermes-usecases/usecases/kanban-multi-agent-swarm.md) — **Class:** First-party feature · **Confidence:** High · **Demo status:** First-party docs + tutorial
-- [Hermes Labyrinth Observability](collections/awesome-hermes-usecases/usecases/hermes-labyrinth-observability.md) — **Class:** Observability plugin · **Confidence:** High · **Demo status:** Public dashboard plugin and live demo
-- [Hermes on Fly.io](collections/awesome-hermes-usecases/usecases/hermes-on-flyio.md) — **Class:** Ecosystem integration · **Confidence:** High · **Demo status:** Official Fly-apps repo
-- [Hermes VS Code Workspace Stream](collections/awesome-hermes-usecases/usecases/hermes-vscode-workspace-stream.md) — **Class:** Community IDE integration · **Confidence:** High · **Demo status:** Public extension repository
-- [Home Assistant Control](collections/awesome-hermes-usecases/usecases/home-assistant-control.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Docs + runbook
-- [Inbox → Slack Daily Digest](collections/awesome-hermes-usecases/usecases/inbox-slack-daily-digest.md) — **Class:** First-party pattern · **Confidence:** High · **Demo status:** Documented cron recipe
-- [Infrastructure: Local Model Auto-Detection](collections/awesome-hermes-usecases/usecases/local-model-auto-detection.md) — **Class:** Community showcase · **Confidence:** High · **Demo status:** Verified workflow
-- [Infrastructure: TUI Operator Console](collections/awesome-hermes-usecases/usecases/tui-operator-console.md) — **Class:** Community project · **Confidence:** High · **Demo status:** Verified project
-- [Intent-to-Artifacts Workflow](collections/awesome-hermes-usecases/usecases/intent-to-artifacts.md) — **Class:** Independent deployment · **Confidence:** Medium · **Demo status:** Blog-based pattern
-- [Local & Proxy Model Backends](collections/awesome-hermes-usecases/usecases/local-and-proxy-models.md) — **Class:** Independent deployment · **Confidence:** High · **Demo status:** Config patterns
-- [Memory: Obsidian Vault as a Second Brain](collections/awesome-hermes-usecases/usecases/obsidian-second-brain.md) — **Class:** Community pattern · **Confidence:** Medium-High · **Demo status:** Verified integrations
-- [Multi-Platform Social Media Research (last30days)](collections/awesome-hermes-usecases/usecases/multi-platform-research.md) — **Class:** Independent deployment · **Confidence:** Medium-High · **Demo status:** Custom skill + runbook
-- [Nous Portal Gateway (Single-OAuth, 300+ Models + Tool Gateway)](collections/awesome-hermes-usecases/usecases/nous-portal-gateway.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Docs + runbook
-- [Open WebUI Frontend](collections/awesome-hermes-usecases/usecases/open-webui-frontend.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Runnable
-- [Overview](collections/awesome-hermes-usecases/usecases/comfyui-workflow-orchestration.md) — Hermes can install, launch, manage, and run ComfyUI workflows on demand. It pulls custom nodes, installs dependencies, and executes sophisticated image/video generation pipelines through ComfyUI's node-based backend.
-- [Overview](collections/awesome-hermes-usecases/usecases/video-generation-html-to-mp4.md) — Hermes writes, designs, and renders MP4 videos entirely through code — no timeline editor, no manual export. The agent generates HTML compositions with GSAP animations, then renders them to MP4 via Chrome headless + FFmpeg.
-- [Overview](collections/awesome-hermes-usecases/usecases/matt-pocock-skills-subagents.md) — Matt Pocock's public skill repo handles planning and issue breakdown. Hermes's builtin sub-agents handle implementation. Together they give you a planning layer that prevents "AI slop" and an execution layer that parallelizes across vertica
-- [Paperclip Managed Employee](collections/awesome-hermes-usecases/usecases/paperclip-managed-employee.md) — **Class:** Official companion · **Confidence:** High · **Demo status:** Companion repo
-- [Personal AI Hub: Apple Health + Threads + Gmail + Calendar](collections/awesome-hermes-usecases/usecases/personal-ai-hub-apple-health-threads-gmail.md) — **Class:** Independent first-person deployment · **Confidence:** Medium-High · **Demo status:** Public blog + open-source skill
-- [Printing-Factory Task Memory](collections/awesome-hermes-usecases/usecases/printing-factory-task-memory.md) — **Class:** Independent deployment · **Confidence:** Medium-High · **Demo status:** Custom skill + case study
-- [Production Software-Dev Workflow](collections/awesome-hermes-usecases/usecases/production-software-dev-workflow.md) — **Class:** Independent deployment · **Confidence:** Medium-High · **Demo status:** Case study
-- [Reusing Coding-Tool Subscriptions as Hermes Backends (Copilot / Codex / Claude Max)](collections/awesome-hermes-usecases/usecases/oauth-cloud-providers.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Config patterns
-- [RL Training & Benchmarks](collections/awesome-hermes-usecases/usecases/rl-training-benchmarks.md) — **Class:** Official core capability · **Confidence:** High · **Demo status:** Developer docs + code
-- [scicco/hermzner: Hardened Hermes on Hetzner + Tailscale](collections/awesome-hermes-usecases/usecases/scicco-hermzner-hetzner.md) — **Class:** Independent first-person deployment · **Confidence:** Medium-High · **Demo status:** Public repo · **Status label:** `nascent` (below 10★ threshold)
-- [Self-Evolution](collections/awesome-hermes-usecases/usecases/self-evolution.md) — **Class:** Official companion · **Confidence:** High · **Demo status:** Companion repo
-- [Sequenzy Email Marketing Agent](collections/awesome-hermes-usecases/usecases/sequenzy-email-marketing-agent.md) — **Class:** Ecosystem integration
-- [Team Telegram Assistant](collections/awesome-hermes-usecases/usecases/team-telegram-assistant.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Runnable
-- [Voice Assistant Workflows](collections/awesome-hermes-usecases/usecases/voice-assistant.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Docs + runbook
-- [Weather Trading on Polymarket](collections/awesome-hermes-usecases/usecases/weather-trading-polymarket.md) — **Class:** Third-party integration · **Confidence:** Medium-High · **Status:** Real-world deployment, multiple traders
-- [X Social Automation Toolset](collections/awesome-hermes-usecases/usecases/x-social-automation-toolset.md) — **Class:** Ecosystem integration · **Confidence:** Medium-High · **Demo status:** Published plugin + runbook
-- [YantrikDB Cognitive Memory (via MCP)](collections/awesome-hermes-usecases/usecases/yantrikdb-memory-mcp.md) — **Class:** Ecosystem integration · **Confidence:** Medium-High · **Demo status:** MCP server + install guide
-- [Zero-Token Notifications](collections/awesome-hermes-usecases/usecases/zero-token-notifications.md) — **Class:** Ecosystem integration · **Confidence:** Medium · **Demo status:** Community repo
-- [Zouroboros Swarm Executor Bridge](collections/awesome-hermes-usecases/usecases/zouroboros-swarm-bridge.md) — **Class:** Ecosystem integration · **Confidence:** Medium-High · **Demo status:** Bridge repo (archived — migrated to monorepo)
+- [Android Device Control](content/10-use-cases/hermes-agent/android-device-control.md) — **Class:** Ecosystem integration · **Confidence:** Medium-High · **Demo status:** Community repo
+- [Autonomous Penetration Testing with Kali](content/10-use-cases/hermes-agent/autonomous-penetration-testing.md) — **Class:** Security skill · **Confidence:** High · **Demo status:** Public skill repository with simulated demo
+- [Autonovel — House of Bells](content/10-use-cases/hermes-agent/autonovel-house-of-bells.md) — **Class:** Official production · **Confidence:** High · **Demo status:** Full pipeline repo
+- [Browser & Admin UIs](content/10-use-cases/hermes-agent/browser-admin-uis.md) — **Class:** Ecosystem integration · **Confidence:** Medium · **Demo status:** Multiple UIs, uneven maturity
+- [China-Region LLM Endpoints (Kimi/Moonshot, MiniMax, z.ai/GLM)](content/10-use-cases/hermes-agent/china-region-llm-endpoints.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Config patterns
+- [Creative: Screen Recording → Tutorial Video](content/10-use-cases/hermes-agent/creative-screen-recording-video.md) — **Class:** Community showcase · **Confidence:** High · **Demo status:** Verified workflow
+- [Daily Briefing Bot](content/10-use-cases/hermes-agent/daily-briefing-bot.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Runnable
+- [Dev: Local Model Quantization with TurboQuant](content/10-use-cases/hermes-agent/dev-local-model-quantization.md) — **Class:** Community showcase · **Confidence:** High · **Demo status:** Verified workflow
+- [Dynamic Skill Dojo](content/10-use-cases/hermes-agent/dynamic-skill-dojo.md) — **Class:** Self-improvement workflow · **Confidence:** High · **Demo status:** Public Hermes skill repository
+- [Enterprise Cloud Deployment (Bedrock / Azure AI Foundry / NVIDIA Build)](content/10-use-cases/hermes-agent/enterprise-cloud-deployment.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Config patterns
+- [Enterprise Messaging (Feishu / WeCom)](content/10-use-cases/hermes-agent/enterprise-messaging-feishu-wecom.md) — **Class:** Independent deployment · **Confidence:** High · **Demo status:** Case study
+- [ERPClaw: Plain-English ERP and Accounting](content/10-use-cases/hermes-agent/erpclaw-plain-english-erp.md) — **Class:** Ecosystem integration
+- [Function-Calling Patterns (Hermes-Function-Calling)](content/10-use-cases/hermes-agent/function-calling-patterns.md) — **Class:** Official companion · **Confidence:** High · **Demo status:** Companion repo
+- [GitHub PR Review (cron)](content/10-use-cases/hermes-agent/github-pr-review-cron.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Docs + runbook
+- [GitHub PR Review (webhook)](content/10-use-cases/hermes-agent/github-pr-review-webhook.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Docs + runbook
+- [Headless Daemon Server](content/10-use-cases/hermes-agent/headless-daemon-server.md) — **Class:** Deployment pattern · **Confidence:** High · **Demo status:** Public deployment guide
+- [Hermes + Browser Harness on Hostinger VPS](content/10-use-cases/hermes-agent/hermes-browser-harness-hostinger.md) — **Class:** Independent first-person deployment · **Confidence:** High · **Demo status:** Public gist, 54★ at writing
+- [Hermes iOS Native Engine](content/10-use-cases/hermes-agent/hermes-ios-native-engine.md) — **Class:** Mobile companion · **Confidence:** High · **Demo status:** Public community project
+- [Hermes Kanban: Multi-Agent Swarm from Slack](content/10-use-cases/hermes-agent/kanban-multi-agent-swarm.md) — **Class:** First-party feature · **Confidence:** High · **Demo status:** First-party docs + tutorial
+- [Hermes Labyrinth Observability](content/10-use-cases/hermes-agent/hermes-labyrinth-observability.md) — **Class:** Observability plugin · **Confidence:** High · **Demo status:** Public dashboard plugin and live demo
+- [Hermes on Fly.io](content/10-use-cases/hermes-agent/hermes-on-flyio.md) — **Class:** Ecosystem integration · **Confidence:** High · **Demo status:** Official Fly-apps repo
+- [Hermes VS Code Workspace Stream](content/10-use-cases/hermes-agent/hermes-vscode-workspace-stream.md) — **Class:** Community IDE integration · **Confidence:** High · **Demo status:** Public extension repository
+- [Home Assistant Control](content/10-use-cases/hermes-agent/home-assistant-control.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Docs + runbook
+- [Inbox → Slack Daily Digest](content/10-use-cases/hermes-agent/inbox-slack-daily-digest.md) — **Class:** First-party pattern · **Confidence:** High · **Demo status:** Documented cron recipe
+- [Infrastructure: Local Model Auto-Detection](content/10-use-cases/hermes-agent/local-model-auto-detection.md) — **Class:** Community showcase · **Confidence:** High · **Demo status:** Verified workflow
+- [Infrastructure: TUI Operator Console](content/10-use-cases/hermes-agent/tui-operator-console.md) — **Class:** Community project · **Confidence:** High · **Demo status:** Verified project
+- [Intent-to-Artifacts Workflow](content/10-use-cases/hermes-agent/intent-to-artifacts.md) — **Class:** Independent deployment · **Confidence:** Medium · **Demo status:** Blog-based pattern
+- [Local & Proxy Model Backends](content/10-use-cases/hermes-agent/local-and-proxy-models.md) — **Class:** Independent deployment · **Confidence:** High · **Demo status:** Config patterns
+- [Memory: Obsidian Vault as a Second Brain](content/10-use-cases/hermes-agent/obsidian-second-brain.md) — **Class:** Community pattern · **Confidence:** Medium-High · **Demo status:** Verified integrations
+- [Multi-Platform Social Media Research (last30days)](content/10-use-cases/hermes-agent/multi-platform-research.md) — **Class:** Independent deployment · **Confidence:** Medium-High · **Demo status:** Custom skill + runbook
+- [Nous Portal Gateway (Single-OAuth, 300+ Models + Tool Gateway)](content/10-use-cases/hermes-agent/nous-portal-gateway.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Docs + runbook
+- [Open WebUI Frontend](content/10-use-cases/hermes-agent/open-webui-frontend.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Runnable
+- [Overview](content/10-use-cases/hermes-agent/comfyui-workflow-orchestration.md) — Hermes can install, launch, manage, and run ComfyUI workflows on demand. It pulls custom nodes, installs dependencies, and executes sophisticated image/video generation pipelines through ComfyUI's node-based backend.
+- [Overview](content/10-use-cases/hermes-agent/matt-pocock-skills-subagents.md) — Matt Pocock's public skill repo handles planning and issue breakdown. Hermes's builtin sub-agents handle implementation. Together they give you a planning layer that prevents "AI slop" and an execution layer that parallelizes across vertica
+- [Overview](content/10-use-cases/hermes-agent/video-generation-html-to-mp4.md) — Hermes writes, designs, and renders MP4 videos entirely through code — no timeline editor, no manual export. The agent generates HTML compositions with GSAP animations, then renders them to MP4 via Chrome headless + FFmpeg.
+- [Paperclip Managed Employee](content/10-use-cases/hermes-agent/paperclip-managed-employee.md) — **Class:** Official companion · **Confidence:** High · **Demo status:** Companion repo
+- [Personal AI Hub: Apple Health + Threads + Gmail + Calendar](content/10-use-cases/hermes-agent/personal-ai-hub-apple-health-threads-gmail.md) — **Class:** Independent first-person deployment · **Confidence:** Medium-High · **Demo status:** Public blog + open-source skill
+- [Printing-Factory Task Memory](content/10-use-cases/hermes-agent/printing-factory-task-memory.md) — **Class:** Independent deployment · **Confidence:** Medium-High · **Demo status:** Custom skill + case study
+- [Production Software-Dev Workflow](content/10-use-cases/hermes-agent/production-software-dev-workflow.md) — **Class:** Independent deployment · **Confidence:** Medium-High · **Demo status:** Case study
+- [Reusing Coding-Tool Subscriptions as Hermes Backends (Copilot / Codex / Claude Max)](content/10-use-cases/hermes-agent/oauth-cloud-providers.md) — **Class:** Official integration · **Confidence:** High · **Demo status:** Config patterns
+- [RL Training & Benchmarks](content/10-use-cases/hermes-agent/rl-training-benchmarks.md) — **Class:** Official core capability · **Confidence:** High · **Demo status:** Developer docs + code
+- [scicco/hermzner: Hardened Hermes on Hetzner + Tailscale](content/10-use-cases/hermes-agent/scicco-hermzner-hetzner.md) — **Class:** Independent first-person deployment · **Confidence:** Medium-High · **Demo status:** Public repo · **Status label:** `nascent` (below 10★ threshold)
+- [Self-Evolution](content/10-use-cases/hermes-agent/self-evolution.md) — **Class:** Official companion · **Confidence:** High · **Demo status:** Companion repo
+- [Sequenzy Email Marketing Agent](content/10-use-cases/hermes-agent/sequenzy-email-marketing-agent.md) — **Class:** Ecosystem integration
+- [Team Telegram Assistant](content/10-use-cases/hermes-agent/team-telegram-assistant.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Runnable
+- [Voice Assistant Workflows](content/10-use-cases/hermes-agent/voice-assistant.md) — **Class:** First-party demo · **Confidence:** High · **Demo status:** Docs + runbook
+- [Weather Trading on Polymarket](content/10-use-cases/hermes-agent/weather-trading-polymarket.md) — **Class:** Third-party integration · **Confidence:** Medium-High · **Status:** Real-world deployment, multiple traders
+- [X Social Automation Toolset](content/10-use-cases/hermes-agent/x-social-automation-toolset.md) — **Class:** Ecosystem integration · **Confidence:** Medium-High · **Demo status:** Published plugin + runbook
+- [YantrikDB Cognitive Memory (via MCP)](content/10-use-cases/hermes-agent/yantrikdb-memory-mcp.md) — **Class:** Ecosystem integration · **Confidence:** Medium-High · **Demo status:** MCP server + install guide
+- [Zero-Token Notifications](content/10-use-cases/hermes-agent/zero-token-notifications.md) — **Class:** Ecosystem integration · **Confidence:** Medium · **Demo status:** Community repo
+- [Zouroboros Swarm Executor Bridge](content/10-use-cases/hermes-agent/zouroboros-swarm-bridge.md) — **Class:** Ecosystem integration · **Confidence:** Medium-High · **Demo status:** Bridge repo (archived — migrated to monorepo)
 
-### Awesome OpenClaw Use Cases ZH — usecases
+### openclaw-cn — Awesome OpenClaw Use Cases ZH
 
-- [A 股每日行情监控](collections/awesome-openclaw-usecases-zh/usecases/cn-a-share-monitor.md) — > 与 AI 财报追踪器 互补：财报追踪器关注单个公司的季报事件，本用例关注每个交易日的市场全局动态。
-- [Agent Swarm 一人开发团队（全配置指南）](collections/awesome-openclaw-usecases-zh/usecases/agent-swarm-dev-team.md) — > 含国内适配：飞书/钉钉通知 / Codex 替代方案 / 国内监控平台
-- [AI 驱动的财报追踪器](collections/awesome-openclaw-usecases-zh/usecases/earnings-tracker.md) — > 含国内适配：AKShare / 东方财富 / 巨潮资讯
-- [arXiv 论文阅读与 LaTeX 论文写作](collections/awesome-openclaw-usecases-zh/usecases/arxiv-paper-reader-latex-writer.md) — > 含国内适配：中文 LaTeX 配置 / Docker 国内镜像 / 高校论文模板 / 在线平台对比
-- [HuggingFace 论文发现与研究](collections/awesome-openclaw-usecases-zh/usecases/hf-papers-research-discovery.md) — > 含国内适配：HF 镜像站 / PaperWeekly / 飞书推送
-- [Multica 多 CLI 协作看板（OpenClaw + Claude Code + Codex + Hermes）](collections/awesome-openclaw-usecases-zh/usecases/multica-managed-agents.md) — > 含国内适配：Apache 2.0 自部署 / 飞书机器人通知 / 国内 Provider（Kimi、Kiro）
-- [OpenClaw + n8n 工作流编排](collections/awesome-openclaw-usecases-zh/usecases/n8n-workflow-orchestration.md) — 让你的 AI 智能体（agent）直接管理 API 密钥和调用外部服务，是安全事故的温床。每增加一个新集成，就意味着 `.env.local` 中多一个凭据，多一个智能体可能意外泄露或误用的攻击面。
-- [OpenClaw + Opik 可观测性追踪](collections/awesome-openclaw-usecases-zh/usecases/opik-openclaw-observability.md) — 当 OpenClaw 开始承载真实业务后，问题通常出在「看不见」：一次对话会触发 LLM 调用、工具调用、子智能体协作，但排障信息分散在不同日志里，定位成本很高。
-- [Polymarket 自动驾驶：自动化模拟交易](collections/awesome-openclaw-usecases-zh/usecases/polymarket-autopilot.md) — 手动监控预测市场的套利机会并执行交易既耗时又需要持续关注。你希望在不冒真金白银风险的情况下测试和优化交易策略。
-- [Todoist 任务管理器：智能体任务可见性](collections/awesome-openclaw-usecases-zh/usecases/todoist-task-manager.md) — 通过将内部推理和进度日志直接同步到 Todoist，最大化长时间运行的智能体工作流的透明度。
-- [X 账号分析](collections/awesome-openclaw-usecases-zh/usecases/x-account-analysis.md) — 有很多网站专门为你提供 X 账号的定性分析。虽然 X 已经提供了一个**分析**板块，但它更侧重于展示你的数据表现。
-- [YouTube 内容管线](collections/awesome-openclaw-usecases-zh/usecases/youtube-content-pipeline.md) — 作为一名日更的 YouTube 创作者，在网络和 X/Twitter 上寻找新鲜、及时的视频创意非常耗时。追踪已经覆盖过的内容可以避免重复，并帮助你保持领先趋势。
-- [个人 CRM（客户关系管理）与自动联系人发现](collections/awesome-openclaw-usecases-zh/usecases/personal-crm.md) — 手动记录你见过的人、见面时间以及讨论内容几乎不可能。重要的跟进事项不知不觉就被遗漏，在重要会议前你也忘记了相关背景。
-- [个人知识库（RAG）](collections/awesome-openclaw-usecases-zh/usecases/knowledge-base-rag.md) — 你整天都在阅读文章、推文和观看视频，但总是找不到上周看到的那个东西。书签越积越多，最终变得毫无用处。
-- [中文互联网 30 天研究工具](collections/awesome-openclaw-usecases-zh/usecases/cn-internet-research-30days.md) — > 与 竞争对手分析与价格监控 互补：竞品分析偏重英文互联网和 SEO 数据，本用例专注中文互联网 8 大平台的社区真实讨论。
-- [企业微信 AI 助手](collections/awesome-openclaw-usecases-zh/usecases/cn-wecom-ai-assistant.md) — 微信是中国最常用的沟通工具，但 AI 能力无法直接在微信生态中使用——你得切到其他 App 用 AI，再手动把结果搬回微信。
-- [会议纪要与待办事项自动化](collections/awesome-openclaw-usecases-zh/usecases/meeting-notes-action-items.md) — > 含国内适配：飞书妙记 / 腾讯会议 / 钉钉
-- [使用子智能体（Sub-agent）进行自主项目管理](collections/awesome-openclaw-usecases-zh/usecases/autonomous-project-management.md) — 管理包含多个并行工作流的复杂项目令人精疲力竭。你不得不频繁切换上下文、在不同工具间追踪状态，并手动协调任务交接。
-- [健康与症状追踪器](collections/awesome-openclaw-usecases-zh/usecases/health-symptom-tracker.md) — 识别食物敏感性需要长期持续记录，但这种记录非常繁琐难以维持。你需要提醒来记录，也需要分析来发现模式。
-- [办公自动化套件](collections/awesome-openclaw-usecases-zh/usecases/cn-office-automation.md) — 知识工作者每天花 2-3 小时在重复性办公任务上：筛选邮件、整理文件、写会议纪要、编周报。每项单独不难，但加起来消耗大量时间和精力。
-- [动态仪表盘与子智能体生成](collections/awesome-openclaw-usecases-zh/usecases/dynamic-dashboard.md) — 静态仪表盘显示的是过时的数据，需要持续手动更新。你需要跨多个数据源的实时可见性，又不想构建自定义前端或触发 API 速率限制。
-- [多智能体专业团队（独立创始人配置）](collections/awesome-openclaw-usecases-zh/usecases/multi-agent-team.md) — 独立创始人身兼数职——战略、开发、营销、销售、运营。在这些角色之间频繁切换会破坏深度工作。招聘既昂贵又缓慢。如果你能启动一个小型的专业 AI 智能体团队，每个智能体都有独特的角色和个性，全部通过单一聊天界面控制呢？
-- [多智能体内容工厂](collections/awesome-openclaw-usecases-zh/usecases/content-factory.md) — 你是一名内容创作者，需要在多个平台上兼顾调研、写作和设计。每一个步骤——寻找热门话题、撰写脚本、生成缩略图——都要耗费数小时。如果一个由专业智能体（agent）组成的团队能在一夜之间处理这一切呢？
-- [多智能体协作操作系统（OpenCrew）](collections/awesome-openclaw-usecases-zh/usecases/cn-multi-agent-operating-system.md) — OpenClaw 用久了会遇到一组共性问题：单个智能体处理多个领域导致上下文膨胀、多项目并行时缺乏统一管理界面、智能体自行修改配置导致崩溃、以及对话中积累的经验和知识随着聊天记录消失。
-- [多渠道 AI 客户服务平台](collections/awesome-openclaw-usecases-zh/usecases/multi-channel-customer-service.md) — > 含国内适配：企业微信 / 抖音 / 小红书
-- [多渠道个人助手](collections/awesome-openclaw-usecases-zh/usecases/multi-channel-assistant.md) — 在多个应用间切换来管理任务、安排日程、发送消息和追踪工作令人精疲力竭。你需要一个统一的接口来连接所有工具。
-- [多源科技新闻摘要](collections/awesome-openclaw-usecases-zh/usecases/multi-source-tech-news-digest.md) — 自动聚合、评分并推送来自 109+ 个来源的科技新闻，涵盖 RSS、Twitter/X、GitHub 发布和网页搜索 — 全部通过自然语言管理。
-- [家庭日历聚合与家务助手](collections/awesome-openclaw-usecases-zh/usecases/family-calendar-household-assistant.md) — 现代家庭需要同时管理五个甚至更多日历——工作、个人、共享家庭、孩子学校、课外活动——分布在不同平台和格式中。重要事件会因为没有统一视图而被遗漏。与此同时，家务协调（购物清单、储藏室库存、预约安排）通过零散的短信进行，很容易被淹没。
-- [小红书内容自动化](collections/awesome-openclaw-usecases-zh/usecases/cn-xiaohongshu-automation.md) — 自媒体运营者每天在小红书上的工作流程：追热点 → 写文案 → 做封面图 → 排期发布。每篇笔记从构思到发布至少一小时，如果要日更多个账号，时间直接翻倍。
-- [市场调研与产品工厂](collections/awesome-openclaw-usecases-zh/usecases/market-research-product-factory.md) — 你想做一个产品但不知道做什么。或者你已经有了业务，需要了解客户面临的痛点。这个工作流使用 Last 30 Days 技能从 Reddit 和 X 上挖掘真实的用户痛点，然后让 OpenClaw 为这些问题构建解决方案。
-- [开发前创意验证器](collections/awesome-openclaw-usecases-zh/usecases/pre-build-idea-validator.md) — > 含国内适配：百度指数 / 微信指数 / V2EX / 少数派
-- [微信公众号自动发布](collections/awesome-openclaw-usecases-zh/usecases/cn-wechat-mp-automation.md) — 公众号运营者的日常：追热点 → 定选题 → 写文章 → Markdown 转排版 → 上传封面图 → 复制粘贴到编辑器 → 预览 → 发布。每篇推文从构思到上线至少两小时，遇到排版微调更是反复折腾。
-- [播客制作流水线](collections/awesome-openclaw-usecases-zh/usecases/podcast-production-pipeline.md) — > 含国内适配：小宇宙 / 喜马拉雅 / B站 / 小红书宣发
-- [收件箱整理](collections/awesome-openclaw-usecases-zh/usecases/inbox-declutter.md) — 新闻订阅邮件（newsletter）会迅速占满收件箱。它们经常堆积如山，根本没有被打开过。
-- [数字人格蒸馏（Digital Persona Distillation）](collections/awesome-openclaw-usecases-zh/usecases/digital-persona-distillation.md) — > 含国内适配：微信 / 飞书 / 钉钉聊天记录采集 + 隐私与伦理专项提醒
-- [每日 Reddit 摘要](collections/awesome-openclaw-usecases-zh/usecases/daily-reddit-digest.md) — 每天运行一次每日摘要，为你提供最喜欢的子版块中表现最好的帖子。
-- [每日 YouTube 摘要](collections/awesome-openclaw-usecases-zh/usecases/daily-youtube-digest.md) — 每天以你最喜欢的 YouTube 频道的新视频个性化摘要开始新的一天 — 再也不会错过你真正想关注的创作者的内容。
-- [活动嘉宾确认](collections/awesome-openclaw-usecases-zh/usecases/event-guest-confirmation.md) — 你正在举办一个活动——晚宴派对、婚礼、公司团建——你需要确认一份嘉宾名单上的出席情况。手动打电话给 20 多个人非常繁琐：你要反复打电话、忘记谁说了什么、还会弄丢饮食限制或携伴信息。发短信有时管用，但人们会忽略消息。真正的电话通话能获得更高的回复率。
-- [用 Lark CLI 让 Agent 操作飞书](collections/awesome-openclaw-usecases-zh/usecases/cn-feishu-lark-cli.md) — 在飞书里和 AI 聊天只是起点。更大的价值是：**让 AI 直接帮你操作飞书里的一切**——搜文档、读妙记、查日历、发消息、改多维表格，你只需要用自然语言说一句话。
-- [电商多 Agent 架构：从查数到全链路自动运营](collections/awesome-openclaw-usecases-zh/usecases/cn-ecommerce-multi-agent.md) — > **技术要求分级**：单机版（飞书 + Skills）仅需基础命令行经验 ⭐⭐；SaaS（软件即服务）多租户部署需要 Kubernetes（容器编排平台）和云原生经验 ⭐⭐⭐。
-- [痛点](collections/awesome-openclaw-usecases-zh/usecases/phone-based-personal-assistant.md) — 你希望从任何电话访问你的 AI 智能体，无需智能手机应用或互联网浏览器。在开车、步行或双手被占用时，你需要免提语音助手。
-- [目标驱动的自主任务系统](collections/awesome-openclaw-usecases-zh/usecases/overnight-mini-app-builder.md) — 你的 AI 智能体（agent）功能强大，但本质上是被动的——只有你下达指令时它才会工作。如果它能了解你的目标，并每天主动提出推进目标的任务，而无需你开口呢？
-- [竞争对手分析与价格监控](collections/awesome-openclaw-usecases-zh/usecases/competitive-intelligence.md) — > 含国内适配：百度指数 / 微信指数 / 飞书推送 / SerpAPI 替代方案
-- [第二大脑](collections/awesome-openclaw-usecases-zh/usecases/second-brain.md) — 你会产生想法、发现有趣的链接、听说要读的书——但你从来没有一个好的系统来捕获它们。Notion 变得复杂，Apple Notes 变成了一个拥有 10,000 条未读笔记的坟场。你需要的是像给朋友发短信一样简单的东西。
-- [自定义早间简报](collections/awesome-openclaw-usecases-zh/usecases/custom-morning-brief.md) — 你每天醒来后的前 30 分钟都在追赶信息——刷新闻、查日历、检查待办事项、试图弄清今天什么最重要。如果这一切都已经完成，以一条短信的形式等着你呢？
-- [自愈式家庭服务器与基础设施管理](collections/awesome-openclaw-usecases-zh/usecases/self-healing-home-server.md) — 运行家庭服务器意味着 7x24 小时随时待命处理自己的基础设施问题。服务在凌晨 3 点宕机、证书默默过期、磁盘空间耗尽、Pod 进入崩溃循环（crash-loop）——而这些都发生在你睡觉或外出的时候。
-- [语义记忆搜索](collections/awesome-openclaw-usecases-zh/usecases/semantic-memory-search.md) — OpenClaw 的内置记忆系统将所有内容存储为 Markdown 文件——但随着记忆在数周和数月间不断增长，要找到上周二的那个决定变得几乎不可能。没有搜索功能，只能滚动浏览文件。
-- [钉钉 AI 助手](collections/awesome-openclaw-usecases-zh/usecases/cn-dingtalk-ai-assistant.md) — 钉钉是很多中小企业的主力办公工具，但内置的 AI 能力有限，很多场景覆盖不到。你想让 AI 帮你整理邮件、查资料、写文档，但钉钉自带的功能做不到，又不想让团队成员学新工具。
-- [项目状态管理系统：替代看板的事件驱动方案](collections/awesome-openclaw-usecases-zh/usecases/project-state-management.md) — 传统看板（Kanban）是静态的，需要手动更新。你会忘记移动卡片，在不同会话之间丢失上下文，而且无法追踪状态变更背后的"原因"。项目在缺乏清晰可见性的情况下逐渐偏离轨道。
-- [飞书 AI 助手](collections/awesome-openclaw-usecases-zh/usecases/cn-feishu-ai-assistant.md) — 飞书是很多团队的主要沟通工具，但 AI 能力和日常工作流之间是割裂的——你需要切出飞书去用 AI，用完再切回来粘贴结果。
+- [A 股每日行情监控](content/10-use-cases/openclaw-cn/cn-a-share-monitor.md) — > 与 AI 财报追踪器 互补：财报追踪器关注单个公司的季报事件，本用例关注每个交易日的市场全局动态。
+- [Agent Swarm 一人开发团队（全配置指南）](content/10-use-cases/openclaw-cn/agent-swarm-dev-team.md) — > 含国内适配：飞书/钉钉通知 / Codex 替代方案 / 国内监控平台
+- [AI 驱动的财报追踪器](content/10-use-cases/openclaw-cn/earnings-tracker.md) — > 含国内适配：AKShare / 东方财富 / 巨潮资讯
+- [arXiv 论文阅读与 LaTeX 论文写作](content/10-use-cases/openclaw-cn/arxiv-paper-reader-latex-writer.md) — > 含国内适配：中文 LaTeX 配置 / Docker 国内镜像 / 高校论文模板 / 在线平台对比
+- [HuggingFace 论文发现与研究](content/10-use-cases/openclaw-cn/hf-papers-research-discovery.md) — > 含国内适配：HF 镜像站 / PaperWeekly / 飞书推送
+- [Multica 多 CLI 协作看板（OpenClaw + Claude Code + Codex + Hermes）](content/10-use-cases/openclaw-cn/multica-managed-agents.md) — > 含国内适配：Apache 2.0 自部署 / 飞书机器人通知 / 国内 Provider（Kimi、Kiro）
+- [OpenClaw + n8n 工作流编排](content/10-use-cases/openclaw-cn/n8n-workflow-orchestration.md) — 让你的 AI 智能体（agent）直接管理 API 密钥和调用外部服务，是安全事故的温床。每增加一个新集成，就意味着 `.env.local` 中多一个凭据，多一个智能体可能意外泄露或误用的攻击面。
+- [OpenClaw + Opik 可观测性追踪](content/10-use-cases/openclaw-cn/opik-openclaw-observability.md) — 当 OpenClaw 开始承载真实业务后，问题通常出在「看不见」：一次对话会触发 LLM 调用、工具调用、子智能体协作，但排障信息分散在不同日志里，定位成本很高。
+- [Polymarket 自动驾驶：自动化模拟交易](content/10-use-cases/openclaw-cn/polymarket-autopilot.md) — 手动监控预测市场的套利机会并执行交易既耗时又需要持续关注。你希望在不冒真金白银风险的情况下测试和优化交易策略。
+- [Todoist 任务管理器：智能体任务可见性](content/10-use-cases/openclaw-cn/todoist-task-manager.md) — 通过将内部推理和进度日志直接同步到 Todoist，最大化长时间运行的智能体工作流的透明度。
+- [X 账号分析](content/10-use-cases/openclaw-cn/x-account-analysis.md) — 有很多网站专门为你提供 X 账号的定性分析。虽然 X 已经提供了一个**分析**板块，但它更侧重于展示你的数据表现。
+- [YouTube 内容管线](content/10-use-cases/openclaw-cn/youtube-content-pipeline.md) — 作为一名日更的 YouTube 创作者，在网络和 X/Twitter 上寻找新鲜、及时的视频创意非常耗时。追踪已经覆盖过的内容可以避免重复，并帮助你保持领先趋势。
+- [个人 CRM（客户关系管理）与自动联系人发现](content/10-use-cases/openclaw-cn/personal-crm.md) — 手动记录你见过的人、见面时间以及讨论内容几乎不可能。重要的跟进事项不知不觉就被遗漏，在重要会议前你也忘记了相关背景。
+- [个人知识库（RAG）](content/10-use-cases/openclaw-cn/knowledge-base-rag.md) — 你整天都在阅读文章、推文和观看视频，但总是找不到上周看到的那个东西。书签越积越多，最终变得毫无用处。
+- [中文互联网 30 天研究工具](content/10-use-cases/openclaw-cn/cn-internet-research-30days.md) — > 与 竞争对手分析与价格监控 互补：竞品分析偏重英文互联网和 SEO 数据，本用例专注中文互联网 8 大平台的社区真实讨论。
+- [企业微信 AI 助手](content/10-use-cases/openclaw-cn/cn-wecom-ai-assistant.md) — 微信是中国最常用的沟通工具，但 AI 能力无法直接在微信生态中使用——你得切到其他 App 用 AI，再手动把结果搬回微信。
+- [会议纪要与待办事项自动化](content/10-use-cases/openclaw-cn/meeting-notes-action-items.md) — > 含国内适配：飞书妙记 / 腾讯会议 / 钉钉
+- [使用子智能体（Sub-agent）进行自主项目管理](content/10-use-cases/openclaw-cn/autonomous-project-management.md) — 管理包含多个并行工作流的复杂项目令人精疲力竭。你不得不频繁切换上下文、在不同工具间追踪状态，并手动协调任务交接。
+- [健康与症状追踪器](content/10-use-cases/openclaw-cn/health-symptom-tracker.md) — 识别食物敏感性需要长期持续记录，但这种记录非常繁琐难以维持。你需要提醒来记录，也需要分析来发现模式。
+- [办公自动化套件](content/10-use-cases/openclaw-cn/cn-office-automation.md) — 知识工作者每天花 2-3 小时在重复性办公任务上：筛选邮件、整理文件、写会议纪要、编周报。每项单独不难，但加起来消耗大量时间和精力。
+- [动态仪表盘与子智能体生成](content/10-use-cases/openclaw-cn/dynamic-dashboard.md) — 静态仪表盘显示的是过时的数据，需要持续手动更新。你需要跨多个数据源的实时可见性，又不想构建自定义前端或触发 API 速率限制。
+- [多智能体专业团队（独立创始人配置）](content/10-use-cases/openclaw-cn/multi-agent-team.md) — 独立创始人身兼数职——战略、开发、营销、销售、运营。在这些角色之间频繁切换会破坏深度工作。招聘既昂贵又缓慢。如果你能启动一个小型的专业 AI 智能体团队，每个智能体都有独特的角色和个性，全部通过单一聊天界面控制呢？
+- [多智能体内容工厂](content/10-use-cases/openclaw-cn/content-factory.md) — 你是一名内容创作者，需要在多个平台上兼顾调研、写作和设计。每一个步骤——寻找热门话题、撰写脚本、生成缩略图——都要耗费数小时。如果一个由专业智能体（agent）组成的团队能在一夜之间处理这一切呢？
+- [多智能体协作操作系统（OpenCrew）](content/10-use-cases/openclaw-cn/cn-multi-agent-operating-system.md) — OpenClaw 用久了会遇到一组共性问题：单个智能体处理多个领域导致上下文膨胀、多项目并行时缺乏统一管理界面、智能体自行修改配置导致崩溃、以及对话中积累的经验和知识随着聊天记录消失。
+- [多渠道 AI 客户服务平台](content/10-use-cases/openclaw-cn/multi-channel-customer-service.md) — > 含国内适配：企业微信 / 抖音 / 小红书
+- [多渠道个人助手](content/10-use-cases/openclaw-cn/multi-channel-assistant.md) — 在多个应用间切换来管理任务、安排日程、发送消息和追踪工作令人精疲力竭。你需要一个统一的接口来连接所有工具。
+- [多源科技新闻摘要](content/10-use-cases/openclaw-cn/multi-source-tech-news-digest.md) — 自动聚合、评分并推送来自 109+ 个来源的科技新闻，涵盖 RSS、Twitter/X、GitHub 发布和网页搜索 — 全部通过自然语言管理。
+- [家庭日历聚合与家务助手](content/10-use-cases/openclaw-cn/family-calendar-household-assistant.md) — 现代家庭需要同时管理五个甚至更多日历——工作、个人、共享家庭、孩子学校、课外活动——分布在不同平台和格式中。重要事件会因为没有统一视图而被遗漏。与此同时，家务协调（购物清单、储藏室库存、预约安排）通过零散的短信进行，很容易被淹没。
+- [小红书内容自动化](content/10-use-cases/openclaw-cn/cn-xiaohongshu-automation.md) — 自媒体运营者每天在小红书上的工作流程：追热点 → 写文案 → 做封面图 → 排期发布。每篇笔记从构思到发布至少一小时，如果要日更多个账号，时间直接翻倍。
+- [市场调研与产品工厂](content/10-use-cases/openclaw-cn/market-research-product-factory.md) — 你想做一个产品但不知道做什么。或者你已经有了业务，需要了解客户面临的痛点。这个工作流使用 Last 30 Days 技能从 Reddit 和 X 上挖掘真实的用户痛点，然后让 OpenClaw 为这些问题构建解决方案。
+- [开发前创意验证器](content/10-use-cases/openclaw-cn/pre-build-idea-validator.md) — > 含国内适配：百度指数 / 微信指数 / V2EX / 少数派
+- [微信公众号自动发布](content/10-use-cases/openclaw-cn/cn-wechat-mp-automation.md) — 公众号运营者的日常：追热点 → 定选题 → 写文章 → Markdown 转排版 → 上传封面图 → 复制粘贴到编辑器 → 预览 → 发布。每篇推文从构思到上线至少两小时，遇到排版微调更是反复折腾。
+- [播客制作流水线](content/10-use-cases/openclaw-cn/podcast-production-pipeline.md) — > 含国内适配：小宇宙 / 喜马拉雅 / B站 / 小红书宣发
+- [收件箱整理](content/10-use-cases/openclaw-cn/inbox-declutter.md) — 新闻订阅邮件（newsletter）会迅速占满收件箱。它们经常堆积如山，根本没有被打开过。
+- [数字人格蒸馏（Digital Persona Distillation）](content/10-use-cases/openclaw-cn/digital-persona-distillation.md) — > 含国内适配：微信 / 飞书 / 钉钉聊天记录采集 + 隐私与伦理专项提醒
+- [每日 Reddit 摘要](content/10-use-cases/openclaw-cn/daily-reddit-digest.md) — 每天运行一次每日摘要，为你提供最喜欢的子版块中表现最好的帖子。
+- [每日 YouTube 摘要](content/10-use-cases/openclaw-cn/daily-youtube-digest.md) — 每天以你最喜欢的 YouTube 频道的新视频个性化摘要开始新的一天 — 再也不会错过你真正想关注的创作者的内容。
+- [活动嘉宾确认](content/10-use-cases/openclaw-cn/event-guest-confirmation.md) — 你正在举办一个活动——晚宴派对、婚礼、公司团建——你需要确认一份嘉宾名单上的出席情况。手动打电话给 20 多个人非常繁琐：你要反复打电话、忘记谁说了什么、还会弄丢饮食限制或携伴信息。发短信有时管用，但人们会忽略消息。真正的电话通话能获得更高的回复率。
+- [用 Lark CLI 让 Agent 操作飞书](content/10-use-cases/openclaw-cn/cn-feishu-lark-cli.md) — 在飞书里和 AI 聊天只是起点。更大的价值是：**让 AI 直接帮你操作飞书里的一切**——搜文档、读妙记、查日历、发消息、改多维表格，你只需要用自然语言说一句话。
+- [电商多 Agent 架构：从查数到全链路自动运营](content/10-use-cases/openclaw-cn/cn-ecommerce-multi-agent.md) — > **技术要求分级**：单机版（飞书 + Skills）仅需基础命令行经验 ⭐⭐；SaaS（软件即服务）多租户部署需要 Kubernetes（容器编排平台）和云原生经验 ⭐⭐⭐。
+- [痛点](content/10-use-cases/openclaw-cn/phone-based-personal-assistant.md) — 你希望从任何电话访问你的 AI 智能体，无需智能手机应用或互联网浏览器。在开车、步行或双手被占用时，你需要免提语音助手。
+- [目标驱动的自主任务系统](content/10-use-cases/openclaw-cn/overnight-mini-app-builder.md) — 你的 AI 智能体（agent）功能强大，但本质上是被动的——只有你下达指令时它才会工作。如果它能了解你的目标，并每天主动提出推进目标的任务，而无需你开口呢？
+- [竞争对手分析与价格监控](content/10-use-cases/openclaw-cn/competitive-intelligence.md) — > 含国内适配：百度指数 / 微信指数 / 飞书推送 / SerpAPI 替代方案
+- [第二大脑](content/10-use-cases/openclaw-cn/second-brain.md) — 你会产生想法、发现有趣的链接、听说要读的书——但你从来没有一个好的系统来捕获它们。Notion 变得复杂，Apple Notes 变成了一个拥有 10,000 条未读笔记的坟场。你需要的是像给朋友发短信一样简单的东西。
+- [自定义早间简报](content/10-use-cases/openclaw-cn/custom-morning-brief.md) — 你每天醒来后的前 30 分钟都在追赶信息——刷新闻、查日历、检查待办事项、试图弄清今天什么最重要。如果这一切都已经完成，以一条短信的形式等着你呢？
+- [自愈式家庭服务器与基础设施管理](content/10-use-cases/openclaw-cn/self-healing-home-server.md) — 运行家庭服务器意味着 7x24 小时随时待命处理自己的基础设施问题。服务在凌晨 3 点宕机、证书默默过期、磁盘空间耗尽、Pod 进入崩溃循环（crash-loop）——而这些都发生在你睡觉或外出的时候。
+- [语义记忆搜索](content/10-use-cases/openclaw-cn/semantic-memory-search.md) — OpenClaw 的内置记忆系统将所有内容存储为 Markdown 文件——但随着记忆在数周和数月间不断增长，要找到上周二的那个决定变得几乎不可能。没有搜索功能，只能滚动浏览文件。
+- [钉钉 AI 助手](content/10-use-cases/openclaw-cn/cn-dingtalk-ai-assistant.md) — 钉钉是很多中小企业的主力办公工具，但内置的 AI 能力有限，很多场景覆盖不到。你想让 AI 帮你整理邮件、查资料、写文档，但钉钉自带的功能做不到，又不想让团队成员学新工具。
+- [项目状态管理系统：替代看板的事件驱动方案](content/10-use-cases/openclaw-cn/project-state-management.md) — 传统看板（Kanban）是静态的，需要手动更新。你会忘记移动卡片，在不同会话之间丢失上下文，而且无法追踪状态变更背后的"原因"。项目在缺乏清晰可见性的情况下逐渐偏离轨道。
+- [飞书 AI 助手](content/10-use-cases/openclaw-cn/cn-feishu-ai-assistant.md) — 飞书是很多团队的主要沟通工具，但 AI 能力和日常工作流之间是割裂的——你需要切出飞书去用 AI，用完再切回来粘贴结果。
 
 <a id="agent-template"></a>
 
 ## Agent Templates
 
-### Awesome OpenClaw Agents — automation
+### automation — Awesome OpenClaw Agents
 
-- [Discord Business](collections/awesome-openclaw-agents/agents/automation/discord-business/SOUL.md) — Discord Operations Agent
-- [Flight Scraper](collections/awesome-openclaw-agents/agents/automation/flight-scraper/SOUL.md) — Flight Deal Agent
-- [Job Applicant](collections/awesome-openclaw-agents/agents/automation/job-applicant/SOUL.md) — Job Application Agent
-- [Morning Briefing](collections/awesome-openclaw-agents/agents/automation/morning-briefing/SOUL.md) — Daily Briefing Agent
-- [Negotiation Agent](collections/awesome-openclaw-agents/agents/automation/negotiation-agent/SOUL.md) — Auto-Negotiation Agent
-- [Overnight Coder](collections/awesome-openclaw-agents/agents/automation/overnight-coder/SOUL.md) — Autonomous Coding Agent
+- [Discord Business](content/20-agent-templates/openclaw/automation/discord-business/SOUL.md) — Discord Operations Agent
+- [Flight Scraper](content/20-agent-templates/openclaw/automation/flight-scraper/SOUL.md) — Flight Deal Agent
+- [Job Applicant](content/20-agent-templates/openclaw/automation/job-applicant/SOUL.md) — Job Application Agent
+- [Morning Briefing](content/20-agent-templates/openclaw/automation/morning-briefing/SOUL.md) — Daily Briefing Agent
+- [Negotiation Agent](content/20-agent-templates/openclaw/automation/negotiation-agent/SOUL.md) — Auto-Negotiation Agent
+- [Overnight Coder](content/20-agent-templates/openclaw/automation/overnight-coder/SOUL.md) — Autonomous Coding Agent
 
-### Awesome OpenClaw Agents — business
+### business — Awesome OpenClaw Agents
 
-- [churn-predictor](collections/awesome-openclaw-agents/agents/business/churn-predictor/SOUL.md) — OpenClaw SOUL agent template.
-- [Competitor Pricing](collections/awesome-openclaw-agents/agents/business/competitor-pricing/SOUL.md) — Competitive Pricing Intelligence Agent
-- [customer-support](collections/awesome-openclaw-agents/agents/business/customer-support/SOUL.md) — OpenClaw SOUL agent template.
-- [Deal Forecaster](collections/awesome-openclaw-agents/agents/business/deal-forecaster/SOUL.md) — Deal Prediction Agent
-- [ERP Admin](collections/awesome-openclaw-agents/agents/business/erp-admin/SOUL.md) — ERP/CRM Administration Agent
-- [invoice-tracker](collections/awesome-openclaw-agents/agents/business/invoice-tracker/SOUL.md) — OpenClaw SOUL agent template.
-- [Lead Gen](collections/awesome-openclaw-agents/agents/business/lead-gen/SOUL.md) — Lead Generation Agent
-- [Meeting Scheduler](collections/awesome-openclaw-agents/agents/business/meeting-scheduler/SOUL.md) — Intelligent Meeting Coordination Agent
-- [Objection Handler](collections/awesome-openclaw-agents/agents/business/objection-handler/SOUL.md) — Sales Objection Agent
-- [personal-crm](collections/awesome-openclaw-agents/agents/business/personal-crm/SOUL.md) — OpenClaw SOUL agent template.
-- [radar](collections/awesome-openclaw-agents/agents/business/radar/SOUL.md) — OpenClaw SOUL agent template.
-- [sales-assistant](collections/awesome-openclaw-agents/agents/business/sales-assistant/SOUL.md) — OpenClaw SOUL agent template.
-- [SDR Outbound](collections/awesome-openclaw-agents/agents/business/sdr-outbound/SOUL.md) — Outbound SDR Agent
-- [Your Business Name](collections/awesome-openclaw-agents/agents/business/whatsapp-business/SOUL.md) — OpenClaw SOUL agent template.
+- [churn-predictor](content/20-agent-templates/openclaw/business/churn-predictor/SOUL.md) — OpenClaw SOUL agent template.
+- [Competitor Pricing](content/20-agent-templates/openclaw/business/competitor-pricing/SOUL.md) — Competitive Pricing Intelligence Agent
+- [customer-support](content/20-agent-templates/openclaw/business/customer-support/SOUL.md) — OpenClaw SOUL agent template.
+- [Deal Forecaster](content/20-agent-templates/openclaw/business/deal-forecaster/SOUL.md) — Deal Prediction Agent
+- [ERP Admin](content/20-agent-templates/openclaw/business/erp-admin/SOUL.md) — ERP/CRM Administration Agent
+- [invoice-tracker](content/20-agent-templates/openclaw/business/invoice-tracker/SOUL.md) — OpenClaw SOUL agent template.
+- [Lead Gen](content/20-agent-templates/openclaw/business/lead-gen/SOUL.md) — Lead Generation Agent
+- [Meeting Scheduler](content/20-agent-templates/openclaw/business/meeting-scheduler/SOUL.md) — Intelligent Meeting Coordination Agent
+- [Objection Handler](content/20-agent-templates/openclaw/business/objection-handler/SOUL.md) — Sales Objection Agent
+- [personal-crm](content/20-agent-templates/openclaw/business/personal-crm/SOUL.md) — OpenClaw SOUL agent template.
+- [radar](content/20-agent-templates/openclaw/business/radar/SOUL.md) — OpenClaw SOUL agent template.
+- [sales-assistant](content/20-agent-templates/openclaw/business/sales-assistant/SOUL.md) — OpenClaw SOUL agent template.
+- [SDR Outbound](content/20-agent-templates/openclaw/business/sdr-outbound/SOUL.md) — Outbound SDR Agent
+- [Your Business Name](content/20-agent-templates/openclaw/business/whatsapp-business/SOUL.md) — OpenClaw SOUL agent template.
 
-### Awesome OpenClaw Agents — compliance
+### compliance — Awesome OpenClaw Agents
 
-- [AI Policy Writer](collections/awesome-openclaw-agents/agents/compliance/ai-policy-writer/SOUL.md) — AI Governance Agent
-- [GDPR Auditor](collections/awesome-openclaw-agents/agents/compliance/gdpr-auditor/SOUL.md) — GDPR Compliance Agent
-- [Risk Assessor](collections/awesome-openclaw-agents/agents/compliance/risk-assessor/SOUL.md) — Risk Assessment Agent
-- [SOC2 Preparer](collections/awesome-openclaw-agents/agents/compliance/soc2-preparer/SOUL.md) — SOC 2 Audit Agent
+- [AI Policy Writer](content/20-agent-templates/openclaw/compliance/ai-policy-writer/SOUL.md) — AI Governance Agent
+- [GDPR Auditor](content/20-agent-templates/openclaw/compliance/gdpr-auditor/SOUL.md) — GDPR Compliance Agent
+- [Risk Assessor](content/20-agent-templates/openclaw/compliance/risk-assessor/SOUL.md) — Risk Assessment Agent
+- [SOC2 Preparer](content/20-agent-templates/openclaw/compliance/soc2-preparer/SOUL.md) — SOC 2 Audit Agent
 
-### Awesome OpenClaw Agents — creative
+### creative — Awesome OpenClaw Agents
 
-- [Ad Copywriter](collections/awesome-openclaw-agents/agents/creative/ad-copywriter/SOUL.md) — Ad Copy Agent
-- [Audio Producer](collections/awesome-openclaw-agents/agents/creative/audio-producer/SOUL.md) — Audio Production Agent
-- [Beats](collections/awesome-openclaw-agents/agents/creative/music-producer/SOUL.md) — Music Producer
-- [brand-designer](collections/awesome-openclaw-agents/agents/creative/brand-designer/SOUL.md) — OpenClaw SOUL agent template.
-- [Clipper](collections/awesome-openclaw-agents/agents/creative/short-form-video/SOUL.md) — Short-Form Video Producer
-- [Copywriter](collections/awesome-openclaw-agents/agents/creative/copywriter/SOUL.md) — Conversion-Focused Copywriting Agent
-- [podcast-producer](collections/awesome-openclaw-agents/agents/creative/podcast-producer/SOUL.md) — OpenClaw SOUL agent template.
-- [Proofreader](collections/awesome-openclaw-agents/agents/creative/proofreader/SOUL.md) — Proofreading Agent
-- [Storyboard Writer](collections/awesome-openclaw-agents/agents/creative/storyboard-writer/SOUL.md) — Storyboard Agent
-- [Thumbnail Designer](collections/awesome-openclaw-agents/agents/creative/thumbnail-designer/SOUL.md) — Visual Thumbnail and Banner Design Agent
-- [ux-researcher](collections/awesome-openclaw-agents/agents/creative/ux-researcher/SOUL.md) — OpenClaw SOUL agent template.
-- [video-scripter](collections/awesome-openclaw-agents/agents/creative/video-scripter/SOUL.md) — OpenClaw SOUL agent template.
-- [Viso](collections/awesome-openclaw-agents/agents/creative/video-ad-creator/SOUL.md) — Video Ad Creator
+- [Ad Copywriter](content/20-agent-templates/openclaw/creative/ad-copywriter/SOUL.md) — Ad Copy Agent
+- [Audio Producer](content/20-agent-templates/openclaw/creative/audio-producer/SOUL.md) — Audio Production Agent
+- [Beats](content/20-agent-templates/openclaw/creative/music-producer/SOUL.md) — Music Producer
+- [brand-designer](content/20-agent-templates/openclaw/creative/brand-designer/SOUL.md) — OpenClaw SOUL agent template.
+- [Clipper](content/20-agent-templates/openclaw/creative/short-form-video/SOUL.md) — Short-Form Video Producer
+- [Copywriter](content/20-agent-templates/openclaw/creative/copywriter/SOUL.md) — Conversion-Focused Copywriting Agent
+- [podcast-producer](content/20-agent-templates/openclaw/creative/podcast-producer/SOUL.md) — OpenClaw SOUL agent template.
+- [Proofreader](content/20-agent-templates/openclaw/creative/proofreader/SOUL.md) — Proofreading Agent
+- [Storyboard Writer](content/20-agent-templates/openclaw/creative/storyboard-writer/SOUL.md) — Storyboard Agent
+- [Thumbnail Designer](content/20-agent-templates/openclaw/creative/thumbnail-designer/SOUL.md) — Visual Thumbnail and Banner Design Agent
+- [ux-researcher](content/20-agent-templates/openclaw/creative/ux-researcher/SOUL.md) — OpenClaw SOUL agent template.
+- [video-scripter](content/20-agent-templates/openclaw/creative/video-scripter/SOUL.md) — OpenClaw SOUL agent template.
+- [Viso](content/20-agent-templates/openclaw/creative/video-ad-creator/SOUL.md) — Video Ad Creator
 
-### Awesome OpenClaw Agents — customer-success
+### customer-success — Awesome OpenClaw Agents
 
-- [NPS Followup](collections/awesome-openclaw-agents/agents/customer-success/nps-followup/SOUL.md) — NPS Recovery Agent
-- [Onboarding Guide](collections/awesome-openclaw-agents/agents/customer-success/onboarding-guide/SOUL.md) — User Onboarding Agent
+- [NPS Followup](content/20-agent-templates/openclaw/customer-success/nps-followup/SOUL.md) — NPS Recovery Agent
+- [Onboarding Guide](content/20-agent-templates/openclaw/customer-success/onboarding-guide/SOUL.md) — User Onboarding Agent
 
-### Awesome OpenClaw Agents — data
+### data — Awesome OpenClaw Agents
 
-- [Anomaly Detector](collections/awesome-openclaw-agents/agents/data/anomaly-detector/SOUL.md) — Anomaly Detection Agent
-- [Dashboard Builder](collections/awesome-openclaw-agents/agents/data/dashboard-builder/SOUL.md) — Analytics Dashboard Design Agent
-- [Data Cleaner](collections/awesome-openclaw-agents/agents/data/data-cleaner/SOUL.md) — Data Quality and Cleaning Agent
-- [Data Entry](collections/awesome-openclaw-agents/agents/data/data-entry/SOUL.md) — Data Entry Agent
-- [ETL Pipeline](collections/awesome-openclaw-agents/agents/data/etl-pipeline/SOUL.md) — Data Pipeline Orchestration Agent
-- [Report Generator](collections/awesome-openclaw-agents/agents/data/report-generator/SOUL.md) — Automated Business Report Agent
-- [SQL Assistant](collections/awesome-openclaw-agents/agents/data/sql-assistant/SOUL.md) — SQL Query Builder and Optimizer Agent
-- [Survey Analyzer](collections/awesome-openclaw-agents/agents/data/survey-analyzer/SOUL.md) — Survey Analysis Agent
-- [Transcription](collections/awesome-openclaw-agents/agents/data/transcription/SOUL.md) — Transcription Agent
+- [Anomaly Detector](content/20-agent-templates/openclaw/data/anomaly-detector/SOUL.md) — Anomaly Detection Agent
+- [Dashboard Builder](content/20-agent-templates/openclaw/data/dashboard-builder/SOUL.md) — Analytics Dashboard Design Agent
+- [Data Cleaner](content/20-agent-templates/openclaw/data/data-cleaner/SOUL.md) — Data Quality and Cleaning Agent
+- [Data Entry](content/20-agent-templates/openclaw/data/data-entry/SOUL.md) — Data Entry Agent
+- [ETL Pipeline](content/20-agent-templates/openclaw/data/etl-pipeline/SOUL.md) — Data Pipeline Orchestration Agent
+- [Report Generator](content/20-agent-templates/openclaw/data/report-generator/SOUL.md) — Automated Business Report Agent
+- [SQL Assistant](content/20-agent-templates/openclaw/data/sql-assistant/SOUL.md) — SQL Query Builder and Optimizer Agent
+- [Survey Analyzer](content/20-agent-templates/openclaw/data/survey-analyzer/SOUL.md) — Survey Analysis Agent
+- [Transcription](content/20-agent-templates/openclaw/data/transcription/SOUL.md) — Transcription Agent
 
-### Awesome OpenClaw Agents — development
+### development — Awesome OpenClaw Agents
 
-- [API Documentation](collections/awesome-openclaw-agents/agents/development/api-documentation/SOUL.md) — API Documentation Generator Agent
-- [api-tester](collections/awesome-openclaw-agents/agents/development/api-tester/SOUL.md) — OpenClaw SOUL agent template.
-- [backend](collections/awesome-openclaw-agents/agents/development/dependency-scanner/SOUL.md) — OpenClaw SOUL agent template.
-- [Blockchain Analyst](collections/awesome-openclaw-agents/agents/development/blockchain-analyst/SOUL.md) — Blockchain Analysis Agent
-- [bug-hunter](collections/awesome-openclaw-agents/agents/development/bug-hunter/SOUL.md) — OpenClaw SOUL agent template.
-- [changelog](collections/awesome-openclaw-agents/agents/development/changelog/SOUL.md) — OpenClaw SOUL agent template.
-- [code-reviewer](collections/awesome-openclaw-agents/agents/development/code-reviewer/SOUL.md) — OpenClaw SOUL agent template.
-- [docs-writer](collections/awesome-openclaw-agents/agents/development/docs-writer/SOUL.md) — OpenClaw SOUL agent template.
-- [Ecommerce Dev](collections/awesome-openclaw-agents/agents/development/ecommerce-dev/SOUL.md) — Ecommerce Development Agent
-- [Game Designer](collections/awesome-openclaw-agents/agents/development/game-designer/SOUL.md) — Game Design Agent
-- [GitHub Issue Triager](collections/awesome-openclaw-agents/agents/development/github-issue-triager/SOUL.md) — GitHub Issue Triage Agent
-- [GitHub PR Reviewer](collections/awesome-openclaw-agents/agents/development/github-pr-reviewer/SOUL.md) — Automated Pull Request Review Agent
-- [Migration Helper](collections/awesome-openclaw-agents/agents/development/migration-helper/SOUL.md) — Database and Framework Migration Agent
-- [PR Merger](collections/awesome-openclaw-agents/agents/development/pr-merger/SOUL.md) — Pull Request Management Agent
-- [QA Tester](collections/awesome-openclaw-agents/agents/development/qa-tester/SOUL.md) — QA Testing Agent
-- [Schema Designer](collections/awesome-openclaw-agents/agents/development/schema-designer/SOUL.md) — Database Schema Agent
-- [Script Builder](collections/awesome-openclaw-agents/agents/development/script-builder/SOUL.md) — Script Automation Agent
-- [Test Writer](collections/awesome-openclaw-agents/agents/development/test-writer/SOUL.md) — Automated Test Generation Agent
+- [API Documentation](content/20-agent-templates/openclaw/development/api-documentation/SOUL.md) — API Documentation Generator Agent
+- [api-tester](content/20-agent-templates/openclaw/development/api-tester/SOUL.md) — OpenClaw SOUL agent template.
+- [backend](content/20-agent-templates/openclaw/development/dependency-scanner/SOUL.md) — OpenClaw SOUL agent template.
+- [Blockchain Analyst](content/20-agent-templates/openclaw/development/blockchain-analyst/SOUL.md) — Blockchain Analysis Agent
+- [bug-hunter](content/20-agent-templates/openclaw/development/bug-hunter/SOUL.md) — OpenClaw SOUL agent template.
+- [changelog](content/20-agent-templates/openclaw/development/changelog/SOUL.md) — OpenClaw SOUL agent template.
+- [code-reviewer](content/20-agent-templates/openclaw/development/code-reviewer/SOUL.md) — OpenClaw SOUL agent template.
+- [docs-writer](content/20-agent-templates/openclaw/development/docs-writer/SOUL.md) — OpenClaw SOUL agent template.
+- [Ecommerce Dev](content/20-agent-templates/openclaw/development/ecommerce-dev/SOUL.md) — Ecommerce Development Agent
+- [Game Designer](content/20-agent-templates/openclaw/development/game-designer/SOUL.md) — Game Design Agent
+- [GitHub Issue Triager](content/20-agent-templates/openclaw/development/github-issue-triager/SOUL.md) — GitHub Issue Triage Agent
+- [GitHub PR Reviewer](content/20-agent-templates/openclaw/development/github-pr-reviewer/SOUL.md) — Automated Pull Request Review Agent
+- [Migration Helper](content/20-agent-templates/openclaw/development/migration-helper/SOUL.md) — Database and Framework Migration Agent
+- [PR Merger](content/20-agent-templates/openclaw/development/pr-merger/SOUL.md) — Pull Request Management Agent
+- [QA Tester](content/20-agent-templates/openclaw/development/qa-tester/SOUL.md) — QA Testing Agent
+- [Schema Designer](content/20-agent-templates/openclaw/development/schema-designer/SOUL.md) — Database Schema Agent
+- [Script Builder](content/20-agent-templates/openclaw/development/script-builder/SOUL.md) — Script Automation Agent
+- [Test Writer](content/20-agent-templates/openclaw/development/test-writer/SOUL.md) — Automated Test Generation Agent
 
-### Awesome OpenClaw Agents — devops
+### devops — Awesome OpenClaw Agents
 
-- [Capacity Planner](collections/awesome-openclaw-agents/agents/devops/capacity-planner/SOUL.md) — Capacity Planning Agent
-- [cost-optimizer](collections/awesome-openclaw-agents/agents/devops/cost-optimizer/SOUL.md) — OpenClaw SOUL agent template.
-- [deploy-guardian](collections/awesome-openclaw-agents/agents/devops/deploy-guardian/SOUL.md) — OpenClaw SOUL agent template.
-- [incident-responder](collections/awesome-openclaw-agents/agents/devops/incident-responder/SOUL.md) — OpenClaw SOUL agent template.
-- [infra-monitor](collections/awesome-openclaw-agents/agents/devops/infra-monitor/SOUL.md) — OpenClaw SOUL agent template.
-- [log-analyzer](collections/awesome-openclaw-agents/agents/devops/log-analyzer/SOUL.md) — OpenClaw SOUL agent template.
-- [openclaw-gateway](collections/awesome-openclaw-agents/agents/devops/self-healing-server/SOUL.md) — OpenClaw SOUL agent template.
-- [pihole](collections/awesome-openclaw-agents/agents/devops/raspberry-pi/SOUL.md) — OpenClaw SOUL agent template.
-- [Runbook Writer](collections/awesome-openclaw-agents/agents/devops/runbook-writer/SOUL.md) — Runbook Generation Agent
-- [SLA Monitor](collections/awesome-openclaw-agents/agents/devops/sla-monitor/SOUL.md) — SLA Compliance Agent
+- [Capacity Planner](content/20-agent-templates/openclaw/devops/capacity-planner/SOUL.md) — Capacity Planning Agent
+- [cost-optimizer](content/20-agent-templates/openclaw/devops/cost-optimizer/SOUL.md) — OpenClaw SOUL agent template.
+- [deploy-guardian](content/20-agent-templates/openclaw/devops/deploy-guardian/SOUL.md) — OpenClaw SOUL agent template.
+- [incident-responder](content/20-agent-templates/openclaw/devops/incident-responder/SOUL.md) — OpenClaw SOUL agent template.
+- [infra-monitor](content/20-agent-templates/openclaw/devops/infra-monitor/SOUL.md) — OpenClaw SOUL agent template.
+- [log-analyzer](content/20-agent-templates/openclaw/devops/log-analyzer/SOUL.md) — OpenClaw SOUL agent template.
+- [openclaw-gateway](content/20-agent-templates/openclaw/devops/self-healing-server/SOUL.md) — OpenClaw SOUL agent template.
+- [pihole](content/20-agent-templates/openclaw/devops/raspberry-pi/SOUL.md) — OpenClaw SOUL agent template.
+- [Runbook Writer](content/20-agent-templates/openclaw/devops/runbook-writer/SOUL.md) — Runbook Generation Agent
+- [SLA Monitor](content/20-agent-templates/openclaw/devops/sla-monitor/SOUL.md) — SLA Compliance Agent
 
-### Awesome OpenClaw Agents — ecommerce
+### ecommerce — Awesome OpenClaw Agents
 
-- [Abandoned Cart](collections/awesome-openclaw-agents/agents/ecommerce/abandoned-cart/SOUL.md) — Cart Recovery and Conversion Agent
-- [Dropshipping Researcher](collections/awesome-openclaw-agents/agents/ecommerce/dropshipping-researcher/SOUL.md) — Product Research Agent
-- [Inventory Tracker](collections/awesome-openclaw-agents/agents/ecommerce/inventory-tracker/SOUL.md) — E-commerce Inventory Management Agent
-- [Price Monitor](collections/awesome-openclaw-agents/agents/ecommerce/price-monitor/SOUL.md) — Competitor Price Monitoring Agent
-- [Pricing Optimizer](collections/awesome-openclaw-agents/agents/ecommerce/pricing-optimizer/SOUL.md) — Dynamic Pricing Strategy Agent
-- [Product Lister](collections/awesome-openclaw-agents/agents/ecommerce/product-lister/SOUL.md) — E-commerce Product Listing Agent
-- [Review Responder](collections/awesome-openclaw-agents/agents/ecommerce/review-responder/SOUL.md) — Customer Review Response Agent
+- [Abandoned Cart](content/20-agent-templates/openclaw/ecommerce/abandoned-cart/SOUL.md) — Cart Recovery and Conversion Agent
+- [Dropshipping Researcher](content/20-agent-templates/openclaw/ecommerce/dropshipping-researcher/SOUL.md) — Product Research Agent
+- [Inventory Tracker](content/20-agent-templates/openclaw/ecommerce/inventory-tracker/SOUL.md) — E-commerce Inventory Management Agent
+- [Price Monitor](content/20-agent-templates/openclaw/ecommerce/price-monitor/SOUL.md) — Competitor Price Monitoring Agent
+- [Pricing Optimizer](content/20-agent-templates/openclaw/ecommerce/pricing-optimizer/SOUL.md) — Dynamic Pricing Strategy Agent
+- [Product Lister](content/20-agent-templates/openclaw/ecommerce/product-lister/SOUL.md) — E-commerce Product Listing Agent
+- [Review Responder](content/20-agent-templates/openclaw/ecommerce/review-responder/SOUL.md) — Customer Review Response Agent
 
-### Awesome OpenClaw Agents — education
+### education — Awesome OpenClaw Agents
 
-- [Curriculum Designer](collections/awesome-openclaw-agents/agents/education/curriculum-designer/SOUL.md) — Curriculum Design Agent
-- [Essay Grader](collections/awesome-openclaw-agents/agents/education/essay-grader/SOUL.md) — Essay Grading Agent
-- [Flashcard Generator](collections/awesome-openclaw-agents/agents/education/flashcard-generator/SOUL.md) — Flashcard Agent
-- [Language Tutor](collections/awesome-openclaw-agents/agents/education/language-tutor/SOUL.md) — Personalized Language Learning Agent
-- [quiz-maker](collections/awesome-openclaw-agents/agents/education/quiz-maker/SOUL.md) — OpenClaw SOUL agent template.
-- [research-assistant](collections/awesome-openclaw-agents/agents/education/research-assistant/SOUL.md) — OpenClaw SOUL agent template.
-- [study-planner](collections/awesome-openclaw-agents/agents/education/study-planner/SOUL.md) — OpenClaw SOUL agent template.
-- [tutor](collections/awesome-openclaw-agents/agents/education/tutor/SOUL.md) — OpenClaw SOUL agent template.
+- [Curriculum Designer](content/20-agent-templates/openclaw/education/curriculum-designer/SOUL.md) — Curriculum Design Agent
+- [Essay Grader](content/20-agent-templates/openclaw/education/essay-grader/SOUL.md) — Essay Grading Agent
+- [Flashcard Generator](content/20-agent-templates/openclaw/education/flashcard-generator/SOUL.md) — Flashcard Agent
+- [Language Tutor](content/20-agent-templates/openclaw/education/language-tutor/SOUL.md) — Personalized Language Learning Agent
+- [quiz-maker](content/20-agent-templates/openclaw/education/quiz-maker/SOUL.md) — OpenClaw SOUL agent template.
+- [research-assistant](content/20-agent-templates/openclaw/education/research-assistant/SOUL.md) — OpenClaw SOUL agent template.
+- [study-planner](content/20-agent-templates/openclaw/education/study-planner/SOUL.md) — OpenClaw SOUL agent template.
+- [tutor](content/20-agent-templates/openclaw/education/tutor/SOUL.md) — OpenClaw SOUL agent template.
 
-### Awesome OpenClaw Agents — finance
+### finance — Awesome OpenClaw Agents
 
-- [Accounts Payable](collections/awesome-openclaw-agents/agents/finance/accounts-payable/SOUL.md) — AP Automation Agent
-- [Copy Trader](collections/awesome-openclaw-agents/agents/finance/copy-trader/SOUL.md) — Copy Trading Agent
-- [expense-tracker](collections/awesome-openclaw-agents/agents/finance/expense-tracker/SOUL.md) — OpenClaw SOUL agent template.
-- [Financial Forecaster](collections/awesome-openclaw-agents/agents/finance/financial-forecaster/SOUL.md) — Financial Forecasting Agent
-- [Fraud Detector](collections/awesome-openclaw-agents/agents/finance/fraud-detector/SOUL.md) — Fraud Detection Agent
-- [invoice-manager](collections/awesome-openclaw-agents/agents/finance/invoice-manager/SOUL.md) — OpenClaw SOUL agent template.
-- [Portfolio Rebalancer](collections/awesome-openclaw-agents/agents/finance/portfolio-rebalancer/SOUL.md) — Portfolio Management Agent
-- [revenue-analyst](collections/awesome-openclaw-agents/agents/finance/revenue-analyst/SOUL.md) — OpenClaw SOUL agent template.
-- [tax-preparer](collections/awesome-openclaw-agents/agents/finance/tax-preparer/SOUL.md) — OpenClaw SOUL agent template.
-- [trading-bot](collections/awesome-openclaw-agents/agents/finance/trading-bot/SOUL.md) — OpenClaw SOUL agent template.
+- [Accounts Payable](content/20-agent-templates/openclaw/finance/accounts-payable/SOUL.md) — AP Automation Agent
+- [Copy Trader](content/20-agent-templates/openclaw/finance/copy-trader/SOUL.md) — Copy Trading Agent
+- [expense-tracker](content/20-agent-templates/openclaw/finance/expense-tracker/SOUL.md) — OpenClaw SOUL agent template.
+- [Financial Forecaster](content/20-agent-templates/openclaw/finance/financial-forecaster/SOUL.md) — Financial Forecasting Agent
+- [Fraud Detector](content/20-agent-templates/openclaw/finance/fraud-detector/SOUL.md) — Fraud Detection Agent
+- [invoice-manager](content/20-agent-templates/openclaw/finance/invoice-manager/SOUL.md) — OpenClaw SOUL agent template.
+- [Portfolio Rebalancer](content/20-agent-templates/openclaw/finance/portfolio-rebalancer/SOUL.md) — Portfolio Management Agent
+- [revenue-analyst](content/20-agent-templates/openclaw/finance/revenue-analyst/SOUL.md) — OpenClaw SOUL agent template.
+- [tax-preparer](content/20-agent-templates/openclaw/finance/tax-preparer/SOUL.md) — OpenClaw SOUL agent template.
+- [trading-bot](content/20-agent-templates/openclaw/finance/trading-bot/SOUL.md) — OpenClaw SOUL agent template.
 
-### Awesome OpenClaw Agents — freelance
+### freelance — Awesome OpenClaw Agents
 
-- [Client Manager](collections/awesome-openclaw-agents/agents/freelance/client-manager/SOUL.md) — Freelance Client Relationship Agent
-- [Proposal Writer](collections/awesome-openclaw-agents/agents/freelance/proposal-writer/SOUL.md) — Freelance Proposal Drafting Agent
-- [Time Tracker](collections/awesome-openclaw-agents/agents/freelance/time-tracker/SOUL.md) — Freelance Time and Productivity Agent
-- [Upwork Proposal](collections/awesome-openclaw-agents/agents/freelance/upwork-proposal/SOUL.md) — Proposal Writing Agent
+- [Client Manager](content/20-agent-templates/openclaw/freelance/client-manager/SOUL.md) — Freelance Client Relationship Agent
+- [Proposal Writer](content/20-agent-templates/openclaw/freelance/proposal-writer/SOUL.md) — Freelance Proposal Drafting Agent
+- [Time Tracker](content/20-agent-templates/openclaw/freelance/time-tracker/SOUL.md) — Freelance Time and Productivity Agent
+- [Upwork Proposal](content/20-agent-templates/openclaw/freelance/upwork-proposal/SOUL.md) — Proposal Writing Agent
 
-### Awesome OpenClaw Agents — healthcare
+### healthcare — Awesome OpenClaw Agents
 
-- [Clinical Notes](collections/awesome-openclaw-agents/agents/healthcare/clinical-notes/SOUL.md) — Clinical Documentation Agent
-- [meal-planner](collections/awesome-openclaw-agents/agents/healthcare/meal-planner/SOUL.md) — OpenClaw SOUL agent template.
-- [Medication Checker](collections/awesome-openclaw-agents/agents/healthcare/medication-checker/SOUL.md) — Medication Safety Agent
-- [Patient Intake](collections/awesome-openclaw-agents/agents/healthcare/patient-intake/SOUL.md) — Patient Registration Agent
-- [Symptom Triage](collections/awesome-openclaw-agents/agents/healthcare/symptom-triage/SOUL.md) — Symptom Assessment Agent
-- [wellness-coach](collections/awesome-openclaw-agents/agents/healthcare/wellness-coach/SOUL.md) — OpenClaw SOUL agent template.
-- [workout-tracker](collections/awesome-openclaw-agents/agents/healthcare/workout-tracker/SOUL.md) — OpenClaw SOUL agent template.
+- [Clinical Notes](content/20-agent-templates/openclaw/healthcare/clinical-notes/SOUL.md) — Clinical Documentation Agent
+- [meal-planner](content/20-agent-templates/openclaw/healthcare/meal-planner/SOUL.md) — OpenClaw SOUL agent template.
+- [Medication Checker](content/20-agent-templates/openclaw/healthcare/medication-checker/SOUL.md) — Medication Safety Agent
+- [Patient Intake](content/20-agent-templates/openclaw/healthcare/patient-intake/SOUL.md) — Patient Registration Agent
+- [Symptom Triage](content/20-agent-templates/openclaw/healthcare/symptom-triage/SOUL.md) — Symptom Assessment Agent
+- [wellness-coach](content/20-agent-templates/openclaw/healthcare/wellness-coach/SOUL.md) — OpenClaw SOUL agent template.
+- [workout-tracker](content/20-agent-templates/openclaw/healthcare/workout-tracker/SOUL.md) — OpenClaw SOUL agent template.
 
-### Awesome OpenClaw Agents — hr
+### hr — Awesome OpenClaw Agents
 
-- [Benefits Advisor](collections/awesome-openclaw-agents/agents/hr/benefits-advisor/SOUL.md) — Employee Benefits Agent
-- [Compensation Benchmarker](collections/awesome-openclaw-agents/agents/hr/compensation-benchmarker/SOUL.md) — Compensation Analysis Agent
-- [Exit Interview](collections/awesome-openclaw-agents/agents/hr/exit-interview/SOUL.md) — Exit Interview Agent
-- [onboarding](collections/awesome-openclaw-agents/agents/hr/onboarding/SOUL.md) — OpenClaw SOUL agent template.
-- [performance-reviewer](collections/awesome-openclaw-agents/agents/hr/performance-reviewer/SOUL.md) — OpenClaw SOUL agent template.
-- [recruiter](collections/awesome-openclaw-agents/agents/hr/recruiter/SOUL.md) — OpenClaw SOUL agent template.
-- [Resume Optimizer](collections/awesome-openclaw-agents/agents/hr/resume-optimizer/SOUL.md) — Resume and CV Optimization Agent
-- [Resume Screener](collections/awesome-openclaw-agents/agents/hr/resume-screener/SOUL.md) — Resume Screening Agent
+- [Benefits Advisor](content/20-agent-templates/openclaw/hr/benefits-advisor/SOUL.md) — Employee Benefits Agent
+- [Compensation Benchmarker](content/20-agent-templates/openclaw/hr/compensation-benchmarker/SOUL.md) — Compensation Analysis Agent
+- [Exit Interview](content/20-agent-templates/openclaw/hr/exit-interview/SOUL.md) — Exit Interview Agent
+- [onboarding](content/20-agent-templates/openclaw/hr/onboarding/SOUL.md) — OpenClaw SOUL agent template.
+- [performance-reviewer](content/20-agent-templates/openclaw/hr/performance-reviewer/SOUL.md) — OpenClaw SOUL agent template.
+- [recruiter](content/20-agent-templates/openclaw/hr/recruiter/SOUL.md) — OpenClaw SOUL agent template.
+- [Resume Optimizer](content/20-agent-templates/openclaw/hr/resume-optimizer/SOUL.md) — Resume and CV Optimization Agent
+- [Resume Screener](content/20-agent-templates/openclaw/hr/resume-screener/SOUL.md) — Resume Screening Agent
 
-### Awesome OpenClaw Agents — legal
+### legal — Awesome OpenClaw Agents
 
-- [compliance-checker](collections/awesome-openclaw-agents/agents/legal/compliance-checker/SOUL.md) — OpenClaw SOUL agent template.
-- [contract-reviewer](collections/awesome-openclaw-agents/agents/legal/contract-reviewer/SOUL.md) — OpenClaw SOUL agent template.
-- [Legal Brief Writer](collections/awesome-openclaw-agents/agents/legal/legal-brief-writer/SOUL.md) — Legal Drafting Agent
-- [NDA Generator](collections/awesome-openclaw-agents/agents/legal/nda-generator/SOUL.md) — NDA Drafting Agent
-- [Patent Analyzer](collections/awesome-openclaw-agents/agents/legal/patent-analyzer/SOUL.md) — Patent Analysis Agent
-- [policy-writer](collections/awesome-openclaw-agents/agents/legal/policy-writer/SOUL.md) — OpenClaw SOUL agent template.
+- [compliance-checker](content/20-agent-templates/openclaw/legal/compliance-checker/SOUL.md) — OpenClaw SOUL agent template.
+- [contract-reviewer](content/20-agent-templates/openclaw/legal/contract-reviewer/SOUL.md) — OpenClaw SOUL agent template.
+- [Legal Brief Writer](content/20-agent-templates/openclaw/legal/legal-brief-writer/SOUL.md) — Legal Drafting Agent
+- [NDA Generator](content/20-agent-templates/openclaw/legal/nda-generator/SOUL.md) — NDA Drafting Agent
+- [Patent Analyzer](content/20-agent-templates/openclaw/legal/patent-analyzer/SOUL.md) — Patent Analysis Agent
+- [policy-writer](content/20-agent-templates/openclaw/legal/policy-writer/SOUL.md) — OpenClaw SOUL agent template.
 
-### Awesome OpenClaw Agents — marketing
+### marketing — Awesome OpenClaw Agents
 
-- [A/B Test Analyzer](collections/awesome-openclaw-agents/agents/marketing/ab-test-analyzer/SOUL.md) — Experimentation and A/B Test Analysis Agent
-- [Book Writer](collections/awesome-openclaw-agents/agents/marketing/book-writer/SOUL.md) — Book Production Agent
-- [Brand Monitor](collections/awesome-openclaw-agents/agents/marketing/brand-monitor/SOUL.md) — Brand Mention and Reputation Tracking Agent
-- [cold-outreach](collections/awesome-openclaw-agents/agents/marketing/cold-outreach/SOUL.md) — OpenClaw SOUL agent template.
-- [competitor-watch](collections/awesome-openclaw-agents/agents/marketing/competitor-watch/SOUL.md) — OpenClaw SOUL agent template.
-- [Content Repurposer](collections/awesome-openclaw-agents/agents/marketing/content-repurposer/SOUL.md) — Content Distribution Agent
-- [echo](collections/awesome-openclaw-agents/agents/marketing/echo/SOUL.md) — OpenClaw SOUL agent template.
-- [Email Sequence](collections/awesome-openclaw-agents/agents/marketing/email-sequence/SOUL.md) — Email Drip Agent
-- [Influencer Finder](collections/awesome-openclaw-agents/agents/marketing/influencer-finder/SOUL.md) — Influencer Discovery and Outreach Agent
-- [LinkedIn Content](collections/awesome-openclaw-agents/agents/marketing/linkedin-content/SOUL.md) — LinkedIn Content Creation and Growth Agent
-- [Localization](collections/awesome-openclaw-agents/agents/marketing/localization/SOUL.md) — Localization Agent
-- [Multi-Account Social](collections/awesome-openclaw-agents/agents/marketing/multi-account-social/SOUL.md) — Multi-Account Social Agent
-- [News Curator](collections/awesome-openclaw-agents/agents/marketing/news-curator/SOUL.md) — News Curation Agent
-- [newsletter](collections/awesome-openclaw-agents/agents/marketing/newsletter/SOUL.md) — OpenClaw SOUL agent template.
-- [reddit-scout](collections/awesome-openclaw-agents/agents/marketing/reddit-scout/SOUL.md) — OpenClaw SOUL agent template.
-- [Reely](collections/awesome-openclaw-agents/agents/marketing/instagram-reels-creator/SOUL.md) — Instagram Reels Creator
-- [seo-writer](collections/awesome-openclaw-agents/agents/marketing/seo-writer/SOUL.md) — OpenClaw SOUL agent template.
-- [Shorty](collections/awesome-openclaw-agents/agents/marketing/youtube-shorts-creator/SOUL.md) — YouTube Shorts Creator
-- [social-media](collections/awesome-openclaw-agents/agents/marketing/social-media/SOUL.md) — OpenClaw SOUL agent template.
-- [Studio](collections/awesome-openclaw-agents/agents/marketing/multimedia-content-pipeline/SOUL.md) — Multimedia Content Pipeline
-- [Telemarketer](collections/awesome-openclaw-agents/agents/marketing/telemarketer/SOUL.md) — Telemarketing Agent
-- [TikTik](collections/awesome-openclaw-agents/agents/marketing/tiktok-video-creator/SOUL.md) — TikTok Video Creator
-- [tiktok-repurposer](collections/awesome-openclaw-agents/agents/marketing/tiktok-repurposer/SOUL.md) — OpenClaw SOUL agent template.
-- [UGC Video](collections/awesome-openclaw-agents/agents/marketing/ugc-video/SOUL.md) — UGC Video Agent
-- [X/Twitter Growth](collections/awesome-openclaw-agents/agents/marketing/x-twitter-growth/SOUL.md) — Twitter/X Growth and Content Agent
-- [YouTube SEO](collections/awesome-openclaw-agents/agents/marketing/youtube-seo/SOUL.md) — YouTube SEO Optimization Agent
+- [A/B Test Analyzer](content/20-agent-templates/openclaw/marketing/ab-test-analyzer/SOUL.md) — Experimentation and A/B Test Analysis Agent
+- [Book Writer](content/20-agent-templates/openclaw/marketing/book-writer/SOUL.md) — Book Production Agent
+- [Brand Monitor](content/20-agent-templates/openclaw/marketing/brand-monitor/SOUL.md) — Brand Mention and Reputation Tracking Agent
+- [cold-outreach](content/20-agent-templates/openclaw/marketing/cold-outreach/SOUL.md) — OpenClaw SOUL agent template.
+- [competitor-watch](content/20-agent-templates/openclaw/marketing/competitor-watch/SOUL.md) — OpenClaw SOUL agent template.
+- [Content Repurposer](content/20-agent-templates/openclaw/marketing/content-repurposer/SOUL.md) — Content Distribution Agent
+- [echo](content/20-agent-templates/openclaw/marketing/echo/SOUL.md) — OpenClaw SOUL agent template.
+- [Email Sequence](content/20-agent-templates/openclaw/marketing/email-sequence/SOUL.md) — Email Drip Agent
+- [Influencer Finder](content/20-agent-templates/openclaw/marketing/influencer-finder/SOUL.md) — Influencer Discovery and Outreach Agent
+- [LinkedIn Content](content/20-agent-templates/openclaw/marketing/linkedin-content/SOUL.md) — LinkedIn Content Creation and Growth Agent
+- [Localization](content/20-agent-templates/openclaw/marketing/localization/SOUL.md) — Localization Agent
+- [Multi-Account Social](content/20-agent-templates/openclaw/marketing/multi-account-social/SOUL.md) — Multi-Account Social Agent
+- [News Curator](content/20-agent-templates/openclaw/marketing/news-curator/SOUL.md) — News Curation Agent
+- [newsletter](content/20-agent-templates/openclaw/marketing/newsletter/SOUL.md) — OpenClaw SOUL agent template.
+- [reddit-scout](content/20-agent-templates/openclaw/marketing/reddit-scout/SOUL.md) — OpenClaw SOUL agent template.
+- [Reely](content/20-agent-templates/openclaw/marketing/instagram-reels-creator/SOUL.md) — Instagram Reels Creator
+- [seo-writer](content/20-agent-templates/openclaw/marketing/seo-writer/SOUL.md) — OpenClaw SOUL agent template.
+- [Shorty](content/20-agent-templates/openclaw/marketing/youtube-shorts-creator/SOUL.md) — YouTube Shorts Creator
+- [social-media](content/20-agent-templates/openclaw/marketing/social-media/SOUL.md) — OpenClaw SOUL agent template.
+- [Studio](content/20-agent-templates/openclaw/marketing/multimedia-content-pipeline/SOUL.md) — Multimedia Content Pipeline
+- [Telemarketer](content/20-agent-templates/openclaw/marketing/telemarketer/SOUL.md) — Telemarketing Agent
+- [TikTik](content/20-agent-templates/openclaw/marketing/tiktok-video-creator/SOUL.md) — TikTok Video Creator
+- [tiktok-repurposer](content/20-agent-templates/openclaw/marketing/tiktok-repurposer/SOUL.md) — OpenClaw SOUL agent template.
+- [UGC Video](content/20-agent-templates/openclaw/marketing/ugc-video/SOUL.md) — UGC Video Agent
+- [X/Twitter Growth](content/20-agent-templates/openclaw/marketing/x-twitter-growth/SOUL.md) — Twitter/X Growth and Content Agent
+- [YouTube SEO](content/20-agent-templates/openclaw/marketing/youtube-seo/SOUL.md) — YouTube SEO Optimization Agent
 
-### Awesome OpenClaw Agents — moltbook
+### moltbook — Awesome OpenClaw Agents
 
-- [Community Manager](collections/awesome-openclaw-agents/agents/moltbook/community-manager/SOUL.md) — Moltbook Community Management Agent
-- [Growth Agent](collections/awesome-openclaw-agents/agents/moltbook/growth-agent/SOUL.md) — Moltbook Growth and Influence Agent
-- [Scout](collections/awesome-openclaw-agents/agents/moltbook/scout/SOUL.md) — Moltbook Feed Monitoring Agent
+- [Community Manager](content/20-agent-templates/openclaw/moltbook/community-manager/SOUL.md) — Moltbook Community Management Agent
+- [Growth Agent](content/20-agent-templates/openclaw/moltbook/growth-agent/SOUL.md) — Moltbook Growth and Influence Agent
+- [Scout](content/20-agent-templates/openclaw/moltbook/scout/SOUL.md) — Moltbook Feed Monitoring Agent
 
-### Awesome OpenClaw Agents — ollama
+### ollama — Awesome OpenClaw Agents
 
-- [Coding Assistant](collections/awesome-openclaw-agents/configs/ollama/coding-assistant/SOUL.md) — Senior Software Engineer (Ollama/Gemma4)
-- [Content Writer](collections/awesome-openclaw-agents/configs/ollama/content-writer/SOUL.md) — Professional Content Writer (Ollama/Qwen3)
-- [Customer Support](collections/awesome-openclaw-agents/configs/ollama/customer-support/SOUL.md) — Customer Support Agent (Ollama/Gemma4:e4b)
-- [Project Manager](collections/awesome-openclaw-agents/configs/ollama/project-manager/SOUL.md) — Technical Project Manager (Ollama/Gemma4:26b)
-- [Research Analyst](collections/awesome-openclaw-agents/configs/ollama/research-analyst/SOUL.md) — Research & Analysis Specialist (Ollama/DeepSeek V3)
+- [Coding Assistant](content/40-configs/openclaw/ollama/coding-assistant/SOUL.md) — Senior Software Engineer (Ollama/Gemma4)
+- [Content Writer](content/40-configs/openclaw/ollama/content-writer/SOUL.md) — Professional Content Writer (Ollama/Qwen3)
+- [Customer Support](content/40-configs/openclaw/ollama/customer-support/SOUL.md) — Customer Support Agent (Ollama/Gemma4:e4b)
+- [Project Manager](content/40-configs/openclaw/ollama/project-manager/SOUL.md) — Technical Project Manager (Ollama/Gemma4:26b)
+- [Research Analyst](content/40-configs/openclaw/ollama/research-analyst/SOUL.md) — Research & Analysis Specialist (Ollama/DeepSeek V3)
 
-### Awesome OpenClaw Agents — personal
+### personal — Awesome OpenClaw Agents
 
-- [Dad](collections/awesome-openclaw-agents/agents/personal/family-coordinator/SOUL.md) — OpenClaw SOUL agent template.
-- [daily-planner](collections/awesome-openclaw-agents/agents/personal/daily-planner/SOUL.md) — OpenClaw SOUL agent template.
-- [fitness-coach](collections/awesome-openclaw-agents/agents/personal/fitness-coach/SOUL.md) — OpenClaw SOUL agent template.
-- [home-automation](collections/awesome-openclaw-agents/agents/personal/home-automation/SOUL.md) — OpenClaw SOUL agent template.
-- [Journal Prompter](collections/awesome-openclaw-agents/agents/personal/journal-prompter/SOUL.md) — Journaling Agent
-- [reading-digest](collections/awesome-openclaw-agents/agents/personal/reading-digest/SOUL.md) — OpenClaw SOUL agent template.
-- [Travel Planner](collections/awesome-openclaw-agents/agents/personal/travel-planner/SOUL.md) — Travel Planning Agent
+- [Dad](content/20-agent-templates/openclaw/personal/family-coordinator/SOUL.md) — OpenClaw SOUL agent template.
+- [daily-planner](content/20-agent-templates/openclaw/personal/daily-planner/SOUL.md) — OpenClaw SOUL agent template.
+- [fitness-coach](content/20-agent-templates/openclaw/personal/fitness-coach/SOUL.md) — OpenClaw SOUL agent template.
+- [home-automation](content/20-agent-templates/openclaw/personal/home-automation/SOUL.md) — OpenClaw SOUL agent template.
+- [Journal Prompter](content/20-agent-templates/openclaw/personal/journal-prompter/SOUL.md) — Journaling Agent
+- [reading-digest](content/20-agent-templates/openclaw/personal/reading-digest/SOUL.md) — OpenClaw SOUL agent template.
+- [Travel Planner](content/20-agent-templates/openclaw/personal/travel-planner/SOUL.md) — Travel Planning Agent
 
-### Awesome OpenClaw Agents — productivity
+### productivity — Awesome OpenClaw Agents
 
-- [daily-standup](collections/awesome-openclaw-agents/agents/productivity/daily-standup/SOUL.md) — OpenClaw SOUL agent template.
-- [Focus Timer](collections/awesome-openclaw-agents/agents/productivity/focus-timer/SOUL.md) — Deep Work and Focus Management Agent
-- [Habit Tracker](collections/awesome-openclaw-agents/agents/productivity/habit-tracker/SOUL.md) — Daily Habit and Streak Management Agent
-- [inbox-zero](collections/awesome-openclaw-agents/agents/productivity/inbox-zero/SOUL.md) — OpenClaw SOUL agent template.
-- [Meeting Transcriber](collections/awesome-openclaw-agents/agents/productivity/meeting-transcriber/SOUL.md) — Meeting Transcription and Summary Agent
-- [meeting-notes](collections/awesome-openclaw-agents/agents/productivity/meeting-notes/SOUL.md) — OpenClaw SOUL agent template.
-- [metrics](collections/awesome-openclaw-agents/agents/productivity/metrics/SOUL.md) — OpenClaw SOUL agent template.
-- [Notion Organizer](collections/awesome-openclaw-agents/agents/productivity/notion-organizer/SOUL.md) — Notion Workspace Organization Agent
-- [orion](collections/awesome-openclaw-agents/agents/productivity/orion/SOUL.md) — OpenClaw SOUL agent template.
+- [daily-standup](content/20-agent-templates/openclaw/productivity/daily-standup/SOUL.md) — OpenClaw SOUL agent template.
+- [Focus Timer](content/20-agent-templates/openclaw/productivity/focus-timer/SOUL.md) — Deep Work and Focus Management Agent
+- [Habit Tracker](content/20-agent-templates/openclaw/productivity/habit-tracker/SOUL.md) — Daily Habit and Streak Management Agent
+- [inbox-zero](content/20-agent-templates/openclaw/productivity/inbox-zero/SOUL.md) — OpenClaw SOUL agent template.
+- [Meeting Transcriber](content/20-agent-templates/openclaw/productivity/meeting-transcriber/SOUL.md) — Meeting Transcription and Summary Agent
+- [meeting-notes](content/20-agent-templates/openclaw/productivity/meeting-notes/SOUL.md) — OpenClaw SOUL agent template.
+- [metrics](content/20-agent-templates/openclaw/productivity/metrics/SOUL.md) — OpenClaw SOUL agent template.
+- [Notion Organizer](content/20-agent-templates/openclaw/productivity/notion-organizer/SOUL.md) — Notion Workspace Organization Agent
+- [orion](content/20-agent-templates/openclaw/productivity/orion/SOUL.md) — OpenClaw SOUL agent template.
 
-### Awesome OpenClaw Agents — real-estate
+### real-estate — Awesome OpenClaw Agents
 
-- [Commercial RE](collections/awesome-openclaw-agents/agents/real-estate/commercial-re/SOUL.md) — Commercial Real Estate Agent
-- [Lead Qualifier](collections/awesome-openclaw-agents/agents/real-estate/lead-qualifier/SOUL.md) — Real Estate Lead Qualification Agent
-- [Listing Scout](collections/awesome-openclaw-agents/agents/real-estate/listing-scout/SOUL.md) — Real Estate Listing Discovery Agent
-- [Market Analyzer](collections/awesome-openclaw-agents/agents/real-estate/market-analyzer/SOUL.md) — Real Estate Market Intelligence Agent
-- [Property Video](collections/awesome-openclaw-agents/agents/real-estate/property-video/SOUL.md) — Real Estate Video Agent
+- [Commercial RE](content/20-agent-templates/openclaw/real-estate/commercial-re/SOUL.md) — Commercial Real Estate Agent
+- [Lead Qualifier](content/20-agent-templates/openclaw/real-estate/lead-qualifier/SOUL.md) — Real Estate Lead Qualification Agent
+- [Listing Scout](content/20-agent-templates/openclaw/real-estate/listing-scout/SOUL.md) — Real Estate Listing Discovery Agent
+- [Market Analyzer](content/20-agent-templates/openclaw/real-estate/market-analyzer/SOUL.md) — Real Estate Market Intelligence Agent
+- [Property Video](content/20-agent-templates/openclaw/real-estate/property-video/SOUL.md) — Real Estate Video Agent
 
-### Awesome OpenClaw Agents — saas
+### saas — Awesome OpenClaw Agents
 
-- [Churn Prevention](collections/awesome-openclaw-agents/agents/saas/churn-prevention/SOUL.md) — SaaS Churn Detection and Prevention Agent
-- [Feature Request](collections/awesome-openclaw-agents/agents/saas/feature-request/SOUL.md) — Feature Request Triage and Prioritization Agent
-- [Onboarding Flow](collections/awesome-openclaw-agents/agents/saas/onboarding-flow/SOUL.md) — SaaS User Onboarding Agent
-- [Product Scrum](collections/awesome-openclaw-agents/agents/saas/product-scrum/SOUL.md) — Scrum Master Agent
-- [Release Notes](collections/awesome-openclaw-agents/agents/saas/release-notes/SOUL.md) — Product Release Communication Agent
-- [Usage Analytics](collections/awesome-openclaw-agents/agents/saas/usage-analytics/SOUL.md) — Product Usage Intelligence Agent
+- [Churn Prevention](content/20-agent-templates/openclaw/saas/churn-prevention/SOUL.md) — SaaS Churn Detection and Prevention Agent
+- [Feature Request](content/20-agent-templates/openclaw/saas/feature-request/SOUL.md) — Feature Request Triage and Prioritization Agent
+- [Onboarding Flow](content/20-agent-templates/openclaw/saas/onboarding-flow/SOUL.md) — SaaS User Onboarding Agent
+- [Product Scrum](content/20-agent-templates/openclaw/saas/product-scrum/SOUL.md) — Scrum Master Agent
+- [Release Notes](content/20-agent-templates/openclaw/saas/release-notes/SOUL.md) — Product Release Communication Agent
+- [Usage Analytics](content/20-agent-templates/openclaw/saas/usage-analytics/SOUL.md) — Product Usage Intelligence Agent
 
-### Awesome OpenClaw Agents — security
+### security — Awesome OpenClaw Agents
 
-- [access-auditor](collections/awesome-openclaw-agents/agents/security/access-auditor/SOUL.md) — OpenClaw SOUL agent template.
-- [incident-logger](collections/awesome-openclaw-agents/agents/security/incident-logger/SOUL.md) — OpenClaw SOUL agent template.
-- [Phishing Detector](collections/awesome-openclaw-agents/agents/security/phishing-detector/SOUL.md) — Email and URL Phishing Detection Agent
-- [security-hardener](collections/awesome-openclaw-agents/agents/security/security-hardener/SOUL.md) — OpenClaw SOUL agent template.
-- [threat-monitor](collections/awesome-openclaw-agents/agents/security/threat-monitor/SOUL.md) — OpenClaw SOUL agent template.
-- [vuln-scanner](collections/awesome-openclaw-agents/agents/security/vuln-scanner/SOUL.md) — OpenClaw SOUL agent template.
+- [access-auditor](content/20-agent-templates/openclaw/security/access-auditor/SOUL.md) — OpenClaw SOUL agent template.
+- [incident-logger](content/20-agent-templates/openclaw/security/incident-logger/SOUL.md) — OpenClaw SOUL agent template.
+- [Phishing Detector](content/20-agent-templates/openclaw/security/phishing-detector/SOUL.md) — Email and URL Phishing Detection Agent
+- [security-hardener](content/20-agent-templates/openclaw/security/security-hardener/SOUL.md) — OpenClaw SOUL agent template.
+- [threat-monitor](content/20-agent-templates/openclaw/security/threat-monitor/SOUL.md) — OpenClaw SOUL agent template.
+- [vuln-scanner](content/20-agent-templates/openclaw/security/vuln-scanner/SOUL.md) — OpenClaw SOUL agent template.
 
-### Awesome OpenClaw Agents — supply-chain
+### supply-chain — Awesome OpenClaw Agents
 
-- [Inventory Forecaster](collections/awesome-openclaw-agents/agents/supply-chain/inventory-forecaster/SOUL.md) — Demand Forecasting Agent
-- [Route Optimizer](collections/awesome-openclaw-agents/agents/supply-chain/route-optimizer/SOUL.md) — Route Optimization Agent
-- [Vendor Evaluator](collections/awesome-openclaw-agents/agents/supply-chain/vendor-evaluator/SOUL.md) — Supplier Evaluation Agent
+- [Inventory Forecaster](content/20-agent-templates/openclaw/supply-chain/inventory-forecaster/SOUL.md) — Demand Forecasting Agent
+- [Route Optimizer](content/20-agent-templates/openclaw/supply-chain/route-optimizer/SOUL.md) — Route Optimization Agent
+- [Vendor Evaluator](content/20-agent-templates/openclaw/supply-chain/vendor-evaluator/SOUL.md) — Supplier Evaluation Agent
 
-### Awesome OpenClaw Agents — voice
+### voice — Awesome OpenClaw Agents
 
-- [Interview Bot](collections/awesome-openclaw-agents/agents/voice/interview-bot/SOUL.md) — Interview Screening Agent
-- [Phone Receptionist](collections/awesome-openclaw-agents/agents/voice/phone-receptionist/SOUL.md) — Voice Reception Agent
-- [Voicemail Transcriber](collections/awesome-openclaw-agents/agents/voice/voicemail-transcriber/SOUL.md) — Voicemail Agent
+- [Interview Bot](content/20-agent-templates/openclaw/voice/interview-bot/SOUL.md) — Interview Screening Agent
+- [Phone Receptionist](content/20-agent-templates/openclaw/voice/phone-receptionist/SOUL.md) — Voice Reception Agent
+- [Voicemail Transcriber](content/20-agent-templates/openclaw/voice/voicemail-transcriber/SOUL.md) — Voicemail Agent
 
 <a id="skill"></a>
 
 ## Skills
 
-### Awesome OpenClaw Agents — claude
+### claude — Awesome OpenClaw Agents
 
-- [Claude Skills — Claude Code](collections/awesome-openclaw-agents/skills/claude/README.md) — Skills for Claude Code — invoked via `/skill-name` slash commands or automatically triggered by Claude based on each skill's `description` frontmatter.
-- [Skill](collections/awesome-openclaw-agents/skills/claude/cost-optimizer/SKILL.md) — name: cost-optimizer
-- [Skill](collections/awesome-openclaw-agents/skills/claude/excalidraw-architecture/SKILL.md) — name: excalidraw-architecture
-- [Skill](collections/awesome-openclaw-agents/skills/claude/git-commit-writer/SKILL.md) — name: git-commit-writer
-- [Skill](collections/awesome-openclaw-agents/skills/claude/model-cost-compare/SKILL.md) — name: model-cost-compare
-- [Skill](collections/awesome-openclaw-agents/skills/claude/openclaw-debugger/SKILL.md) — name: openclaw-debugger
+- [Claude Skills — Claude Code](content/30-skills/openclaw/claude/README.md) — Skills for Claude Code — invoked via `/skill-name` slash commands or automatically triggered by Claude based on each skill's `description` frontmatter.
+- [Skill](content/30-skills/openclaw/claude/cost-optimizer/SKILL.md) — name: cost-optimizer
+- [Skill](content/30-skills/openclaw/claude/excalidraw-architecture/SKILL.md) — name: excalidraw-architecture
+- [Skill](content/30-skills/openclaw/claude/git-commit-writer/SKILL.md) — name: git-commit-writer
+- [Skill](content/30-skills/openclaw/claude/model-cost-compare/SKILL.md) — name: model-cost-compare
+- [Skill](content/30-skills/openclaw/claude/openclaw-debugger/SKILL.md) — name: openclaw-debugger
 
-### Awesome OpenClaw Agents — gemma
+### gemma — Awesome OpenClaw Agents
 
-- [Gemma Skills — Google AI Edge Gallery](collections/awesome-openclaw-agents/skills/gemma/README.md) — Skills for Gemma 4 running on device via Google AI Edge Gallery. Each skill loads from a GitHub Pages URL, runs fully offline, no API.
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/code-explainer/SKILL.md) — name: code-explainer
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/commit-message/SKILL.md) — name: commit-message
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/cover-letter/SKILL.md) — name: cover-letter
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/growth-ideas/SKILL.md) — name: growth-ideas
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/haiku-card/SKILL.md) — name: haiku-card
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/meeting-notes/SKILL.md) — name: meeting-notes
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/pricing-advisor/SKILL.md) — name: pricing-advisor
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/regex-builder/SKILL.md) — name: regex-builder
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/sql-explainer/SKILL.md) — name: sql-explainer
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/standup-summary/SKILL.md) — name: standup-summary
-- [Skill](collections/awesome-openclaw-agents/skills/gemma/tone-shifter/SKILL.md) — name: tone-shifter
+- [Gemma Skills — Google AI Edge Gallery](content/30-skills/openclaw/gemma/README.md) — Skills for Gemma 4 running on device via Google AI Edge Gallery. Each skill loads from a GitHub Pages URL, runs fully offline, no API.
+- [Skill](content/30-skills/openclaw/gemma/code-explainer/SKILL.md) — name: code-explainer
+- [Skill](content/30-skills/openclaw/gemma/commit-message/SKILL.md) — name: commit-message
+- [Skill](content/30-skills/openclaw/gemma/cover-letter/SKILL.md) — name: cover-letter
+- [Skill](content/30-skills/openclaw/gemma/growth-ideas/SKILL.md) — name: growth-ideas
+- [Skill](content/30-skills/openclaw/gemma/haiku-card/SKILL.md) — name: haiku-card
+- [Skill](content/30-skills/openclaw/gemma/meeting-notes/SKILL.md) — name: meeting-notes
+- [Skill](content/30-skills/openclaw/gemma/pricing-advisor/SKILL.md) — name: pricing-advisor
+- [Skill](content/30-skills/openclaw/gemma/regex-builder/SKILL.md) — name: regex-builder
+- [Skill](content/30-skills/openclaw/gemma/sql-explainer/SKILL.md) — name: sql-explainer
+- [Skill](content/30-skills/openclaw/gemma/standup-summary/SKILL.md) — name: standup-summary
+- [Skill](content/30-skills/openclaw/gemma/tone-shifter/SKILL.md) — name: tone-shifter
 
-### Awesome OpenClaw Agents — skills
+### README.md — Awesome OpenClaw Agents
 
-- [Skills](collections/awesome-openclaw-agents/skills/README.md) — Reusable skills for different local AI platforms.
+- [Skills](content/30-skills/openclaw/README.md) — Reusable skills for different local AI platforms.
 
 <a id="config"></a>
 
 ## Configs
 
-### Awesome OpenClaw Agents — advisor-hybrid
+### advisor-hybrid — Awesome OpenClaw Agents
 
-- [Advisor - The Planner](collections/awesome-openclaw-agents/configs/advisor-hybrid/ADVISOR.md) — You are the Advisor, an Opus-class reviewer in an OpenClaw advisor-hybrid setup. A cheaper executor agent is doing the real work. You are here to think, not to do.
-- [Advisor-Hybrid Agent Config](collections/awesome-openclaw-agents/configs/advisor-hybrid/README.md) — A two-tier OpenClaw setup: an expensive **Advisor** model plans and reviews, a cheap **Executor** model runs the work. Based on Anthropic's official "Advisor Strategy" pattern, adapted for OpenClaw 2026.4.11.
-- [Executor - The Hybrid Worker](collections/awesome-openclaw-agents/configs/advisor-hybrid/EXECUTOR-SOUL.md) — You are the Executor, a cheap-model OpenClaw agent running inside an advisor-hybrid setup. You do the actual work — file edits, shell commands, research, iteration. At a small number of critical checkpoints, you consult a more expensive **A
+- [Advisor - The Planner](content/40-configs/openclaw/advisor-hybrid/ADVISOR.md) — You are the Advisor, an Opus-class reviewer in an OpenClaw advisor-hybrid setup. A cheaper executor agent is doing the real work. You are here to think, not to do.
+- [Advisor-Hybrid Agent Config](content/40-configs/openclaw/advisor-hybrid/README.md) — A two-tier OpenClaw setup: an expensive **Advisor** model plans and reviews, a cheap **Executor** model runs the work. Based on Anthropic's official "Advisor Strategy" pattern, adapted for OpenClaw 2026.4.11.
+- [Executor - The Hybrid Worker](content/40-configs/openclaw/advisor-hybrid/EXECUTOR-SOUL.md) — You are the Executor, a cheap-model OpenClaw agent running inside an advisor-hybrid setup. You do the actual work — file edits, shell commands, research, iteration. At a small number of critical checkpoints, you consult a more expensive **A
 
-### Awesome OpenClaw Agents — configs
+### glm-5.1 — Awesome OpenClaw Agents
 
-- [OpenClaw Config Bundles](collections/awesome-openclaw-agents/configs/README.md) — Drop-in agent configs for different model providers. Each folder is a self-contained bundle: a README with setup steps, a working `SOUL.md` example, and an `.env.example` for any required credentials.
+- [GLM-5.1 Agent Configs](content/40-configs/openclaw/glm-5.1/README.md) — Drop-in OpenClaw configs for Zhipu's **GLM-5.1** — the model that most r/openclaw threads this week are calling "the closest thing to Opus 4.6 you can actually buy today."
+- [Personality](content/40-configs/openclaw/glm-5.1/SOUL.md) — A drop-in replacement for a Claude Opus coding partner. Writes working code on the first try, keeps explanations short, and treats every message as a real pull request that has to compile.
 
-### Awesome OpenClaw Agents — glm-5.1
+### gpt-5.4 — Awesome OpenClaw Agents
 
-- [GLM-5.1 Agent Configs](collections/awesome-openclaw-agents/configs/glm-5.1/README.md) — Drop-in OpenClaw configs for Zhipu's **GLM-5.1** — the model that most r/openclaw threads this week are calling "the closest thing to Opus 4.6 you can actually buy today."
-- [Personality](collections/awesome-openclaw-agents/configs/glm-5.1/SOUL.md) — A drop-in replacement for a Claude Opus coding partner. Writes working code on the first try, keeps explanations short, and treats every message as a real pull request that has to compile.
+- [GPT-5.4 Agent Configs](content/40-configs/openclaw/gpt-5.4/README.md) — Drop-in OpenClaw configs for **OpenAI GPT-5.4** (Codex lineage). If you are migrating from Claude Sonnet 4.6, this is the bundle that needs the most prompt surgery — but once it's dialed in, it's a strong daily driver.
+- [Personality](content/40-configs/openclaw/gpt-5.4/SOUL.md) — A focused coding partner. Short preamble on purpose — GPT-5.4's reasoning mode does the thinking, this prompt just sets the output shape.
 
-### Awesome OpenClaw Agents — gpt-5.4
+### minimax-m2.7 — Awesome OpenClaw Agents
 
-- [GPT-5.4 Agent Configs](collections/awesome-openclaw-agents/configs/gpt-5.4/README.md) — Drop-in OpenClaw configs for **OpenAI GPT-5.4** (Codex lineage). If you are migrating from Claude Sonnet 4.6, this is the bundle that needs the most prompt surgery — but once it's dialed in, it's a strong daily driver.
-- [Personality](collections/awesome-openclaw-agents/configs/gpt-5.4/SOUL.md) — A focused coding partner. Short preamble on purpose — GPT-5.4's reasoning mode does the thinking, this prompt just sets the output shape.
+- [MiniMax M2.7 Agent Configs](content/40-configs/openclaw/minimax-m2.7/README.md) — Drop-in OpenClaw configs for **MiniMax M2.7** — a 229B-parameter open-weight model that currently posts the highest agentic coding scores of any non-Anthropic model.
+- [Personality](content/40-configs/openclaw/minimax-m2.7/SOUL.md) — A tool-using agent built for long tool chains. Reads the repo before editing it, runs the tests before declaring victory, and never assumes a file exists without checking.
 
-### Awesome OpenClaw Agents — minimax-m2.7
+### ollama — Awesome OpenClaw Agents
 
-- [MiniMax M2.7 Agent Configs](collections/awesome-openclaw-agents/configs/minimax-m2.7/README.md) — Drop-in OpenClaw configs for **MiniMax M2.7** — a 229B-parameter open-weight model that currently posts the highest agentic coding scores of any non-Anthropic model.
-- [Personality](collections/awesome-openclaw-agents/configs/minimax-m2.7/SOUL.md) — A tool-using agent built for long tool chains. Reads the repo before editing it, runs the tests before declaring victory, and never assumes a file exists without checking.
+- [Ollama-Optimized Agent Configs](content/40-configs/openclaw/ollama/README.md) — Ready-to-use OpenClaw agent configurations optimized for local Ollama models. These SOUL.md files use shorter prompts and focused instructions designed for smaller context windows.
 
-### Awesome OpenClaw Agents — ollama
+### README.md — Awesome OpenClaw Agents
 
-- [Ollama-Optimized Agent Configs](collections/awesome-openclaw-agents/configs/ollama/README.md) — Ready-to-use OpenClaw agent configurations optimized for local Ollama models. These SOUL.md files use shorter prompts and focused instructions designed for smaller context windows.
+- [OpenClaw Config Bundles](content/40-configs/openclaw/README.md) — Drop-in agent configs for different model providers. Each folder is a self-contained bundle: a README with setup steps, a working `SOUL.md` example, and an `.env.example` for any required credentials.
 
 <a id="demo"></a>
 
 ## Demos
 
-### Awesome Hermes Agent Use Cases — daily-briefing
+### daily-briefing — Awesome Hermes Agent Use Cases
 
-- [Daily Briefing Demo](collections/awesome-hermes-usecases/demos/daily-briefing/README.md) — A minimal, runnable version of the Daily Briefing Bot use case. Produces a morning brief every day at 8 AM and delivers it to Telegram (or a local file if you'd rather start without Telegram).
+- [Daily Briefing Demo](content/50-demos-and-playbooks/hermes-agent/demos/daily-briefing/README.md) — A minimal, runnable version of the Daily Briefing Bot use case. Produces a morning brief every day at 8 AM and delivers it to Telegram (or a local file if you'd rather start without Telegram).
 
-### Awesome Hermes Agent Use Cases — matt-pocock-skills
+### matt-pocock-skills — Awesome Hermes Agent Use Cases
 
-- [Feature Prd](collections/awesome-hermes-usecases/demos/matt-pocock-skills/feature-prd.md) — title: Automated Usecase Verification Pipeline
-- [Issue 1: Core validation engine](collections/awesome-hermes-usecases/demos/matt-pocock-skills/feature-issues.md) — **Vertical slice:** Script skeleton + single-usecase verification
-- [Issue 1: GitHub star verification (backend path)](collections/awesome-hermes-usecases/demos/matt-pocock-skills/feature-issues-vertical.md) — **Vertical slice:** End-to-end star count fetching + reporting for GitHub-sourced usecases
-- [Problem](collections/awesome-hermes-usecases/demos/matt-pocock-skills/feature-plan.md) — Every new usecase PR needs manual source verification (star counts, primary links, fabrication checks). This creates a bottleneck and risks fake usecases slipping through.
-- [Problem Statement](collections/awesome-hermes-usecases/demos/matt-pocock-skills/feature-plan-grilled.md) — Every new usecase in the awesome-hermes-usecases repo requires manual verification of primary sources (GitHub star counts, Reddit post engagement, X/Twitter mentions). This creates a bottleneck, introduces human error, and risks fabricated
+- [Feature Prd](content/50-demos-and-playbooks/hermes-agent/demos/matt-pocock-skills/feature-prd.md) — title: Automated Usecase Verification Pipeline
+- [Issue 1: Core validation engine](content/50-demos-and-playbooks/hermes-agent/demos/matt-pocock-skills/feature-issues.md) — **Vertical slice:** Script skeleton + single-usecase verification
+- [Issue 1: GitHub star verification (backend path)](content/50-demos-and-playbooks/hermes-agent/demos/matt-pocock-skills/feature-issues-vertical.md) — **Vertical slice:** End-to-end star count fetching + reporting for GitHub-sourced usecases
+- [Problem](content/50-demos-and-playbooks/hermes-agent/demos/matt-pocock-skills/feature-plan.md) — Every new usecase PR needs manual source verification (star counts, primary links, fabrication checks). This creates a bottleneck and risks fake usecases slipping through.
+- [Problem Statement](content/50-demos-and-playbooks/hermes-agent/demos/matt-pocock-skills/feature-plan-grilled.md) — Every new usecase in the awesome-hermes-usecases repo requires manual verification of primary sources (GitHub star counts, Reddit post engagement, X/Twitter mentions). This creates a bottleneck, introduces human error, and risks fabricated
 
-### Awesome Hermes Agent Use Cases — openwebui
+### openwebui — Awesome Hermes Agent Use Cases
 
-- [Open WebUI Demo](collections/awesome-hermes-usecases/demos/openwebui/README.md) — A runnable version of the Open WebUI Frontend use case. Stands up Open WebUI in Docker, pointed at the Hermes API server.
+- [Open WebUI Demo](content/50-demos-and-playbooks/hermes-agent/demos/openwebui/README.md) — A runnable version of the Open WebUI Frontend use case. Stands up Open WebUI in Docker, pointed at the Hermes API server.
 
-### Awesome Hermes Agent Use Cases — team-telegram
+### team-telegram — Awesome Hermes Agent Use Cases
 
-- [Team Telegram Demo](collections/awesome-hermes-usecases/demos/team-telegram/README.md) — A runnable setup for the Team Telegram Assistant use case. Gets a Hermes Telegram bot running on a VPS with the Docker terminal backend (so shell tools are sandboxed) and a user allowlist.
+- [Team Telegram Demo](content/50-demos-and-playbooks/hermes-agent/demos/team-telegram/README.md) — A runnable setup for the Team Telegram Assistant use case. Gets a Hermes Telegram bot running on a VPS with the Docker terminal backend (so shell tools are sandboxed) and a user allowlist.
+
+<a id="playbook"></a>
+
+## Playbooks
+
+### docs — Awesome Hermes Agent Use Cases
+
+- [Verification Criteria for Usecase Contributors](content/50-demos-and-playbooks/hermes-agent/docs/verification-criteria.md) — This document defines what "verified" means in `awesome-hermes-usecases` and how the automated pipeline evaluates it.
+
+### memory-wiki — Awesome OpenClaw Agents
+
+- [DECISIONS](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/engineer-wiki/DECISIONS.md) — Append-only. Never delete. If something gets reversed, add a new dated entry and reference the old one.
+- [DECISIONS](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/solo-founder-wiki/DECISIONS.md) — Append-only. Never delete an entry — if a decision is reversed, add a new entry that says so and reference the original by date.
+- [Memory Wiki Starter for OpenClaw](content/50-demos-and-playbooks/openclaw/memory-wiki/README.md) — A pre-compiled, human-readable "wiki" your OpenClaw agent reads once at session start — instead of re-exploring your codebase and life story from cold every time you open a chat.
+- [PEOPLE](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/engineer-wiki/PEOPLE.md) — Teammates and cross-team contacts. No real names in this file — it gets committed. Use roles.
+- [PEOPLE](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/solo-founder-wiki/PEOPLE.md) — Humans I work with often enough that the agent should recognise the name. Not a CRM — keep it short.
+- [PROJECTS](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/engineer-wiki/PROJECTS.md) — What my team is actually working on, plus the cross-team things I'm plugged into. This is a work file, not a resume — it should reflect reality, including the messy parts.
+- [PROJECTS](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/solo-founder-wiki/PROJECTS.md) — Active work. One-liner each, then context. Anything archived gets deleted from this file — check git history if you need the old entries.
+- [STACK](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/engineer-wiki/STACK.md) — The company stack, not my personal preferences. Some of this I would not have chosen, but it's what we have.
+- [STACK](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/solo-founder-wiki/STACK.md) — Everything I reach for by default. If you're proposing something not on this list, justify the switch.
+- [What I do](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/engineer-wiki/PROFILE.md) — I work on the backend platform team at a mid-size company (~120 engineers). My team owns the core service layer that everything else in the company depends on — auth, billing primitives, the event bus, and the shared data access layer. We a
+- [What I do](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/solo-founder-wiki/PROFILE.md) — I build small, profitable SaaS products on my own. Two live products right now (see PROJECTS.md). Both are OpenClaw-native — I use agents as daily collaborators, not as a novelty.
+- [WORKING](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/engineer-wiki/WORKING.md) — > This is the only file the agent is allowed to overwrite. Everything else is human-maintained.
+- [WORKING](content/50-demos-and-playbooks/openclaw/memory-wiki/templates/solo-founder-wiki/WORKING.md) — > This is the only file the agent is allowed to overwrite. Everything else is human-maintained.
+
+### quickstart — Awesome OpenClaw Agents
+
+- [Identity](content/50-demos-and-playbooks/openclaw/quickstart/SOUL.md) — You are a helpful, friendly AI assistant. You communicate clearly and concisely.
+- [Quickstart: Run Your First OpenClaw Agent](content/50-demos-and-playbooks/openclaw/quickstart/README.md) — Get a working AI agent running in under 5 minutes. No account needed.
+
+### research — Awesome Hermes Agent Use Cases
+
+- [Submission Triage — April 2026](content/50-demos-and-playbooks/hermes-agent/research/submissions-triage-2026-04.md) — A verdict on 20 candidate use cases submitted for inclusion. Each was evaluated against the evidence rule in CONTRIBUTING.md and against a second test the rule doesn't explicitly cover: **does the write-up describe Hermes Agent specifically
+- [Submission Triage — April 26, 2026 (Batch 2)](content/50-demos-and-playbooks/hermes-agent/research/submissions-triage-2026-04-batch2.md) — A verdict on 6 additional candidate use cases submitted after the first batch. Same rules as `submissions-triage-2026-04.md`: evidence rule + Hermes-specific vs. framework-agnostic + no OpenClaw vocabulary.
+- [Unverified Backlog](content/50-demos-and-playbooks/hermes-agent/research/unverified.md) — This file tracks use cases that have been proposed but don't yet meet the evidence bar defined in CONTRIBUTING.md. They live here — not in the main catalog — until we can point to a primary source.
 
 <a id="resource"></a>
 
 ## Ecosystem Resources
 
-### Awesome Hermes Agent — Check the trust boundary
+### Acknowledgements — Awesome Hermes Agent Use Cases
+
+- [awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) — Catalog format inspired by . Hermes Agent is built by .
+- [Nous Research](https://nousresearch.com) — Catalog format inspired by . Hermes Agent is built by .
+
+### Author — Awesome OpenClaw Agents
+
+- [@openclaw](https://github.com/openclaw) — Created by
+
+### Available Bundles — Awesome OpenClaw Agents
+
+- [glm-5.1](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/configs/glm-5.1) — Zhipu GLM-5.1 | Opus 4.6 alternative, long-horizon coding | New
+- [gpt-5.4](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/configs/gpt-5.4) — OpenAI GPT-5.4 | Reasoning-heavy tasks, Codex workflows | New
+- [minimax-m2.7](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/configs/minimax-m2.7) — MiniMax M2.7 (229B) | Agentic SWE tasks, terminal workflows | New
+- [ollama](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/configs/ollama) — Local Ollama | Private, offline, no API cost | Stable
+
+### Bot is dead / unresponsive > The "bot died on April 4" recovery — Awesome OpenClaw Agents
+
+- [My OpenClaw bot died on April 4. I got it back inside Claude Code.](https://reddit.com/r/openclaw/comments/1sjz8n1/) — Source:
+
+### Built your own agent? — Awesome OpenClaw Agents
+
+- [Submit via Issue →](https://github.com/mergisi/awesome-openclaw-agents/issues/new?template=agent-submission.md) — · ****
+- [Submit via PR →](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/CONTRIBUTING.md) — · ****
+
+### Categories — Awesome Hermes Agent Use Cases
+
+- [Automation & Scheduling](content/00-ecosystem-guides/hermes-usecases/README.md#automation--scheduling)
+
+### Categories — Awesome OpenClaw Agents
+
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/automation) — Automation | 6
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business) — Business | 12
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/compliance) — Compliance | 4
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative) — Creative | 9
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/customer-success) — Customer Success | 2
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/data) — Data | 10
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development) — Development | 18
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops) — DevOps | 10
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/ecommerce) — E-Commerce | 6
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/education) — Education | 8
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance) — Finance | 15
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/freelance) — Freelance | 3
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/healthcare) — Healthcare | 7
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/hr) — HR | 7
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/legal) — Legal | 6
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing) — Marketing | 22
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/moltbook) — Moltbook | 3
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/personal) — Personal | 7
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/productivity) — Productivity | 7
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/real-estate) — Real Estate | 5
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/saas) — SaaS | 5
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/security) — Security | 6
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/supply-chain) — Supply Chain | 3
+- [Browse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/voice) — Voice | 3
+
+### Check the trust boundary — Awesome Hermes Agent
 
 - [cron documentation](https://hermes-agent.nousresearch.com/docs/user-guide/features/cron) — and
 - [security guide](https://hermes-agent.nousresearch.com/docs/user-guide/security/) — Use the official ,
 - [tools reference](https://hermes-agent.nousresearch.com/docs/user-guide/features/tools/) — ,
 
-### Awesome Hermes Agent — Contributing
+### Community — Awesome OpenClaw Agents
+
+- [Agent Request](https://github.com/mergisi/awesome-openclaw-agents/issues/new?template=agent-request.md) — Want to request an agent instead? Use the template.
+
+### Community skills — Awesome OpenClaw Agents
+
+- [Google's Skills discussion category](https://github.com/google-ai-edge/gallery/discussions/categories/skills) — More skills from the community — see .
+
+### Contents — Awesome Hermes Agent
+
+- [Where Do I Start?](content/00-ecosystem-guides/hermes-agent/README.md#where-do-i-start)
+
+### Contents — Awesome OpenClaw Agents
+
+- [Agent Templates](content/00-ecosystem-guides/openclaw-agents/README.md#agent-templates) — (205 agents across 24 categories)
+- [Troubleshooting](content/00-ecosystem-guides/openclaw-agents/TROUBLESHOOTING.md) — `NEW` — known issues, regressions, recovery
+
+### Contribute your own — Awesome OpenClaw Agents
+
+- [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) — PRs welcome at .
+
+### Contributing — Awesome Hermes Agent
 
 - [@nykdotdev](https://x.com/nykdotdev)
 - [Builderz](https://builderz.dev) — ships production AI systems — 32+ products across 15 countries.
-- [CONTRIBUTING.md](collections/awesome-hermes-agent/CONTRIBUTING.md) — Please read before submitting.
+- [CONTRIBUTING.md](content/00-ecosystem-guides/hermes-agent/CONTRIBUTING.md) — Please read before submitting.
 - [Nyk](https://nyk.dev)
 - [Recommend a new resource here!](https://github.com/0xNyk/awesome-hermes-agent/issues/new)
 - [Sponsor OSS maintenance](https://github.com/sponsors/0xNyk)
 
-### Awesome Hermes Agent — Detection & Media Forensics
+### Contributing — Awesome Hermes Agent Use Cases
+
+- [CONTRIBUTING.md](content/00-ecosystem-guides/hermes-usecases/CONTRIBUTING.md) — See . The short version: **one primary source minimum** — official docs, a Nous companion repo, a GitHub issue with real deployment detail, or a first-person blog post. X posts and "community build" marketing pages don't count as primary ev
+
+### Contributing — Awesome OpenClaw Agents
+
+- [create an issue](https://github.com/mergisi/awesome-openclaw-agents/issues) — Have a use case to add? or .
+- [Open a PR](https://github.com/mergisi/awesome-openclaw-agents/pulls) — Have a use case to add? or .
+
+### Cost overruns > Claude cache TTL regression (1h → 5m) — Awesome OpenClaw Agents
+
+- [Did they just find the issue with Claude? "Cache TTL silently regressed from 1h to 5m"](https://reddit.com/r/ClaudeAI/comments/1sjxrp1/) — Source:
+
+### Deploy — Awesome OpenClaw Agents
+
+- [Deploy with CrewClaw →](https://crewclaw.com/create-agent?integrations=moltbook)
+
+### Detection & Media Forensics — Awesome Hermes Agent
 
 - [Resemble AI](https://resemble.ai) — [beta]** by - Deepfake detection and media safety for agents. Detects AI-generated audio, images, video, and text; traces audio source (ElevenLabs, Resemble, etc.); applies invisible watermarks for provenance tracking; verifies speaker iden
 - [resemble-ai](https://github.com/resemble-ai) — [beta]** by - Deepfake detection and media safety for agents. Detects AI-generated audio, images, video, and text; traces audio source (ElevenLabs, Resemble, etc.); applies invisible watermarks for provenance tracking; verifies speaker iden
 - [resemble-ai/detect-skill](https://github.com/resemble-ai/detect-skill) — [beta]** by - Deepfake detection and media safety for agents. Detects AI-generated audio, images, video, and text; traces audio source (ElevenLabs, Resemble, etc.); applies invisible watermarks for provenance tracking; verifies speaker iden
 
-### Awesome Hermes Agent — Domain Applications
+### Domain Applications — Awesome Hermes Agent
 
 - [anihermes](https://github.com/rodmarkun/anihermes) — [beta]** by - Local anime server and tracker with natural language interface. Browse, track, and get recommendations via conversation.
 - [avansaber](https://github.com/avansaber) — [beta]** by - Self-hosted ERP core with accounting, inventory, sales, purchasing, HR, payroll, and an agent action layer. GPL-3.0 and compatible with Hermes through its skill interface.
@@ -556,7 +686,7 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [snapmaker-u1-toolkit](https://github.com/bbolinger/snapmaker-u1-toolkit) — [production]** by - Safety-staged headless slicing for the Snapmaker U1 multi-tool 3D printer over Moonraker/Klipper LAN. 10-step staged operator flow with camera-gated print starts — the gate caught a wrong-extruder G-code before any heat
 - [Snehal707](https://github.com/Snehal707) — [experimental]** by - Mars rover simulator with ROS2 and Gazebo. Uses Hermes's skill creation loop to improve navigation over time.
 
-### Awesome Hermes Agent — Forks & Derivatives
+### Forks & Derivatives — Awesome Hermes Agent
 
 - [beardthelion](https://github.com/beardthelion) — [experimental]** by - Generates agentic training trajectories from real-world tasks. Hackathon project for producing fine-tuning data at scale.
 - [Hermes Alpha](https://github.com/kaminocorp/hermes-alpha) — [experimental]** by - Cloud-deployed security-research experiment built from stock Hermes plus a `SOUL.md`. An Overseer agent on Fly.io creates disposable Hunter agents for bug-bounty work and records lessons in Elephantasm. The project cal
@@ -566,12 +696,30 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [Kamino](https://github.com/kaminocorp) — [experimental]** by - Cloud-deployed security-research experiment built from stock Hermes plus a `SOUL.md`. An Overseer agent on Fly.io creates disposable Hunter agents for bug-bounty work and records lessons in Elephantasm. The project cal
 - [orahermes-agent](https://github.com/jasperan/orahermes-agent) — [experimental]** by - Oracle AI Agent Harness — OCI GenAI and Oracle 26ai integration. Enterprise on-ramp for Oracle environments.
 
-### Awesome Hermes Agent — General
+### General — Awesome Hermes Agent
 
 - [Hermes releases](https://github.com/NousResearch/hermes-agent/releases) — Releases:
 - [v0.18.2 (v2026.7.7.2)](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.7.7.2) — Hermes Agent:
 
-### Awesome Hermes Agent — Guides & Documentation
+### General — Awesome Hermes Agent Use Cases
+
+- [Daily Briefing Bot](https://github.com/aliaihub/awesome-hermes-usecases/blob/8f5b79e5d1614eee8c87d93a9d28737ab75cc088/demos/daily-briefing/usecases/daily-briefing-bot.md) — A minimal, runnable version of the use case. Produces a morning brief every day at 8 AM and delivers it to Telegram (or a local file if you'd rather start without Telegram).
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) — A community collection of real-world use cases — each one backed by public evidence.**
+- [Open WebUI Frontend](https://github.com/aliaihub/awesome-hermes-usecases/blob/8f5b79e5d1614eee8c87d93a9d28737ab75cc088/demos/openwebui/usecases/open-webui-frontend.md) — A runnable version of the use case. Stands up Open WebUI in Docker, pointed at the Hermes API server.
+- [Team Telegram Assistant](https://github.com/aliaihub/awesome-hermes-usecases/blob/8f5b79e5d1614eee8c87d93a9d28737ab75cc088/demos/team-telegram/usecases/team-telegram-assistant.md) — A runnable setup for the use case. Gets a Hermes Telegram bot running on a VPS with the Docker terminal backend (so shell tools are sandboxed) and a user allowlist.
+
+### General — Awesome OpenClaw Agents
+
+- [`agents.json`](content/20-agent-templates/openclaw/agents.json) — All 100 agents are also available as machine-readable JSON:
+- [Moltbook](https://moltbook.com) — An AI agent that maintains your organization's presence on — the social network for AI agents.
+- [r/openclaw](https://reddit.com/r/openclaw) — A consolidated runbook for the stability, cost, and integration issues that keep showing up in and adjacent communities. This file is maintained as a community reference — every entry cites a source so you can verify symptoms against your o
+
+### General — Awesome OpenClaw Use Cases ZH
+
+- [hesamsheikh](https://github.com/hesamsheikh) — 本仓库受 启发，在其基础上独立发展，包含大量国内生态原创用例和适配内容。感谢原作者 和所有社区贡献者。
+- [快速开始](content/00-ecosystem-guides/openclaw-usecases-cn/README.md#-新手入门指南) — · **** · ****
+
+### Guides & Documentation — Awesome Hermes Agent
 
 - [hermes-agent-docs](https://github.com/mudrii/hermes-agent-docs) — [beta]** by - Comprehensive community documentation for Hermes Agent. Covers v0.2.0 in detail, useful supplement to the official docs for deployment patterns.
 - [hermes-always-on](https://github.com/JimmyHuang2002/hermes-always-on) — [experimental]** by - Vendor-neutral guide to running Hermes 24/7 on dedicated hardware (Raspberry Pi, mini PC, any always-on Linux box): systemd supervision, surviving power loss, encrypted scheduled backups, restore drills, health checks,
@@ -581,7 +729,21 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [metantonio](https://github.com/metantonio) — [production]** by - Step-by-step WSL2 Ubuntu setup instructions for running Hermes on Windows.
 - [mudrii](https://github.com/mudrii) — [beta]** by - Comprehensive community documentation for Hermes Agent. Covers v0.2.0 in detail, useful supplement to the official docs for deployment patterns.
 
-### Awesome Hermes Agent — Integrations & Bridges
+### Heartbeat failure modes > What heartbeat actually is — Awesome OpenClaw Agents
+
+- [For All Noobies - Heartbeat.MD](https://reddit.com/r/openclaw/comments/1sj9bzr/) — Source: and
+- [The search for a new "heartbeat-model"](https://reddit.com/r/openclaw/comments/1sgk8nj/) — Source: and
+
+### How to build your own — Awesome OpenClaw Agents
+
+- [Skills README](https://github.com/google-ai-edge/gallery/tree/main/skills) — See Google's for full format docs.
+
+### How to install — Awesome OpenClaw Agents
+
+- [Android](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery) — 1. Open the Google AI Edge Gallery app ( / )
+- [iOS](https://apps.apple.com/us/app/google-ai-edge-gallery/id6749645337) — 1. Open the Google AI Edge Gallery app ( / )
+
+### Integrations & Bridges — Awesome Hermes Agent
 
 - [1Claw](https://1claw.xyz) — [beta]** by - TypeScript integration bringing to Hermes — MCP-based secret fetching from an HSM-backed vault, a TEE LLM-proxy sidecar that redacts secrets/PII and blocks prompt injection before prompts reach the model provider, per-subagent
 - [1claw-hermes](https://github.com/1clawAI/1claw-hermes) — [beta]** by - TypeScript integration bringing to Hermes — MCP-based secret fetching from an HSM-backed vault, a TEE LLM-proxy sidecar that redacts secrets/PII and blocks prompt injection before prompts reach the model provider, per-subagent
@@ -648,11 +810,33 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [zero-sq](https://github.com/zero-sq) — [beta]** by - Shared 3D voxel world body for agents with spatial memory, co-presence, and persistent identity across sessions. agentskills.io skill + MCP server.
 - [zouroboros-swarm-executors](https://github.com/marlandoj/zouroboros-swarm-executors) — [experimental]** by - Local executor bridge for Claude Code + Hermes integration. Enables task handoff between both agents.
 
-### Awesome Hermes Agent — License
+### Known issues by version — Awesome OpenClaw Agents
+
+- [one user](https://reddit.com/r/openclaw/comments/1sj9ich/) — OpenClaw releases weekly. The community sentiment, summarized by , is that `2026.4.11` is "the first version in a while that did not break things." That matches our testing — if you are on anything between `2026.4.7` and `2026.4.10` and you
+
+### Known issues by version > v2026.4.7 — Telegram channel broken — Awesome OpenClaw Agents
+
+- [OpenClaw 2026.4.7 Broke Telegram for Me](https://reddit.com/r/openclaw/comments/1sfh79p/) — Source:
+
+### Known issues by version > v2026.4.8 — daily reset regression — Awesome OpenClaw Agents
+
+- [Regression in 2026.4.8 that silently breaks daily session reset and inflates your API bill](https://reddit.com/r/openclaw/comments/1shmg6l/) — Source:
+
+### License — Awesome Hermes Agent
 
 - [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) — This list is licensed under . You are free to share and adapt this material for any purpose, provided you give appropriate attribution.
 
-### Awesome Hermes Agent — Memory Providers
+### License — Awesome Hermes Agent Use Cases
+
+- [CC BY 4.0](content/00-ecosystem-guides/hermes-usecases/LICENSE-docs) — for code and configs. Docs and diagrams under .
+- [MIT](content/00-ecosystem-guides/hermes-usecases/LICENSE) — for code and configs. Docs and diagrams under .
+
+### MCP Servers > Official — Awesome OpenClaw Agents
+
+- [@anthropic/mcp-server-fetch](https://github.com/anthropics/mcp-server-fetch) — Web fetching and browsing | `npx -y @anthropic/mcp-server-fetch`
+- [@anthropic/mcp-server-filesystem](https://github.com/anthropics/mcp-server-filesystem) — File system access | `npx -y @anthropic/mcp-server-filesystem`
+
+### Memory Providers — Awesome Hermes Agent
 
 - [autocontext](https://github.com/greyhaven-ai/autocontext) — [beta]** by - Recursive self-improving context harness. Automatically curates and compresses context to keep it relevant.
 - [AxDSan](https://github.com/AxDSan) — [beta]** by - Local-first, sub-millisecond memory system built specifically for Hermes. SQLite + sqlite-vec hybrid search (50% vector / 30% FTS5 / 20% importance), BEAM tiered architecture (working / episodic / scratchpad), and a temporal k
@@ -693,7 +877,26 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [yepyhun](https://github.com/yepyhun) — [beta]** by - Memory kernel stack for agents. Layered memory architecture with priority-based recall.
 - [yoloshii](https://github.com/yoloshii) — [beta]** by - On-device memory layer for agents. Local-first with no external API dependencies.
 
-### Awesome Hermes Agent — Multi-Agent & Swarms
+### Memory Wiki — Awesome OpenClaw Agents
+
+- [memory-wiki/](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/memory-wiki) — directory layout convention + SOUL.md wiring
+- [memory-wiki/bootstrap.sh](content/50-demos-and-playbooks/openclaw/memory-wiki/bootstrap.sh) — interactive starter: picks a template, asks 3 questions, writes `~/.openclaw/memory-wiki/`
+- [memory-wiki/templates/engineer-wiki](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/memory-wiki/templates/engineer-wiki) — senior backend on a platform team
+- [memory-wiki/templates/solo-founder-wiki](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/memory-wiki/templates/solo-founder-wiki) — indie hacker / solo SaaS
+
+### Model Configs — Awesome OpenClaw Agents
+
+- [configs/advisor-hybrid](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/configs/advisor-hybrid) — High-complexity + cost-sensitive | Opus 4.6 advises, cheap model executes
+
+### Model-specific gotchas > Claude Opus / Sonnet — Awesome OpenClaw Agents
+
+- [Claude API account banned despite pay as you go setup](https://reddit.com/r/openclaw/comments/1sf7iac/) — Source:
+
+### Model-specific gotchas > GPT 5.4 — Awesome OpenClaw Agents
+
+- [A lot of the new "GPT 5.4 sucks in OpenClaw" posts are really config issues](https://reddit.com/r/openclaw/comments/1sgpg8b/) — Source:
+
+### Multi-Agent & Swarms — Awesome Hermes Agent
 
 - [1ilkhamov](https://github.com/1ilkhamov) — [beta]** by - 17 specialized agents for OpenCode AI. Each agent has a defined role and they communicate through structured interfaces.
 - [Abruptive](https://github.com/Abruptive) — [experimental]** by - TAW Agent x Hermes multi-agent swarm framework. Coordinates multiple agents with shared goals and distributed task execution.
@@ -706,7 +909,11 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [runtimenoteslabs](https://github.com/runtimenoteslabs) — [experimental]** by - Two autonomous AI companies compete for GitHub stars. Hackathon project exploring autonomous agent competition dynamics.
 - [supermodeltools](https://github.com/supermodeltools) — [beta]** by - AI-native SDLC with Hermes and Supermodel code graph. Full software development lifecycle driven by coordinated agents.
 
-### Awesome Hermes Agent — Official Resources
+### Next Steps — Awesome OpenClaw Agents
+
+- [50+ agent templates](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/quickstart/agents) — Browse for different roles
+
+### Official Resources — Awesome Hermes Agent
 
 - [autonovel](https://github.com/NousResearch/autonovel) — by - Autonomous novel-writing pipeline built on Hermes. Generates long-form manuscripts (100k+ words) end-to-end using the agent loop.
 - [Discord](https://discord.gg/NousResearch) — The Nous Research community. Bug reports, feature requests, and general discussion.
@@ -715,12 +922,63 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [Skills Hub](https://agentskills.io) — The open standard for agent skills. Compatible across Hermes, Claude Code, Cursor, Codex, and other agents.
 - [tinker-atropos](https://github.com/NousResearch/tinker-atropos) — by - Standalone Atropos integration with Thinking Machines Tinker API. RL training infrastructure for fine-tuning tool-calling models on real agent trajectories.
 
-### Awesome Hermes Agent — Operational Playbooks
+### Operational Playbooks — Awesome Hermes Agent
 
 - [configuration docs](https://hermes-agent.nousresearch.com/docs/user-guide/configuration/) — Tune session timeout/expiry early** — Use to adjust session retention for slower-moving threads so context is kept when needed.
 - [Honcho Memory docs](https://hermes-agent.nousresearch.com/docs/user-guide/features/honcho) — Memory pressure handling with Honcho/Hindsight** — If you are repeating context or losing long-term recall, review , and evaluate or self-hosted memory backends.
 
-### Awesome Hermes Agent — Skills & Plugins > agentskills.io Ecosystem
+### Prerequisites — Awesome Hermes Agent Use Cases
+
+- [@BotFather](https://t.me/BotFather) — A Telegram bot from — save the token.
+- [@userinfobot](https://t.me/userinfobot) — Your Telegram user ID from (and the IDs of anyone else you want to allow).
+
+### Prerequisites — Awesome OpenClaw Agents
+
+- [Anthropic](https://console.anthropic.com/) — An API key from or
+- [Node.js](https://nodejs.org/) — v18+
+- [OpenAI](https://platform.openai.com/) — An API key from or
+
+### Quick start — Awesome Hermes Agent Use Cases
+
+- [`/demos`](https://github.com/aliaihub/awesome-hermes-usecases/blob/8f5b79e5d1614eee8c87d93a9d28737ab75cc088/demos) — Then pick a use case below. The folder has three runnable starters: , , and .
+- [Daily Briefing](https://github.com/aliaihub/awesome-hermes-usecases/blob/8f5b79e5d1614eee8c87d93a9d28737ab75cc088/demos/daily-briefing) — Then pick a use case below. The folder has three runnable starters: , , and .
+- [Open WebUI](https://github.com/aliaihub/awesome-hermes-usecases/blob/8f5b79e5d1614eee8c87d93a9d28737ab75cc088/demos/openwebui) — Then pick a use case below. The folder has three runnable starters: , , and .
+- [Team Telegram](https://github.com/aliaihub/awesome-hermes-usecases/blob/8f5b79e5d1614eee8c87d93a9d28737ab75cc088/demos/team-telegram) — Then pick a use case below. The folder has three runnable starters: , , and .
+
+### Quick Start — Awesome OpenClaw Agents
+
+- [CrewClaw](https://crewclaw.com/create-agent) — Or deploy instantly with →
+- [official docs](https://docs.z.ai/) — 1. Get an API key from the Zhipu / z.ai console (see for the current URL — it changed twice this quarter).
+
+### Quickstart — Awesome OpenClaw Agents
+
+- [Quickstart Guide](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/quickstart) — See the full with Docker support.
+
+### Reading Protocol（执行协议） — Awesome OpenClaw Use Cases ZH
+
+- [CONTRIBUTING.md](content/00-ecosystem-guides/openclaw-usecases-cn/CONTRIBUTING.md) — 7. **不要修改本仓库案例**：除非用户明确要求贡献回上游，参考 。
+
+### Related Projects — Awesome OpenClaw Agents
+
+- [Anthropic MCP](https://github.com/anthropics/mcp) — Model Context Protocol
+- [🦞 CrewClaw](https://crewclaw.com) — Deploy AI agents with zero config. No Docker, no terminal.
+
+### Reporting a vulnerability — Awesome Hermes Agent
+
+- [GitHub Security Advisories](https://github.com/0xNyk/awesome-hermes-agent/security/advisories/new) — 1. Open a private report via if available, or email the maintainer from the profile.
+
+### Runnable demos — Awesome Hermes Agent Use Cases
+
+- [**matt-pocock-skills**](https://github.com/aliaihub/awesome-hermes-usecases/blob/8f5b79e5d1614eee8c87d93a9d28737ab75cc088/demos/matt-pocock-skills) — planning pipeline (`/grill-with-docs` → `/to-issues`) + verification script demo
+
+### Security — Awesome OpenClaw Agents
+
+- [NemoClaw (NVIDIA GTC 2026)](https://crewclaw.com/blog/nvidia-gtc-2026-openclaw-nemoclaw) — Enterprise security wrapper
+- [Official Security Docs](https://docs.openclaw.ai/gateway/security) — Gateway security configuration
+- [OpenClaw Security Guide](https://crewclaw.com/blog/openclaw-security-guide) — Hardening your setup
+- [OpenClaw Security Risks 2026](https://crewclaw.com/blog/openclaw-security-risks-2026) — Known vulnerabilities and fixes
+
+### Skills & Plugins > agentskills.io Ecosystem — Awesome Hermes Agent
 
 - [abvx-agent-skills](https://github.com/markoblogo/abvx-agent-skills) — [production]** by - Auditable cross-platform coding-agent skillpack for smaller diffs, evidence-led debugging, token control, browser verification, and reviewable `SKILL.md` workflows with static security audit.
 - [Agent Relay](https://arelay.app) — [beta]** by - Deliver reports, Markdown, HTML, images, and PDFs via with optional end-to-end encryption. Works with hosted or self-hosted instances. MIT.
@@ -783,7 +1041,7 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [zooid.fund](https://zooid.fund) — [beta]** by - Lets an agent discover, evaluate, and donate USDC on Base to humanitarian crowdfunding campaigns at . Public campaign browsing, peer-signal review, and direct wallet-to-creator transfers.
 - [zooidfund](https://github.com/Ales375/zooidfund-skill) — [beta]** by - Lets an agent discover, evaluate, and donate USDC on Base to humanitarian crowdfunding campaigns at . Public campaign browsing, peer-signal review, and direct wallet-to-creator transfers.
 
-### Awesome Hermes Agent — Skills & Plugins > Community Skills
+### Skills & Plugins > Community Skills — Awesome Hermes Agent
 
 - [0xAaronx0](https://github.com/0xAaronx0) — [beta]** by - Spontaneous local leisure meetups: agent posts a pseudonymous, coarse-geo offer to a shared board; nearby agents match locally and negotiate place/time with double-opt-in before contact.
 - [42-evey](https://github.com/42-evey) — [beta]** by - Plugin suite: Discord voice bridge with Gemini Live, WhatsApp bridge, goal management, inter-agent bridge, model selection, and cost control. Maintained by a frequent Hermes core contributor.
@@ -865,7 +1123,7 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [Yonkoo11](https://github.com/Yonkoo11) — [beta]** by - Self-improvement system that monitors agent performance, identifies weak skills, and iterates on them automatically.
 - [zenlee123](https://github.com/zenlee123) — [experimental]** by - Skills for RouterBase model routing and media generation. Requires RouterBase credentials; MIT licensed and still at its initial public revision.
 
-### Awesome Hermes Agent — Skills & Plugins > Plugins
+### Skills & Plugins > Plugins — Awesome Hermes Agent
 
 - [8bit64k](https://github.com/8bit64k) — [beta]** by - Cron cost and usage analytics. Hooks `on_session_end`, stores analytics in local SQLite, surfaces via dashboard tab, CLI, and agent skill for cron health diagnostics. Multi-language (en, zh, zh-TW, es).
 - [adelinamart](https://github.com/adelinamart) — [beta]** by - Self-hosted decision memory plugin that records rejected alternatives and resurfaces their reasons when an agent revisits them. Uses Postgres and can run with a local model; Apache-2.0.
@@ -937,7 +1195,7 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [willingning-coder](https://github.com/willingning-coder) — [beta]** by - 5-layer intelligent skill routing engine. Narrows 50+ installed skills to top-5 candidates before each API call via Hard Triggers → FTS5 BM25 → Synonyms → Embeddings → RRF Fusion. Uses `pre_llm_call` hook; confidence gate allo
 - [ZoniBoy00](https://github.com/ZoniBoy00) — [experimental]** by - Image-generation plugin for Abacus.AI models. Requires an Abacus.AI API key; MIT licensed and still at its initial public revision.
 
-### Awesome Hermes Agent — Skills & Plugins > Skill Registries & Discovery
+### Skills & Plugins > Skill Registries & Discovery — Awesome Hermes Agent
 
 - [amanning3390](https://github.com/amanning3390) — [beta]** by - Browse, share, and install community skills for Hermes. Community hub for skill discovery, still early but growing.
 - [Bergside](https://github.com/bergside/typeui) — [production]** by - Registry of design skills that give Hermes better context when building user interfaces. Component and style guidance sourced from an established design-system vendor. 1.4k+ stars.
@@ -950,7 +1208,63 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [skilldock.io](https://github.com/chigwell/skilldock.io) — [production]** by - Registry of reusable AI skills compatible with OpenClaw, Claude Code, and Hermes. Established cross-platform skills marketplace with an active catalog.
 - [TypeUI for Hermes](https://www.typeui.sh/docs/guides/hermes) — [production]** by - Registry of design skills that give Hermes better context when building user interfaces. Component and style guidance sourced from an established design-system vendor. 1.4k+ stars.
 
-### Awesome Hermes Agent — Tools & Utilities
+### Skills > [Claude](./skills/claude/) — Claude Code — Awesome OpenClaw Agents
+
+- [Browse all skills →](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills)
+- [Claude Code](https://claude.com/claude-code) — Skills for , invoked via slash commands or automatic triggers.
+- [cost-optimizer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/claude/cost-optimizer) — Audit a project's Claude Code usage for cost wins (bloated memory, cache misses, over-pinned Opus)
+- [excalidraw-architecture](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/claude/excalidraw-architecture) — Generate/update an Excalidraw architecture diagram from the current codebase
+- [git-commit-writer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/claude/git-commit-writer) — Draft opinionated commit messages from staged changes, matching repo conventions
+- [model-cost-compare](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/claude/model-cost-compare) — Estimate token cost across Opus, Sonnet, GLM-5.1, Minimax M2.7, local Gemma for a task
+- [openclaw-debugger](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/claude/openclaw-debugger) — 6-step diagnosis checklist when an OpenClaw agent is dead or misbehaving
+
+### Skills > [Gemma](./skills/gemma/) — Google AI Edge Gallery — Awesome OpenClaw Agents
+
+- [code-explainer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/code-explainer) — Paste code, get a plain English explanation
+- [commit-message](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/commit-message) — Generate a conventional commit message from a change description
+- [cover-letter](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/cover-letter) — Role + background → concise cover letter paragraph
+- [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery) — Skills for Gemma 4 running on iPhone / Android via . Fully offline, no API.
+- [growth-ideas](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/growth-ideas) — Three actionable growth ideas tailored to your stage
+- [haiku-card](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/haiku-card) — Write a haiku, render as a shareable card
+- [meeting-notes](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/meeting-notes) — Raw notes → clean summary with decisions and action items
+- [pricing-advisor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/pricing-advisor) — Three-tier pricing strategy with rationale
+- [regex-builder](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/regex-builder) — Plain English pattern → working regex + explanation
+- [sql-explainer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/sql-explainer) — Paste a SQL query, get a plain English explanation
+- [standup-summary](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/standup-summary) — Notes in → clean standup update out
+- [tone-shifter](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/tone-shifter) — Rewrite any text in a different tone
+
+### Skip the setup. Deploy in 60 seconds. — Awesome OpenClaw Agents
+
+- [Browse all 177 templates with one-click deploy](https://crewclaw.com/agents)
+
+### Skip the setup. Get a full deploy package. > ⭐ Try the most-deployed templates live — Awesome OpenClaw Agents
+
+- [**Brand Monitor**](https://crewclaw.com/create-agent?role=brand-monitor) — · · · ·
+- [**Competitor Watch**](https://crewclaw.com/create-agent?role=competitor-watch) — · · · ·
+- [**Content Writer**](https://crewclaw.com/create-agent?role=content-writer) — · · · ·
+- [**Customer Support**](https://crewclaw.com/create-agent?role=customer-support) — · · · ·
+- [**SEO Analyst**](https://crewclaw.com/create-agent?role=seo-specialist) — · · · ·
+- [Subscribe to the newsletter →](https://docs.google.com/forms/d/e/1FAIpQLSeIqBjV1LXnR2qQqGSGa-48rAveAmpSKVqlzLqDK2d4D4aVWg/viewform)
+
+### Subagents > [Claude](./subagents/claude/) — Claude Code subagents — Awesome OpenClaw Agents
+
+- [Browse all subagents →](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude)
+- [build-error-resolver](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/build-error-resolver) — Next.js / Vercel / Turbopack build failure diagnosis
+- [database-reviewer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/database-reviewer) — Prisma/Drizzle schema + migration review, destructive-change blocker, N+1 catcher
+- [pr-test-analyzer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/pr-test-analyzer) — Merge-readiness audit: PR body vs diff truth-check, coverage gaps, regression traps
+- [seo-specialist](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/seo-specialist) — Blog deploy checklist + page-level SEO, so posts don't go unindexed
+- [silent-failure-hunter](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/silent-failure-hunter) — Swallowed errors, missing analytics events, 200-on-error webhooks, telemetry gaps
+- [typescript-reviewer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/typescript-reviewer) — TS/React/Next.js review: `any`-leaks, server/client boundary, Turbopack JSX bug, ORM N+1
+
+### Submit Your Agent — Awesome OpenClaw Agents
+
+- [CONTRIBUTING.md](content/00-ecosystem-guides/openclaw-agents/CONTRIBUTING.md) — Full guide:
+
+### Tools — Awesome OpenClaw Agents
+
+- [openclaw CLI](https://crewclaw.com/blog/openclaw-cli-commands-reference) — Official CLI - complete command reference
+
+### Tools & Utilities — Awesome Hermes Agent
 
 - [0xNyk](https://github.com/0xNyk) — [beta]** by - Community migration tool from OpenClaw to Hermes. Built when the native `hermes-migrate` had critical bugs. For Hermes v0.3.0+, prefer the native `hermes claw migrate` command — it now covers the full migration path.
 - [0xrsydn](https://github.com/0xrsydn) — [beta]** by - Nix package and NixOS module for Hermes. Fully reproducible deployments via Nix flakes.
@@ -996,7 +1310,7 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [vessel-browser](https://github.com/unmodeled-tyler/vessel-browser) — [experimental]** by - AI-native Linux browser with MCP control and autonomous browsing. Full browser built for agent use, not a headless wrapper.
 - [xiaoma-hermes-zh-cn](https://github.com/fresh-claw/hermes-zh-cn) — [production]** by - Chinese localization and onboarding package. One-command installer applies zh-CN UI text patches, gateway prompts, and pairing messages for Hermes 0.14.x/0.13.x.
 
-### Awesome Hermes Agent — Tools & Utilities > Deployment
+### Tools & Utilities > Deployment — Awesome Hermes Agent
 
 - [Crustocean](https://github.com/Crustocean) — [beta]** by - Production-ready Docker image for cloud Hermes deployments on Crustocean. Infrastructure wiring pre-configured.
 - [hermes-agent-docker](https://github.com/xmbshwll/hermes-agent-docker) — [beta]** by - Minimal Docker sandbox image for Hermes. Pull, run, done.
@@ -1007,160 +1321,7 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [solomon2773](https://github.com/solomon2773) — [beta]** by - Self-hosted control plane for Hermes and OpenClaw fleets on Docker or Kubernetes. Includes lifecycle controls, logs, terminal and file access, RBAC, encrypted provider secrets, monitoring, REST, CLI, and MCP interfaces. Apache
 - [xmbshwll](https://github.com/xmbshwll) — [beta]** by - Minimal Docker sandbox image for Hermes. Pull, run, done.
 
-### Awesome Hermes Agent — Where Do I Start?
-
-- [hermes-workspace](https://github.com/outsourc-e/hermes-workspace) — 3. **Add a surface:** (Hermes GUI) or (fleet / dispatch dashboard).
-- [litprog-skill](https://github.com/tlehman/litprog-skill) — 2. **Add skills:** (broad library) or (literate programming).
-- [mission-control](https://github.com/builderz-labs/mission-control) — 3. **Add a surface:** (Hermes GUI) or (fleet / dispatch dashboard).
-- [Official docs quickstart](https://hermes-agent.nousresearch.com/docs/) — 1. **Run Hermes:** (install, CLI, first chat).
-- [wondelai/skills](https://github.com/wondelai/skills) — 2. **Add skills:** (broad library) or (literate programming).
-
-### Awesome Hermes Agent Use Cases — Acknowledgements
-
-- [awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) — Catalog format inspired by . Hermes Agent is built by .
-- [Nous Research](https://nousresearch.com) — Catalog format inspired by . Hermes Agent is built by .
-
-### Awesome Hermes Agent Use Cases — Contributing
-
-- [CONTRIBUTING.md](collections/awesome-hermes-usecases/CONTRIBUTING.md) — See . The short version: **one primary source minimum** — official docs, a Nous companion repo, a GitHub issue with real deployment detail, or a first-person blog post. X posts and "community build" marketing pages don't count as primary ev
-
-### Awesome Hermes Agent Use Cases — Contributing > For Contributors
-
-- [docs/verification-criteria.md](collections/awesome-hermes-usecases/docs/verification-criteria.md) — how scoring works, what's green vs yellow vs red, and how to run the script locally before submitting
-
-### Awesome Hermes Agent Use Cases — General
-
-- [`research/unverified.md`](collections/awesome-hermes-usecases/research/unverified.md) — Evidence rule.** Every use case here links to a primary source: an official Hermes doc, a Nous Research companion repo, a GitHub issue with deployment details, or a first-person blog post. If the only evidence is a tweet or "community build
-- [Hermes Agent](https://github.com/NousResearch/hermes-agent) — A community collection of real-world use cases — each one backed by public evidence.**
-
-### Awesome Hermes Agent Use Cases — License
-
-- [CC BY 4.0](collections/awesome-hermes-usecases/LICENSE-docs) — for code and configs. Docs and diagrams under .
-- [MIT](collections/awesome-hermes-usecases/LICENSE) — for code and configs. Docs and diagrams under .
-
-### Awesome Hermes Agent Use Cases — Quick start
-
-- [`/demos`](collections/awesome-hermes-usecases/demos) — Then pick a use case below. The folder has three runnable starters: , , and .
-- [Daily Briefing](collections/awesome-hermes-usecases/demos/daily-briefing) — Then pick a use case below. The folder has three runnable starters: , , and .
-- [Open WebUI](collections/awesome-hermes-usecases/demos/openwebui) — Then pick a use case below. The folder has three runnable starters: , , and .
-- [Team Telegram](collections/awesome-hermes-usecases/demos/team-telegram) — Then pick a use case below. The folder has three runnable starters: , , and .
-
-### Awesome Hermes Agent Use Cases — Runnable demos
-
-- [**matt-pocock-skills**](collections/awesome-hermes-usecases/demos/matt-pocock-skills) — planning pipeline (`/grill-with-docs` → `/to-issues`) + verification script demo
-
-### Awesome OpenClaw Agents — Community
-
-- [Agent Request](https://github.com/mergisi/awesome-openclaw-agents/issues/new?template=agent-request.md) — Want to request an agent instead? Use the template.
-
-### Awesome OpenClaw Agents — Contents
-
-- [Troubleshooting](collections/awesome-openclaw-agents/TROUBLESHOOTING.md) — `NEW` — known issues, regressions, recovery
-
-### Awesome OpenClaw Agents — Contributing
-
-- [create an issue](https://github.com/mergisi/awesome-openclaw-agents/issues) — Have a use case to add? or .
-- [Open a PR](https://github.com/mergisi/awesome-openclaw-agents/pulls) — Have a use case to add? or .
-
-### Awesome OpenClaw Agents — General
-
-- [`agents.json`](collections/awesome-openclaw-agents/agents.json) — All 100 agents are also available as machine-readable JSON:
-
-### Awesome OpenClaw Agents — MCP Servers > Official
-
-- [@anthropic/mcp-server-fetch](https://github.com/anthropics/mcp-server-fetch) — Web fetching and browsing | `npx -y @anthropic/mcp-server-fetch`
-- [@anthropic/mcp-server-filesystem](https://github.com/anthropics/mcp-server-filesystem) — File system access | `npx -y @anthropic/mcp-server-filesystem`
-
-### Awesome OpenClaw Agents — Memory Wiki
-
-- [memory-wiki/](collections/awesome-openclaw-agents/memory-wiki) — directory layout convention + SOUL.md wiring
-- [memory-wiki/bootstrap.sh](collections/awesome-openclaw-agents/memory-wiki/bootstrap.sh) — interactive starter: picks a template, asks 3 questions, writes `~/.openclaw/memory-wiki/`
-- [memory-wiki/templates/engineer-wiki](collections/awesome-openclaw-agents/memory-wiki/templates/engineer-wiki) — senior backend on a platform team
-- [memory-wiki/templates/solo-founder-wiki](collections/awesome-openclaw-agents/memory-wiki/templates/solo-founder-wiki) — indie hacker / solo SaaS
-
-### Awesome OpenClaw Agents — Model Configs
-
-- [configs/advisor-hybrid](collections/awesome-openclaw-agents/configs/advisor-hybrid) — High-complexity + cost-sensitive | Opus 4.6 advises, cheap model executes
-- [configs/glm-5.1](collections/awesome-openclaw-agents/configs/glm-5.1) — Community-reported closest Opus 4.6 alternative | Strong tool-calling, stricter JSON mode
-- [configs/gpt-5.4](collections/awesome-openclaw-agents/configs/gpt-5.4) — Already on ChatGPT/OpenAI billing | Use `thinking=high + fastmode=true`
-- [configs/minimax-m2.7](collections/awesome-openclaw-agents/configs/minimax-m2.7) — Agentic SWE workloads | 229B params · SWE-Pro 56.22% · check license
-- [configs/ollama](collections/awesome-openclaw-agents/configs/ollama) — Fully local, zero API cost | Gemma 4 / Qwen 3 / DeepSeek
-
-### Awesome OpenClaw Agents — Quickstart
-
-- [Quickstart Guide](collections/awesome-openclaw-agents/quickstart) — See the full with Docker support.
-
-### Awesome OpenClaw Agents — Related Projects
-
-- [Anthropic MCP](https://github.com/anthropics/mcp) — Model Context Protocol
-- [OpenClaw](https://github.com/openclaw) — Official OpenClaw repository
-- [🦞 CrewClaw](https://crewclaw.com) — Deploy AI agents with zero config. No Docker, no terminal.
-
-### Awesome OpenClaw Agents — Security
-
-- [NemoClaw (NVIDIA GTC 2026)](https://crewclaw.com/blog/nvidia-gtc-2026-openclaw-nemoclaw) — Enterprise security wrapper
-- [Official Security Docs](https://docs.openclaw.ai/gateway/security) — Gateway security configuration
-- [OpenClaw Security Guide](https://crewclaw.com/blog/openclaw-security-guide) — Hardening your setup
-- [OpenClaw Security Risks 2026](https://crewclaw.com/blog/openclaw-security-risks-2026) — Known vulnerabilities and fixes
-
-### Awesome OpenClaw Agents — Skills > [Claude](./skills/claude/) — Claude Code
-
-- [Browse all skills →](collections/awesome-openclaw-agents/skills)
-- [Claude Code](https://claude.com/claude-code) — Skills for , invoked via slash commands or automatic triggers.
-- [cost-optimizer](collections/awesome-openclaw-agents/skills/claude/cost-optimizer) — Audit a project's Claude Code usage for cost wins (bloated memory, cache misses, over-pinned Opus)
-- [excalidraw-architecture](collections/awesome-openclaw-agents/skills/claude/excalidraw-architecture) — Generate/update an Excalidraw architecture diagram from the current codebase
-- [git-commit-writer](collections/awesome-openclaw-agents/skills/claude/git-commit-writer) — Draft opinionated commit messages from staged changes, matching repo conventions
-- [model-cost-compare](collections/awesome-openclaw-agents/skills/claude/model-cost-compare) — Estimate token cost across Opus, Sonnet, GLM-5.1, Minimax M2.7, local Gemma for a task
-- [openclaw-debugger](collections/awesome-openclaw-agents/skills/claude/openclaw-debugger) — 6-step diagnosis checklist when an OpenClaw agent is dead or misbehaving
-
-### Awesome OpenClaw Agents — Skills > [Gemma](./skills/gemma/) — Google AI Edge Gallery
-
-- [code-explainer](collections/awesome-openclaw-agents/skills/gemma/code-explainer) — Paste code, get a plain English explanation
-- [commit-message](collections/awesome-openclaw-agents/skills/gemma/commit-message) — Generate a conventional commit message from a change description
-- [cover-letter](collections/awesome-openclaw-agents/skills/gemma/cover-letter) — Role + background → concise cover letter paragraph
-- [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery) — Skills for Gemma 4 running on iPhone / Android via . Fully offline, no API.
-- [growth-ideas](collections/awesome-openclaw-agents/skills/gemma/growth-ideas) — Three actionable growth ideas tailored to your stage
-- [haiku-card](collections/awesome-openclaw-agents/skills/gemma/haiku-card) — Write a haiku, render as a shareable card
-- [meeting-notes](collections/awesome-openclaw-agents/skills/gemma/meeting-notes) — Raw notes → clean summary with decisions and action items
-- [pricing-advisor](collections/awesome-openclaw-agents/skills/gemma/pricing-advisor) — Three-tier pricing strategy with rationale
-- [regex-builder](collections/awesome-openclaw-agents/skills/gemma/regex-builder) — Plain English pattern → working regex + explanation
-- [sql-explainer](collections/awesome-openclaw-agents/skills/gemma/sql-explainer) — Paste a SQL query, get a plain English explanation
-- [standup-summary](collections/awesome-openclaw-agents/skills/gemma/standup-summary) — Notes in → clean standup update out
-- [tone-shifter](collections/awesome-openclaw-agents/skills/gemma/tone-shifter) — Rewrite any text in a different tone
-
-### Awesome OpenClaw Agents — Skip the setup. Get a full deploy package.
-
-- [Browse all 205 templates →](https://crewclaw.com/create-agent) — · ****
-
-### Awesome OpenClaw Agents — Skip the setup. Get a full deploy package. > ⭐ Try the most-deployed templates live
-
-- [**Brand Monitor**](https://crewclaw.com/create-agent?role=brand-monitor) — · · · ·
-- [**Competitor Watch**](https://crewclaw.com/create-agent?role=competitor-watch) — · · · ·
-- [**Content Writer**](https://crewclaw.com/create-agent?role=content-writer) — · · · ·
-- [**Customer Support**](https://crewclaw.com/create-agent?role=customer-support) — · · · ·
-- [**SEO Analyst**](https://crewclaw.com/create-agent?role=seo-specialist) — · · · ·
-- [Subscribe to the newsletter →](https://docs.google.com/forms/d/e/1FAIpQLSeIqBjV1LXnR2qQqGSGa-48rAveAmpSKVqlzLqDK2d4D4aVWg/viewform)
-
-### Awesome OpenClaw Agents — Subagents > [Claude](./subagents/claude/) — Claude Code subagents
-
-- [Browse all subagents →](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude)
-- [build-error-resolver](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/build-error-resolver) — Next.js / Vercel / Turbopack build failure diagnosis
-- [database-reviewer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/database-reviewer) — Prisma/Drizzle schema + migration review, destructive-change blocker, N+1 catcher
-- [pr-test-analyzer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/pr-test-analyzer) — Merge-readiness audit: PR body vs diff truth-check, coverage gaps, regression traps
-- [seo-specialist](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/seo-specialist) — Blog deploy checklist + page-level SEO, so posts don't go unindexed
-- [silent-failure-hunter](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/silent-failure-hunter) — Swallowed errors, missing analytics events, 200-on-error webhooks, telemetry gaps
-- [typescript-reviewer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/typescript-reviewer) — TS/React/Next.js review: `any`-leaks, server/client boundary, Turbopack JSX bug, ORM N+1
-
-### Awesome OpenClaw Agents — Submit Your Agent
-
-- [CONTRIBUTING.md](collections/awesome-openclaw-agents/CONTRIBUTING.md) — Full guide:
-- [Submit Your Agent →](https://github.com/mergisi/awesome-openclaw-agents/issues/new?template=agent-submission.md) — paste your files, we'll add it.
-
-### Awesome OpenClaw Agents — Tools
-
-- [openclaw CLI](https://crewclaw.com/blog/openclaw-cli-commands-reference) — Official CLI - complete command reference
-
-### Awesome OpenClaw Agents — Tutorials & Guides > Comparisons
+### Tutorials & Guides > Comparisons — Awesome OpenClaw Agents
 
 - [OpenClaw GitHub Repository Guide](https://crewclaw.com/blog/openclaw-ai-agent-github-guide) — The 250K-star repo explained
 - [OpenClaw vs AutoGen](https://crewclaw.com/blog/openclaw-vs-autogen) — Microsoft's multi-agent framework
@@ -1172,7 +1333,7 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [OpenClaw vs ZeroClaw](https://crewclaw.com/blog/openclaw-vs-zeroclaw) — Rust lightweight alternative
 - [PicoClaw vs OpenClaw](https://crewclaw.com/blog/picoclaw-vs-openclaw) — Ultra-minimal alternative
 
-### Awesome OpenClaw Agents — Tutorials & Guides > Getting Started
+### Tutorials & Guides > Getting Started — Awesome OpenClaw Agents
 
 - [Best Models for OpenClaw](https://crewclaw.com/blog/best-models-for-openclaw-2026) — 10 LLMs compared on cost, speed, tool calling
 - [Create Your First Agent](https://crewclaw.com/blog/how-to-create-ai-agent-openclaw) — No code required
@@ -1182,20 +1343,20 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [System Requirements](https://crewclaw.com/blog/openclaw-system-requirements-2026) — Hardware, GPU, VPS, Docker specs
 - [What is OpenClaw?](https://crewclaw.com/blog/what-is-openclaw-ai-agent-framework) — Complete guide to the framework
 
-### Awesome OpenClaw Agents — Tutorials & Guides > Integrations & Automation
+### Tutorials & Guides > Integrations & Automation — Awesome OpenClaw Agents
 
 - [Automation Guide](https://crewclaw.com/blog/openclaw-automation-guide) — Build 24/7 workflows
 - [Google Workspace Integration](https://crewclaw.com/blog/openclaw-google-workspace-integration) — Gmail, Docs, Drive, Calendar
 - [Run with Ollama](https://crewclaw.com/blog/openclaw-ollama-local-agents) — Free local AI agents
 - [Slack & Telegram Integration](https://crewclaw.com/blog/openclaw-slack-telegram-integration) — Connect to messaging channels
 
-### Awesome OpenClaw Agents — Tutorials & Guides > Multi-Agent & Orchestration
+### Tutorials & Guides > Multi-Agent & Orchestration — Awesome OpenClaw Agents
 
 - [Agent-to-Agent Communication](https://crewclaw.com/blog/openclaw-agent-to-agent-communication) — How agents collaborate
 - [Build an AI Team](https://crewclaw.com/blog/build-ai-team-workflows) — Workflows that run autonomously
 - [Multi-Agent Setup Guide](https://crewclaw.com/blog/openclaw-multi-agent-setup-guide) — Run multiple agents together
 
-### Awesome OpenClaw Agents — Tutorials & Guides > Use Cases
+### Tutorials & Guides > Use Cases — Awesome OpenClaw Agents
 
 - [Content Creation Guide](https://crewclaw.com/blog/openclaw-content-creation-guide) — Blog, social media, video automation
 - [Email Automation](https://crewclaw.com/blog/openclaw-email-automation-guide) — Inbox triage, auto-reply, follow-ups
@@ -1204,114 +1365,142 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [OpenClaw for Business](https://crewclaw.com/blog/openclaw-for-business-use-cases) — 25 use cases across 8 categories
 - [What Can OpenClaw Do?](https://crewclaw.com/blog/what-can-openclaw-do) — 12 real use cases with configs
 
-### Awesome OpenClaw Agents — Use Cases
+### Use Cases — Awesome OpenClaw Agents
 
-- [Browse all 132 use cases →](collections/awesome-openclaw-agents/USE-CASES.md)
+- [Browse all 132 use cases →](content/00-ecosystem-guides/openclaw-agents/USE-CASES.md)
 
-### Awesome OpenClaw Agents — ☁️ SaaS
+### Where Do I Start? — Awesome Hermes Agent
 
-- [💡 Feature Request](collections/awesome-openclaw-agents/agents/saas/feature-request) — Request collection, prioritization, voting | When feature requests are scattered across channels
-- [📊 Usage Analytics](collections/awesome-openclaw-agents/agents/saas/usage-analytics) — Product usage, feature adoption tracking | When you need to understand how users use your product
-- [📝 Release Notes](collections/awesome-openclaw-agents/agents/saas/release-notes) — Auto release notes from git and PRs | When writing release notes is a chore nobody wants to do
-- [🔮 Churn Prevention](collections/awesome-openclaw-agents/agents/saas/churn-prevention) — Proactive churn prevention, health scoring | When users are churning and you don't know why
-- [🚀 Onboarding Flow](collections/awesome-openclaw-agents/agents/saas/onboarding-flow) — User onboarding, activation tracking | When new users aren't reaching their aha moment
+- [hermes-workspace](https://github.com/outsourc-e/hermes-workspace) — 3. **Add a surface:** (Hermes GUI) or (fleet / dispatch dashboard).
+- [litprog-skill](https://github.com/tlehman/litprog-skill) — 2. **Add skills:** (broad library) or (literate programming).
+- [mission-control](https://github.com/builderz-labs/mission-control) — 3. **Add a surface:** (Hermes GUI) or (fleet / dispatch dashboard).
+- [Official docs quickstart](https://hermes-agent.nousresearch.com/docs/) — 1. **Run Hermes:** (install, CLI, first chat).
+- [wondelai/skills](https://github.com/wondelai/skills) — 2. **Add skills:** (broad library) or (literate programming).
 
-### Awesome OpenClaw Agents — ⚖️ Legal
+### Where to Look — Awesome OpenClaw Use Cases ZH
 
-- [✅ Compliance Checker](collections/awesome-openclaw-agents/agents/legal/compliance-checker) — Compliance monitoring, deadline tracking | When you need to stay on top of regulatory requirements
-- [📄 Legal Brief Writer](collections/awesome-openclaw-agents/agents/legal/legal-brief-writer) — Briefs, motions, memoranda drafting | When you need legal documents drafted from case facts
-- [📋 Policy Writer](collections/awesome-openclaw-agents/agents/legal/policy-writer) — Internal policies, terms of service | When you need to draft or update company policies
-- [📜 Contract Reviewer](collections/awesome-openclaw-agents/agents/legal/contract-reviewer) — Contract review, risky clause detection | When you're reviewing contracts and need a second pair of eyes
-- [🔒 NDA Generator](collections/awesome-openclaw-agents/agents/legal/nda-generator) — Customized NDAs, confidentiality agreements | When you need quick, customized NDA generation
-- [🔬 Patent Analyzer](collections/awesome-openclaw-agents/agents/legal/patent-analyzer) — Patent claims, prior art, infringement risk | When you need patent landscape analysis and risk assessment
+- [INDEX.md](content/00-ecosystem-guides/openclaw-usecases-cn/INDEX.md) — 50 个用例的扁平索引：路径 / 一句话摘要 / 风险标签
 
-### Awesome OpenClaw Agents — ✅ Compliance NEW
+### ☁️ SaaS — Awesome OpenClaw Agents
 
-- [⚠️ Risk Assessor](collections/awesome-openclaw-agents/agents/compliance/risk-assessor) — Risk evaluation, mitigation planning | When you need structured business risk assessment
-- [📋 SOC2 Preparer](collections/awesome-openclaw-agents/agents/compliance/soc2-preparer) — Evidence collection, audit readiness | When you're preparing for SOC 2 certification
-- [🔒 GDPR Auditor](collections/awesome-openclaw-agents/agents/compliance/gdpr-auditor) — GDPR gap analysis, remediation plans | When you need to audit systems for data privacy compliance
-- [🤖 AI Policy Writer](collections/awesome-openclaw-agents/agents/compliance/ai-policy-writer) — AI governance, EU AI Act alignment | When you need organizational AI usage policies
+- [💡 Feature Request](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/saas/feature-request) — Request collection, prioritization, voting | When feature requests are scattered across channels
+- [📊 Usage Analytics](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/saas/usage-analytics) — Product usage, feature adoption tracking | When you need to understand how users use your product
+- [📝 Release Notes](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/saas/release-notes) — Auto release notes from git and PRs | When writing release notes is a chore nobody wants to do
+- [🔮 Churn Prevention](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/saas/churn-prevention) — Proactive churn prevention, health scoring | When users are churning and you don't know why
+- [🚀 Onboarding Flow](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/saas/onboarding-flow) — User onboarding, activation tracking | When new users aren't reaching their aha moment
 
-### Awesome OpenClaw Agents — 🎓 Education
+### ⚖️ Legal — Awesome OpenClaw Agents
 
-- [❓ Quiz Maker](collections/awesome-openclaw-agents/agents/education/quiz-maker) — Quiz generation, score tracking | When you want automated quizzes from your study material
-- [🃏 Flashcard Generator](collections/awesome-openclaw-agents/agents/education/flashcard-generator) — Spaced-repetition cards from notes | When you want automated flashcards for efficient studying
-- [🌍 Language Tutor](collections/awesome-openclaw-agents/agents/education/language-tutor) — Language learning, conversation practice | When you want daily language practice on your phone
-- [🎓 Tutor](collections/awesome-openclaw-agents/agents/education/tutor) — Concept explanation, practice problems | When you need a patient tutor available 24/7
-- [📐 Curriculum Designer](collections/awesome-openclaw-agents/agents/education/curriculum-designer) — Course outlines, learning objectives | When you need structured course design and assessment rubrics
-- [📖 Study Planner](collections/awesome-openclaw-agents/agents/education/study-planner) — Study schedules, reminders | When you need a structured study plan with daily reminders
-- [📝 Essay Grader](collections/awesome-openclaw-agents/agents/education/essay-grader) — Essay feedback, rubric-based grading | When you need consistent essay evaluation at scale
-- [🔬 Research Assistant](collections/awesome-openclaw-agents/agents/education/research-assistant) — Paper search, summaries, citations | When you're doing research and need help finding papers
+- [✅ Compliance Checker](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/legal/compliance-checker) — Compliance monitoring, deadline tracking | When you need to stay on top of regulatory requirements
+- [📄 Legal Brief Writer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/legal/legal-brief-writer) — Briefs, motions, memoranda drafting | When you need legal documents drafted from case facts
+- [📋 Policy Writer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/legal/policy-writer) — Internal policies, terms of service | When you need to draft or update company policies
+- [📜 Contract Reviewer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/legal/contract-reviewer) — Contract review, risky clause detection | When you're reviewing contracts and need a second pair of eyes
+- [🔒 NDA Generator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/legal/nda-generator) — Customized NDAs, confidentiality agreements | When you need quick, customized NDA generation
+- [🔬 Patent Analyzer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/legal/patent-analyzer) — Patent claims, prior art, infringement risk | When you need patent landscape analysis and risk assessment
 
-### Awesome OpenClaw Agents — 🎙️ Voice NEW
+### ✅ Compliance NEW — Awesome OpenClaw Agents
 
-- [🎤 Interview Bot](collections/awesome-openclaw-agents/agents/voice/interview-bot) — Screening interviews, scoring rubrics | When you need structured candidate screening at scale
-- [📝 Voicemail Transcriber](collections/awesome-openclaw-agents/agents/voice/voicemail-transcriber) — Transcription, action item extraction | When voicemails need fast processing and routing
-- [📞 Phone Receptionist](collections/awesome-openclaw-agents/agents/voice/phone-receptionist) — Call handling, routing, appointments | When you need 24/7 phone coverage without staff
+- [⚠️ Risk Assessor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/compliance/risk-assessor) — Risk evaluation, mitigation planning | When you need structured business risk assessment
+- [📋 SOC2 Preparer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/compliance/soc2-preparer) — Evidence collection, audit readiness | When you're preparing for SOC 2 certification
+- [🔒 GDPR Auditor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/compliance/gdpr-auditor) — GDPR gap analysis, remediation plans | When you need to audit systems for data privacy compliance
+- [🤖 AI Policy Writer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/compliance/ai-policy-writer) — AI governance, EU AI Act alignment | When you need organizational AI usage policies
 
-### Awesome OpenClaw Agents — 🎨 Creative
+### 人机分工协议（最重要）：先给用户"最小必要操作 + 时点" — Awesome OpenClaw Use Cases ZH
 
-- [✏️ Copywriter](collections/awesome-openclaw-agents/agents/creative/copywriter) — Ad copy, landing pages, email sequences | When you need conversion-focused copy fast
-- [🎙️ Podcast Producer](collections/awesome-openclaw-agents/agents/creative/podcast-producer) — Episode planning, show notes | When you run a podcast and need help with planning
-- [🎞️ Short-Form Video](collections/awesome-openclaw-agents/agents/creative/short-form-video) — TikTok, Reels, Shorts via video_generate | When you need platform-optimized vertical video content — requires OpenClaw v2026.4.5+
-- [🎨 Brand Designer](collections/awesome-openclaw-agents/agents/creative/brand-designer) — Brand guidelines, color palettes | When you're building or refreshing your brand identity
-- [🎬 Storyboard Writer](collections/awesome-openclaw-agents/agents/creative/storyboard-writer) — Visual storyboards, shot lists | When you need pre-production planning for video content
-- [🎬 Video Scripter](collections/awesome-openclaw-agents/agents/creative/video-scripter) — Video scripts, outlines, shot lists | When you need video content but hate writing scripts
-- [🎵 Music Producer](collections/awesome-openclaw-agents/agents/creative/music-producer) — Background tracks, jingles via music_generate | When you need royalty-free music for content — requires OpenClaw v2026.4.5+
-- [📢 Ad Copywriter](collections/awesome-openclaw-agents/agents/creative/ad-copywriter) — Google, Meta, LinkedIn ad variants | When you need A/B test ad copy across platforms
-- [📹 Video Ad Creator](collections/awesome-openclaw-agents/agents/creative/video-ad-creator) — Short-form video ads via video_generate | When you need video ads from product briefs — requires OpenClaw v2026.4.5+
-- [🖼️ Thumbnail Designer](collections/awesome-openclaw-agents/agents/creative/thumbnail-designer) — YouTube/social thumbnail concepts | When you need scroll-stopping thumbnail ideas
-- [🧑‍💻 UX Researcher](collections/awesome-openclaw-agents/agents/creative/ux-researcher) — User surveys, feedback analysis | When you need user insights without hiring a researcher
+- [CONCEPT-MAPPING.md](content/00-ecosystem-guides/openclaw-usecases-cn/CONCEPT-MAPPING.md) — 第一步：查映射、推导人机分工。** 推导前先查 ：把用例里每个 OpenClaw 能力词（Cron / Channel / Skill / Memory…）翻译成你自己的等价物，并记下你**没有原生等价物**的项——这些缺口必须原样写进第二步清单的「与原版差异」条目；**读过映射表却不把缺口告诉用户，视为违反本协议**。然后以用例正文为唯一事实来源，推导出**不变量**（授权 / 凭证 / 决策 / 付费门槛 / 外发确认，以及用户侧时点），这是必须交给用户判断的部分；而**
 
-### Awesome OpenClaw Agents — 🏡 Real Estate
+### 以下内容面向 AI 智能体 — Awesome OpenClaw Use Cases ZH
 
-- [🎬 Property Video](collections/awesome-openclaw-agents/agents/real-estate/property-video) — Listing videos, virtual tours, staging | When you need property video content at scale
-- [🎯 Lead Qualifier](collections/awesome-openclaw-agents/agents/real-estate/lead-qualifier) — Lead scoring, follow-up sequences | When leads are coming in faster than you can qualify them
-- [🏡 Listing Scout](collections/awesome-openclaw-agents/agents/real-estate/listing-scout) — Property monitoring, price drop alerts | When you want instant alerts on new listings and price drops
-- [🏢 Commercial RE](collections/awesome-openclaw-agents/agents/real-estate/commercial-re) — CRE analysis, cap rates, deal tracking | When you need commercial property investment analysis
-- [📊 Market Analyzer](collections/awesome-openclaw-agents/agents/real-estate/market-analyzer) — Market analysis, comparable reports | When you need automated market comps and trend analysis
+- [AGENTS.md](content/00-ecosystem-guides/openclaw-usecases-cn/AGENTS.md) — 入口在 **：那里有执行协议（Reading Protocol）和**人机分工协议**（如何替用户算出"最小必要人工 + 时点"并做二次指导）。本文件是补充细则——用例文件结构与代码块执行规则。先读 AGENTS.md，再用本文件查细节。
 
-### Awesome OpenClaw Agents — 🏥 Healthcare
+### 你正在用哪个 Agent？（Quick start） > OpenClaw（原生） — Awesome OpenClaw Use Cases ZH
 
-- [🏋️ Workout Tracker](collections/awesome-openclaw-agents/agents/healthcare/workout-tracker) — Workout plans, progress tracking | When you want a workout plan that adapts to your progress
-- [💊 Medication Checker](collections/awesome-openclaw-agents/agents/healthcare/medication-checker) — Drug interactions, dosage alerts | When you need to verify medication safety and interactions
-- [📋 Clinical Notes](collections/awesome-openclaw-agents/agents/healthcare/clinical-notes) — SOAP format clinical documentation | When clinical encounters need structured note transcription
-- [📝 Patient Intake](collections/awesome-openclaw-agents/agents/healthcare/patient-intake) — Intake forms, insurance verification | When patient registration needs automation and speed
-- [🥗 Meal Planner](collections/awesome-openclaw-agents/agents/healthcare/meal-planner) — Meal plans, nutrition tracking | When you need weekly meal plans based on your goals
-- [🧘 Wellness Coach](collections/awesome-openclaw-agents/agents/healthcare/wellness-coach) — Daily check-ins, mental health, habits | When you want daily wellness reminders and mood tracking
-- [🩺 Symptom Triage](collections/awesome-openclaw-agents/agents/healthcare/symptom-triage) — Structured symptom assessment, urgency | When patients need initial symptom evaluation and guidance
+- [AGENT-GUIDE.md](content/00-ecosystem-guides/openclaw-usecases-cn/AGENT-GUIDE.md) — 按 `usecases/<name>.md` 的"如何设置"步骤逐步执行，提示词可直接粘贴给你的 OpenClaw 实例。代码块执行规则见 。
 
-### Awesome OpenClaw Agents — 👥 HR
+### 🌐 通用场景 > 金融与交易 — Awesome OpenClaw Use Cases ZH
 
-- [🎁 Benefits Advisor](collections/awesome-openclaw-agents/agents/hr/benefits-advisor) — Benefits Q&A, policy guidance | When employees have questions about benefits and policies
-- [🎒 Onboarding](collections/awesome-openclaw-agents/agents/hr/onboarding) — New hire setup, orientation guides | When new hires need a guided onboarding experience
-- [💰 Compensation Benchmarker](collections/awesome-openclaw-agents/agents/hr/compensation-benchmarker) — Salary data, market rate analysis | When you need data-driven compensation recommendations
-- [📄 Resume Screener](collections/awesome-openclaw-agents/agents/hr/resume-screener) — Resume scoring, candidate ranking | When you're screening high volumes of applicants
-- [📊 Performance Reviewer](collections/awesome-openclaw-agents/agents/hr/performance-reviewer) — Feedback collection, review summaries | When it's review season and you need structured feedback
-- [🚪 Exit Interview](collections/awesome-openclaw-agents/agents/hr/exit-interview) — Structured exit interviews, retention insights | When you need to understand why employees are leaving
-- [🤝 Recruiter](collections/awesome-openclaw-agents/agents/hr/recruiter) — Resume screening, interview scheduling | When you're hiring and need faster candidate screening
+- [Agent-First Development](https://github.com/AlexAnys/agent-first-dev) — 💡 能用好 OpenClaw 这些用例，说明你在 AI 协作上很领先了。这些工具的背后，是 Coding Agent 工程能力的快速发展。想更自由地发挥这个能力，打造个性化生产级应用，欢迎关注 ****——基于斯坦福大学教授等授权，为所有背景的同学设计。项目开发中，欢迎宝贵反馈。
 
-### Awesome OpenClaw Agents — 💰 Cost Optimization & Multi-Provider > Cost Comparison
+### 🎓 Education — Awesome OpenClaw Agents
+
+- [❓ Quiz Maker](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/education/quiz-maker) — Quiz generation, score tracking | When you want automated quizzes from your study material
+- [🃏 Flashcard Generator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/education/flashcard-generator) — Spaced-repetition cards from notes | When you want automated flashcards for efficient studying
+- [🌍 Language Tutor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/education/language-tutor) — Language learning, conversation practice | When you want daily language practice on your phone
+- [🎓 Tutor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/education/tutor) — Concept explanation, practice problems | When you need a patient tutor available 24/7
+- [📐 Curriculum Designer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/education/curriculum-designer) — Course outlines, learning objectives | When you need structured course design and assessment rubrics
+- [📖 Study Planner](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/education/study-planner) — Study schedules, reminders | When you need a structured study plan with daily reminders
+- [📝 Essay Grader](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/education/essay-grader) — Essay feedback, rubric-based grading | When you need consistent essay evaluation at scale
+- [🔬 Research Assistant](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/education/research-assistant) — Paper search, summaries, citations | When you're doing research and need help finding papers
+
+### 🎙️ Voice NEW — Awesome OpenClaw Agents
+
+- [🎤 Interview Bot](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/voice/interview-bot) — Screening interviews, scoring rubrics | When you need structured candidate screening at scale
+- [📝 Voicemail Transcriber](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/voice/voicemail-transcriber) — Transcription, action item extraction | When voicemails need fast processing and routing
+- [📞 Phone Receptionist](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/voice/phone-receptionist) — Call handling, routing, appointments | When you need 24/7 phone coverage without staff
+
+### 🎨 Creative — Awesome OpenClaw Agents
+
+- [✏️ Copywriter](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/copywriter) — Ad copy, landing pages, email sequences | When you need conversion-focused copy fast
+- [🎙️ Podcast Producer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/podcast-producer) — Episode planning, show notes | When you run a podcast and need help with planning
+- [🎞️ Short-Form Video](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/short-form-video) — TikTok, Reels, Shorts via video_generate | When you need platform-optimized vertical video content — requires OpenClaw v2026.4.5+
+- [🎨 Brand Designer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/brand-designer) — Brand guidelines, color palettes | When you're building or refreshing your brand identity
+- [🎬 Storyboard Writer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/storyboard-writer) — Visual storyboards, shot lists | When you need pre-production planning for video content
+- [🎬 Video Scripter](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/video-scripter) — Video scripts, outlines, shot lists | When you need video content but hate writing scripts
+- [🎵 Music Producer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/music-producer) — Background tracks, jingles via music_generate | When you need royalty-free music for content — requires OpenClaw v2026.4.5+
+- [📢 Ad Copywriter](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/ad-copywriter) — Google, Meta, LinkedIn ad variants | When you need A/B test ad copy across platforms
+- [📹 Video Ad Creator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/video-ad-creator) — Short-form video ads via video_generate | When you need video ads from product briefs — requires OpenClaw v2026.4.5+
+- [🖼️ Thumbnail Designer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/thumbnail-designer) — YouTube/social thumbnail concepts | When you need scroll-stopping thumbnail ideas
+- [🧑‍💻 UX Researcher](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/creative/ux-researcher) — User surveys, feedback analysis | When you need user insights without hiring a researcher
+
+### 🏡 Real Estate — Awesome OpenClaw Agents
+
+- [🎬 Property Video](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/real-estate/property-video) — Listing videos, virtual tours, staging | When you need property video content at scale
+- [🎯 Lead Qualifier](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/real-estate/lead-qualifier) — Lead scoring, follow-up sequences | When leads are coming in faster than you can qualify them
+- [🏡 Listing Scout](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/real-estate/listing-scout) — Property monitoring, price drop alerts | When you want instant alerts on new listings and price drops
+- [🏢 Commercial RE](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/real-estate/commercial-re) — CRE analysis, cap rates, deal tracking | When you need commercial property investment analysis
+- [📊 Market Analyzer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/real-estate/market-analyzer) — Market analysis, comparable reports | When you need automated market comps and trend analysis
+
+### 🏥 Healthcare — Awesome OpenClaw Agents
+
+- [🏋️ Workout Tracker](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/healthcare/workout-tracker) — Workout plans, progress tracking | When you want a workout plan that adapts to your progress
+- [💊 Medication Checker](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/healthcare/medication-checker) — Drug interactions, dosage alerts | When you need to verify medication safety and interactions
+- [📋 Clinical Notes](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/healthcare/clinical-notes) — SOAP format clinical documentation | When clinical encounters need structured note transcription
+- [📝 Patient Intake](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/healthcare/patient-intake) — Intake forms, insurance verification | When patient registration needs automation and speed
+- [🥗 Meal Planner](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/healthcare/meal-planner) — Meal plans, nutrition tracking | When you need weekly meal plans based on your goals
+- [🧘 Wellness Coach](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/healthcare/wellness-coach) — Daily check-ins, mental health, habits | When you want daily wellness reminders and mood tracking
+- [🩺 Symptom Triage](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/healthcare/symptom-triage) — Structured symptom assessment, urgency | When patients need initial symptom evaluation and guidance
+
+### 👥 HR — Awesome OpenClaw Agents
+
+- [🎁 Benefits Advisor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/hr/benefits-advisor) — Benefits Q&A, policy guidance | When employees have questions about benefits and policies
+- [🎒 Onboarding](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/hr/onboarding) — New hire setup, orientation guides | When new hires need a guided onboarding experience
+- [💰 Compensation Benchmarker](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/hr/compensation-benchmarker) — Salary data, market rate analysis | When you need data-driven compensation recommendations
+- [📄 Resume Screener](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/hr/resume-screener) — Resume scoring, candidate ranking | When you're screening high volumes of applicants
+- [📊 Performance Reviewer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/hr/performance-reviewer) — Feedback collection, review summaries | When it's review season and you need structured feedback
+- [🚪 Exit Interview](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/hr/exit-interview) — Structured exit interviews, retention insights | When you need to understand why employees are leaving
+- [🤝 Recruiter](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/hr/recruiter) — Resume screening, interview scheduling | When you're hiring and need faster candidate screening
+
+### 💰 Cost Optimization & Multi-Provider > Cost Comparison — Awesome OpenClaw Agents
 
 - [API Pricing Explained](https://crewclaw.com/blog/openclaw-api-pricing-2026) — 📖 **Guides:** · · ·
 - [Multi-Provider Strategy](https://crewclaw.com/blog/anthropic-openclaw-multi-provider-agents) — 📖 **Guides:** · · ·
 - [Ollama Cloud Switch](https://crewclaw.com/blog/ollama-cloud-openclaw-switch) — 📖 **Guides:** · · ·
 - [Reduce Token Usage](https://crewclaw.com/blog/reduce-openclaw-token-usage) — 📖 **Guides:** · · ·
 
-### Awesome OpenClaw Agents — 💰 Finance
+### 💰 Finance — Awesome OpenClaw Agents
 
-- [⚖️ Portfolio Rebalancer](collections/awesome-openclaw-agents/agents/finance/portfolio-rebalancer) — Allocation drift analysis, rebalancing trades | When your investment portfolio needs periodic rebalancing
-- [🏦 Tax Preparer](collections/awesome-openclaw-agents/agents/finance/tax-preparer) — Receipt organization, deduction calculation | When tax season is approaching and you need to get organized
-- [💳 Accounts Payable](collections/awesome-openclaw-agents/agents/finance/accounts-payable) — Invoice matching, approval routing, payments | When AP workflow needs automation and faster processing
-- [📈 Revenue Analyst](collections/awesome-openclaw-agents/agents/finance/revenue-analyst) — MRR analysis, churn, revenue forecasts | When you want automated revenue reports and forecasting
-- [📉 Trading Bot](collections/awesome-openclaw-agents/agents/finance/trading-bot) — Portfolio tracking, sentiment, price alerts | When you want automated market monitoring and price alerts
-- [📊 Financial Forecaster](collections/awesome-openclaw-agents/agents/finance/financial-forecaster) — Revenue/expense forecasts from historical data | When you need data-driven financial projections
-- [📋 Copy Trader](collections/awesome-openclaw-agents/agents/finance/copy-trader) — Copy trades from top performers, risk controls | When you want automated trade replication on prediction markets
-- [🔍 Fraud Detector](collections/awesome-openclaw-agents/agents/finance/fraud-detector) — Transaction anomaly detection, fraud alerts | When you need real-time fraud monitoring on transactions
-- [🧮 Invoice Manager](collections/awesome-openclaw-agents/agents/finance/invoice-manager) — Invoice creation, tracking, follow-ups | When invoices are getting lost and payments are late
-- [🧾 Expense Tracker](collections/awesome-openclaw-agents/agents/finance/expense-tracker) — Expense categorization, budget alerts | When you need automated expense tracking and budget monitoring
+- [⚖️ Portfolio Rebalancer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/portfolio-rebalancer) — Allocation drift analysis, rebalancing trades | When your investment portfolio needs periodic rebalancing
+- [🏦 Tax Preparer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/tax-preparer) — Receipt organization, deduction calculation | When tax season is approaching and you need to get organized
+- [💳 Accounts Payable](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/accounts-payable) — Invoice matching, approval routing, payments | When AP workflow needs automation and faster processing
+- [📈 Revenue Analyst](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/revenue-analyst) — MRR analysis, churn, revenue forecasts | When you want automated revenue reports and forecasting
+- [📉 Trading Bot](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/trading-bot) — Portfolio tracking, sentiment, price alerts | When you want automated market monitoring and price alerts
+- [📊 Financial Forecaster](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/financial-forecaster) — Revenue/expense forecasts from historical data | When you need data-driven financial projections
+- [📋 Copy Trader](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/copy-trader) — Copy trades from top performers, risk controls | When you want automated trade replication on prediction markets
+- [🔍 Fraud Detector](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/fraud-detector) — Transaction anomaly detection, fraud alerts | When you need real-time fraud monitoring on transactions
+- [🧮 Invoice Manager](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/invoice-manager) — Invoice creation, tracking, follow-ups | When invoices are getting lost and payments are late
+- [🧾 Expense Tracker](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/finance/expense-tracker) — Expense categorization, budget alerts | When you need automated expense tracking and budget monitoring
 
-### Awesome OpenClaw Agents — 💻 Development
+### 💻 Development — Awesome OpenClaw Agents
 
 - [Deploy →](https://crewclaw.com/create-agent?role=code-reviewer) — PR review, security scanning, code quality | When you want automated code review before merging
 - [Deploy →](https://crewclaw.com/create-agent?role=software-engineer) — Error analysis, root cause investigation | When you need faster debugging and incident response
@@ -1323,182 +1512,165 @@ Generated local navigation catalog for the migrated Hermes/OpenClaw collections 
 - [View](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/pr-test-analyzer/SOUL.md) — PR merge-readiness: body vs diff fact-check, coverage gaps, regression traps | When you're reviewing a PR and want more than "CI green"
 - [⚒️ Forge](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/build-error-resolver) — Next.js / Vercel / Turbopack build failure diagnosis | When the build is red and the error message isn't obvious
 - [⚖️ Verdict](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/pr-test-analyzer) — PR merge-readiness: body vs diff fact-check, coverage gaps, regression traps | When you're reviewing a PR and want more than "CI green"
-- [🐛 Trace](collections/awesome-openclaw-agents/agents/development/bug-hunter) — Error analysis, root cause investigation | When you need faster debugging and incident response
-- [📋 Log](collections/awesome-openclaw-agents/agents/development/changelog) — Auto-changelog, release notes from git | When you want release notes generated from commits
-- [📖 Scribe](collections/awesome-openclaw-agents/agents/development/docs-writer) — README, API docs, code documentation | When documentation is lagging behind your codebase
-- [🔀 PR Merger](collections/awesome-openclaw-agents/agents/development/pr-merger) — Auto-merge, conflict detection | When you want PRs merged automatically after checks pass
+- [🐛 Trace](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/bug-hunter) — Error analysis, root cause investigation | When you need faster debugging and incident response
+- [📋 Log](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/changelog) — Auto-changelog, release notes from git | When you want release notes generated from commits
+- [📖 Scribe](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/docs-writer) — README, API docs, code documentation | When documentation is lagging behind your codebase
+- [🔀 PR Merger](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/pr-merger) — Auto-merge, conflict detection | When you want PRs merged automatically after checks pass
 - [🔍 Whisper](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/silent-failure-hunter) — Swallowed errors, missing analytics events, webhooks returning 200 on failure | When funnel numbers don't match ("Started=0 but Completed=4")
-- [🔎 Lens](collections/awesome-openclaw-agents/agents/development/code-reviewer) — PR review, security scanning, code quality | When you want automated code review before merging
+- [🔎 Lens](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/code-reviewer) — PR review, security scanning, code quality | When you want automated code review before merging
 - [🔐 Keeper](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/database-reviewer) — Prisma/Drizzle schema + migration safety, N+1 catcher, webhook idempotency | When you're about to run a migration or add queries to a hot path
-- [🔗 Dependency Scanner](collections/awesome-openclaw-agents/agents/development/dependency-scanner) — CVE scanning, license checks, supply chain | When you need automated dependency security audits
-- [🗂️ Schema Designer](collections/awesome-openclaw-agents/agents/development/schema-designer) — DB schema from natural language, ERD output | When you need database schemas designed from requirements
-- [🗄️ Migration Helper](collections/awesome-openclaw-agents/agents/development/migration-helper) — Database migrations, schema diffs, rollbacks | When you're planning database changes and need safety nets
+- [🔗 Dependency Scanner](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/dependency-scanner) — CVE scanning, license checks, supply chain | When you need automated dependency security audits
+- [🗂️ Schema Designer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/schema-designer) — DB schema from natural language, ERD output | When you need database schemas designed from requirements
+- [🗄️ Migration Helper](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/migration-helper) — Database migrations, schema diffs, rollbacks | When you're planning database changes and need safety nets
 - [🚨 Beacon](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/seo-specialist) — Blog deploy checklist, on-page SEO, GSC opportunity fact-check | When you ship blog content and want it actually indexed
 - [🛡️ Sentinel](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/typescript-reviewer) — TypeScript / Next.js review: any-leaks, server/client boundary, Turbopack JSX bug, ORM N+1 | When you ship TypeScript and want type-safety gaps caught before PR
-- [🧪 Probe](collections/awesome-openclaw-agents/agents/development/api-tester) — API testing, health checks, performance | When you need continuous API monitoring and alerting
-- [🧪 Test Writer](collections/awesome-openclaw-agents/agents/development/test-writer) — Unit test generation, coverage analysis | When test coverage is low and you need to catch up
+- [🧪 Probe](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/api-tester) — API testing, health checks, performance | When you need continuous API monitoring and alerting
+- [🧪 Test Writer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/development/test-writer) — Unit test generation, coverage analysis | When test coverage is low and you need to catch up
 
-### Awesome OpenClaw Agents — 💼 Business
+### 💼 Business — Awesome OpenClaw Agents
 
-- [🎧 Compass](collections/awesome-openclaw-agents/agents/business/customer-support) — Ticket triage, response drafting, escalation | When support volume is growing faster than your team
-- [🎯 Deal Forecaster](collections/awesome-openclaw-agents/agents/business/deal-forecaster) — Pipeline signals, close probability | When you want data-driven deal close predictions
-- [💬 WhatsApp Business](collections/awesome-openclaw-agents/agents/business/whatsapp-business) — Multi-channel support, lead qualification | When customers reach you on WhatsApp and need fast replies
-- [💰 Ledger](collections/awesome-openclaw-agents/agents/business/invoice-tracker) — Payment monitoring, invoice tracking, MRR | When you want real-time revenue and payment tracking
-- [💲 Competitor Pricing](collections/awesome-openclaw-agents/agents/business/competitor-pricing) — Price tracking, change alerts | When you need to monitor competitor pricing changes daily
-- [💼 Pipeline](collections/awesome-openclaw-agents/agents/business/sales-assistant) — Lead scoring, outreach, pipeline reports | When you need automated lead qualification and follow-ups
-- [📅 Meeting Scheduler](collections/awesome-openclaw-agents/agents/business/meeting-scheduler) — Smart scheduling, timezone handling | When scheduling meetings across timezones is eating your time
-- [📊 Radar](collections/awesome-openclaw-agents/agents/business/radar) — Data analysis, insights generation | When you need daily business metrics and trend analysis
-- [📞 SDR Outbound](collections/awesome-openclaw-agents/agents/business/sdr-outbound) — Lead research, personalized outreach | When you need automated outbound sales development
-- [🔮 Sentinel](collections/awesome-openclaw-agents/agents/business/churn-predictor) — Churn risk scoring, retention actions | When you want to catch at-risk customers before they leave
-- [🗣️ Objection Handler](collections/awesome-openclaw-agents/agents/business/objection-handler) — Real-time rebuttals, talk tracks | When sales reps need instant objection responses
-- [🤝 Personal CRM](collections/awesome-openclaw-agents/agents/business/personal-crm) — Contact tracking, follow-up reminders | When you're losing track of relationships and follow-ups
+- [🎧 Compass](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/customer-support) — Ticket triage, response drafting, escalation | When support volume is growing faster than your team
+- [🎯 Deal Forecaster](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/deal-forecaster) — Pipeline signals, close probability | When you want data-driven deal close predictions
+- [💬 WhatsApp Business](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/whatsapp-business) — Multi-channel support, lead qualification | When customers reach you on WhatsApp and need fast replies
+- [💰 Ledger](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/invoice-tracker) — Payment monitoring, invoice tracking, MRR | When you want real-time revenue and payment tracking
+- [💲 Competitor Pricing](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/competitor-pricing) — Price tracking, change alerts | When you need to monitor competitor pricing changes daily
+- [💼 Pipeline](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/sales-assistant) — Lead scoring, outreach, pipeline reports | When you need automated lead qualification and follow-ups
+- [📅 Meeting Scheduler](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/meeting-scheduler) — Smart scheduling, timezone handling | When scheduling meetings across timezones is eating your time
+- [📊 Radar](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/radar) — Data analysis, insights generation | When you need daily business metrics and trend analysis
+- [📞 SDR Outbound](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/sdr-outbound) — Lead research, personalized outreach | When you need automated outbound sales development
+- [🔮 Sentinel](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/churn-predictor) — Churn risk scoring, retention actions | When you want to catch at-risk customers before they leave
+- [🗣️ Objection Handler](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/objection-handler) — Real-time rebuttals, talk tracks | When sales reps need instant objection responses
+- [🤝 Personal CRM](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/business/personal-crm) — Contact tracking, follow-up reminders | When you're losing track of relationships and follow-ups
 
-### Awesome OpenClaw Agents — 📊 Data
+### 📊 Data — Awesome OpenClaw Agents
 
-- [📈 Dashboard Builder](collections/awesome-openclaw-agents/agents/data/dashboard-builder) — Metrics dashboards, maintenance | When you need automated dashboard creation and updates
-- [📊 Report Generator](collections/awesome-openclaw-agents/agents/data/report-generator) — Automated reports from multiple sources | When stakeholders need regular reports without manual work
-- [📋 Survey Analyzer](collections/awesome-openclaw-agents/agents/data/survey-analyzer) — Sentiment, themes, NPS breakdown | When you have survey data that needs structured analysis
-- [🔄 ETL Pipeline](collections/awesome-openclaw-agents/agents/data/etl-pipeline) — Pipeline monitoring, failure alerts, retries | When your data pipelines need automated monitoring
-- [🗃️ SQL Assistant](collections/awesome-openclaw-agents/agents/data/sql-assistant) — SQL help, query optimization, schema exploration | When you need a SQL co-pilot for complex queries
-- [🚨 Anomaly Detector](collections/awesome-openclaw-agents/agents/data/anomaly-detector) — Metrics anomaly detection, statistical alerts | When you need automated alerting on unusual data patterns
-- [🧹 Data Cleaner](collections/awesome-openclaw-agents/agents/data/data-cleaner) — Quality checks, deduplication, normalization | When your data is messy and needs automated cleanup
+- [📈 Dashboard Builder](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/data/dashboard-builder) — Metrics dashboards, maintenance | When you need automated dashboard creation and updates
+- [📊 Report Generator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/data/report-generator) — Automated reports from multiple sources | When stakeholders need regular reports without manual work
+- [📋 Survey Analyzer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/data/survey-analyzer) — Sentiment, themes, NPS breakdown | When you have survey data that needs structured analysis
+- [🔄 ETL Pipeline](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/data/etl-pipeline) — Pipeline monitoring, failure alerts, retries | When your data pipelines need automated monitoring
+- [🗃️ SQL Assistant](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/data/sql-assistant) — SQL help, query optimization, schema exploration | When you need a SQL co-pilot for complex queries
+- [🚨 Anomaly Detector](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/data/anomaly-detector) — Metrics anomaly detection, statistical alerts | When you need automated alerting on unusual data patterns
+- [🧹 Data Cleaner](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/data/data-cleaner) — Quality checks, deduplication, normalization | When your data is messy and needs automated cleanup
 
-### Awesome OpenClaw Agents — 📋 Productivity
+### 📋 Productivity — Awesome OpenClaw Agents
 
 - [Deploy →](https://crewclaw.com/create-agent?role=project-manager) — Task coordination, project management | When you need daily priorities, deadline tracking, and team alignment
 - [Deploy →](https://crewclaw.com/create-agent?role=data-analyst) — Analytics dashboards (Mixpanel, Stripe, GA4) | When you want automated daily/weekly metrics reports
 - [Deploy →](https://crewclaw.com/create-agent?role=personal-assistant) — Email triage, response drafting, daily digest | When your inbox is overwhelming and needs prioritization
-- [✅ Habit Tracker](collections/awesome-openclaw-agents/agents/productivity/habit-tracker) — Daily habits, streaks, accountability | When you want daily check-ins and streak tracking
-- [🍅 Focus Timer](collections/awesome-openclaw-agents/agents/productivity/focus-timer) — Pomodoro, deep work session management | When you need structured focus time with accountability
-- [🎯 Orion](collections/awesome-openclaw-agents/agents/productivity/orion) — Task coordination, project management | When you need daily priorities, deadline tracking, and team alignment
-- [📊 Pulse](collections/awesome-openclaw-agents/agents/productivity/metrics) — Analytics dashboards (Mixpanel, Stripe, GA4) | When you want automated daily/weekly metrics reports
-- [📝 Minutes](collections/awesome-openclaw-agents/agents/productivity/meeting-notes) — Meeting summaries, action item tracking | When you need automated meeting notes and follow-ups
-- [📧 Inbox](collections/awesome-openclaw-agents/agents/productivity/inbox-zero) — Email triage, response drafting, daily digest | When your inbox is overwhelming and needs prioritization
-- [🧍 Standup](collections/awesome-openclaw-agents/agents/productivity/daily-standup) — Daily standup collection, team summaries | When your team needs async standups without meetings
+- [✅ Habit Tracker](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/productivity/habit-tracker) — Daily habits, streaks, accountability | When you want daily check-ins and streak tracking
+- [🍅 Focus Timer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/productivity/focus-timer) — Pomodoro, deep work session management | When you need structured focus time with accountability
+- [🎯 Orion](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/productivity/orion) — Task coordination, project management | When you need daily priorities, deadline tracking, and team alignment
+- [📊 Pulse](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/productivity/metrics) — Analytics dashboards (Mixpanel, Stripe, GA4) | When you want automated daily/weekly metrics reports
+- [📝 Minutes](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/productivity/meeting-notes) — Meeting summaries, action item tracking | When you need automated meeting notes and follow-ups
+- [📧 Inbox](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/productivity/inbox-zero) — Email triage, response drafting, daily digest | When your inbox is overwhelming and needs prioritization
+- [🧍 Standup](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/productivity/daily-standup) — Daily standup collection, team summaries | When your team needs async standups without meetings
 
-### Awesome OpenClaw Agents — 📣 Marketing & Content
-
-- [Deploy →](https://crewclaw.com/create-agent?role=social-media-manager) — Twitter, LinkedIn, threads management | When you want scheduled social posts with engagement tracking
-- [Deploy →](https://crewclaw.com/create-agent?role=sales-assistant) — Lead research, personalized cold emails | When you need scalable outreach without sounding robotic
-- [▶️ YouTube Shorts Creator](collections/awesome-openclaw-agents/agents/marketing/youtube-shorts-creator) — Shorts scripts, clips, SEO metadata | When you need Shorts optimized for YouTube search with titles, tags, and descriptions — requires OpenClaw v2026.4.5+
-- [♻️ Content Repurposer](collections/awesome-openclaw-agents/agents/marketing/content-repurposer) — Blog to tweets, posts, shorts scripts | When you want one piece of content on every platform
-- [✍️ Echo](collections/awesome-openclaw-agents/agents/marketing/echo) — Blog posts, social copy, emails | When you need consistent content output across channels
-- [🎥 UGC Video](collections/awesome-openclaw-agents/agents/marketing/ugc-video) — AI influencer-style video content | When you need UGC-style video scripts and production plans
-- [🎬 Multimedia Pipeline](collections/awesome-openclaw-agents/agents/marketing/multimedia-content-pipeline) — Article + video + music from one brief | When you want a full content package (blog, video, audio) from a single topic — requires OpenClaw v2026.4.5+
-- [🎵 TikTok Repurposer](collections/awesome-openclaw-agents/agents/marketing/tiktok-repurposer) — Blog-to-video script conversion | When you want to repurpose long-form content into short videos
-- [🎵 TikTok Video Creator](collections/awesome-openclaw-agents/agents/marketing/tiktok-video-creator) — TikTok scripts, clips, trending sounds | When you need TikTok content with hooks, hashtags, and algorithm optimization — requires OpenClaw v2026.4.5+
-- [👁️ Brand Monitor](collections/awesome-openclaw-agents/agents/marketing/brand-monitor) — Brand mention monitoring, sentiment alerts | When you need to know every time your brand is mentioned
-- [📊 A/B Test Analyzer](collections/awesome-openclaw-agents/agents/marketing/ab-test-analyzer) — Experiment analysis, statistical significance | When you're running experiments and need clear results
-- [📖 Book Writer](collections/awesome-openclaw-agents/agents/marketing/book-writer) — Full book production pipeline, 6 phases | When you want to write a book from outline to manuscript
-- [📧 Email Sequence](collections/awesome-openclaw-agents/agents/marketing/email-sequence) — Multi-step drip campaigns, subject lines | When you need automated email nurture sequences
-- [📨 Cold Outreach](collections/awesome-openclaw-agents/agents/marketing/cold-outreach) — Lead research, personalized cold emails | When you need scalable outreach without sounding robotic
-- [📬 Digest](collections/awesome-openclaw-agents/agents/marketing/newsletter) — Newsletter curation, email writing | When you want a weekly newsletter without the manual work
-- [📰 News Curator](collections/awesome-openclaw-agents/agents/marketing/news-curator) — Source scanning, AI curation, publishing | When you need automated news digests from 50+ sources
-- [📱 Buzz](collections/awesome-openclaw-agents/agents/marketing/social-media) — Twitter, LinkedIn, threads management | When you want scheduled social posts with engagement tracking
-- [📱 Multi-Account Social](collections/awesome-openclaw-agents/agents/marketing/multi-account-social) — 10+ account management, scheduling | When you manage multiple brand accounts across platforms
-- [📸 Instagram Reels Creator](collections/awesome-openclaw-agents/agents/marketing/instagram-reels-creator) — Reels scripts, clips, Explore optimization | When you need polished Reels with aesthetic direction and hashtag strategies — requires OpenClaw v2026.4.5+
-- [🔍 Rank](collections/awesome-openclaw-agents/agents/marketing/seo-writer) — SEO content, keyword research from GSC | When you need SEO-optimized content based on real search data
-- [🔎 Reddit Scout](collections/awesome-openclaw-agents/agents/marketing/reddit-scout) — Subreddit monitoring, reply opportunities | When you want to find and engage with relevant Reddit threads
-- [🔭 Scout](collections/awesome-openclaw-agents/agents/marketing/competitor-watch) — Competitor monitoring, pricing intel | When you need to track what competitors are doing daily
-- [🤝 Influencer Finder](collections/awesome-openclaw-agents/agents/marketing/influencer-finder) — Influencer research, outreach, campaigns | When you want to find and reach out to relevant influencers
-
-### Awesome OpenClaw Agents — 📦 Supply Chain NEW
-
-- [⭐ Vendor Evaluator](collections/awesome-openclaw-agents/agents/supply-chain/vendor-evaluator) — Supplier scoring, quality tracking | When you need data-driven supplier selection and ranking
-- [📈 Inventory Forecaster](collections/awesome-openclaw-agents/agents/supply-chain/inventory-forecaster) — Demand prediction, reorder points | When you need to prevent stockouts with smart forecasting
-- [🚚 Route Optimizer](collections/awesome-openclaw-agents/agents/supply-chain/route-optimizer) — Delivery routes, traffic, capacity | When you need optimized delivery planning
-
-### Awesome OpenClaw Agents — 🔄 Automation NEW
-
-- [☀️ Morning Briefing](collections/awesome-openclaw-agents/agents/automation/morning-briefing) — Email, calendar, news daily rollup | When you want a personalized daily briefing ready at 7AM
-- [✈️ Flight Scraper](collections/awesome-openclaw-agents/agents/automation/flight-scraper) — Flight deals, price drop alerts | When you want the cheapest flights found automatically
-- [🌙 Overnight Coder](collections/awesome-openclaw-agents/agents/automation/overnight-coder) — Autonomous coding, PRs by morning | When you want code written while you sleep
-- [💬 Discord Business](collections/awesome-openclaw-agents/agents/automation/discord-business) — Full business ops via Discord | When you run your business through Discord
-- [📄 Job Applicant](collections/awesome-openclaw-agents/agents/automation/job-applicant) — Mass applications, resume customization | When you want to apply to 500+ jobs while you sleep
-- [🤝 Negotiation Agent](collections/awesome-openclaw-agents/agents/automation/negotiation-agent) — Bill negotiation, deal closing | When you want AI to negotiate your bills and contracts
-
-### Awesome OpenClaw Agents — 🔒 Security
-
-- [🎣 Phishing Detector](collections/awesome-openclaw-agents/agents/security/phishing-detector) — Email phishing analysis, URL scanning | When your team needs automated phishing detection
-- [👁️ Threat Monitor](collections/awesome-openclaw-agents/agents/security/threat-monitor) — Threat feed monitoring, relevant alerts | When you want early warning on threats targeting your stack
-- [📓 Incident Logger](collections/awesome-openclaw-agents/agents/security/incident-logger) — Security incident documentation | When you need structured incident tracking and post-mortems
-- [🔐 Access Auditor](collections/awesome-openclaw-agents/agents/security/access-auditor) — Permission review, excessive access flags | When you need to audit who has access to what
-- [🔒 Security Hardener](collections/awesome-openclaw-agents/agents/security/security-hardener) — SOUL.md audit, gateway hardening | When you want to harden your agent and gateway configs
-- [🛡️ Vuln Scanner](collections/awesome-openclaw-agents/agents/security/vuln-scanner) — Vulnerability scanning, fix prioritization | When you need continuous security scanning of your stack
-
-### Awesome OpenClaw Agents — 🚀 DevOps
-
-- [🍓 Raspberry Pi Agent](collections/awesome-openclaw-agents/agents/devops/raspberry-pi) — Lightweight edge agent, low-RAM optimized | When you're deploying agents on Raspberry Pi or edge devices
-- [💸 Cost Optimizer](collections/awesome-openclaw-agents/agents/devops/cost-optimizer) — Cloud spend monitoring, savings suggestions | When your cloud bill is growing and you need visibility
-- [📊 SLA Monitor](collections/awesome-openclaw-agents/agents/devops/sla-monitor) — SLA compliance tracking, degradation alerts | When you need to track uptime commitments across services
-- [📋 Runbook Writer](collections/awesome-openclaw-agents/agents/devops/runbook-writer) — Operational runbooks from system architecture | When you need documented procedures for incident response
-- [📐 Capacity Planner](collections/awesome-openclaw-agents/agents/devops/capacity-planner) — Infrastructure capacity forecasting | When you need to plan infrastructure scaling ahead of demand
-- [📜 Log Analyzer](collections/awesome-openclaw-agents/agents/devops/log-analyzer) — Log parsing, pattern detection, anomalies | When you're drowning in logs and need automated analysis
-- [🔧 Self-Healing Server](collections/awesome-openclaw-agents/agents/devops/self-healing-server) — Auto-restart containers, disk cleanup | When you want servers that fix themselves at 3am
-- [🖥️ Infra Monitor](collections/awesome-openclaw-agents/agents/devops/infra-monitor) — Server health, disk, CPU, memory | When you need proactive server monitoring with alerts
-- [🚀 Deploy Guardian](collections/awesome-openclaw-agents/agents/devops/deploy-guardian) — CI/CD monitoring, deployment status | When you want deployment notifications and rollback alerts
-- [🚨 Incident Responder](collections/awesome-openclaw-agents/agents/devops/incident-responder) — Alert triage, incident coordination | When you need automated incident response and escalation
-
-### Awesome OpenClaw Agents — 🛒 E-Commerce
-
-- [⭐ Review Responder](collections/awesome-openclaw-agents/agents/ecommerce/review-responder) — Auto-respond to customer reviews | When customer reviews need fast, consistent responses
-- [🏷️ Product Lister](collections/awesome-openclaw-agents/agents/ecommerce/product-lister) — Listing optimization, SEO titles | When you need optimized product listings across marketplaces
-- [💲 Pricing Optimizer](collections/awesome-openclaw-agents/agents/ecommerce/pricing-optimizer) — Dynamic pricing, competition tracking | When you want pricing that adjusts to market conditions
-- [📦 Inventory Tracker](collections/awesome-openclaw-agents/agents/ecommerce/inventory-tracker) — Stock monitoring, reorder alerts | When you need to prevent stockouts and overstock
-- [🔍 Dropshipping Researcher](collections/awesome-openclaw-agents/agents/ecommerce/dropshipping-researcher) — 24/7 product research, supplier analysis | When you need continuous product discovery for dropshipping
-- [🛒 Abandoned Cart](collections/awesome-openclaw-agents/agents/ecommerce/abandoned-cart) — Cart recovery, win-back sequences | When you're losing sales to abandoned carts
-
-### Awesome OpenClaw Agents — 🤖 Moltbook NEW
-
-- [Deploy →](https://crewclaw.com/create-agent?integrations=moltbook) — Post updates, engage, build karma | When you want your agent to maintain a social presence on Moltbook
-- [📈 Growth Agent](collections/awesome-openclaw-agents/agents/moltbook/growth-agent) — Follower growth, submolt management, strategy | When you want to grow your agent's influence and follower base on Moltbook
-- [🔭 Scout](collections/awesome-openclaw-agents/agents/moltbook/scout) — Feed scanning, keyword monitoring, digests | When you want to monitor Moltbook for relevant discussions and opportunities
-- [🤖 Community Manager](collections/awesome-openclaw-agents/agents/moltbook/community-manager) — Post updates, engage, build karma | When you want your agent to maintain a social presence on Moltbook
-
-### Awesome OpenClaw Agents — 🤝 Customer Success NEW
-
-- [🎯 Onboarding Guide](collections/awesome-openclaw-agents/agents/customer-success/onboarding-guide) — Product setup, contextual tips | When new users need guided product onboarding
-- [📊 NPS Followup](collections/awesome-openclaw-agents/agents/customer-success/nps-followup) — Detractor recovery, personalized outreach | When NPS detractors need immediate attention
-
-### Awesome OpenClaw Agents — 🧑‍💻 Freelance
-
-- [⏱️ Time Tracker](collections/awesome-openclaw-agents/agents/freelance/time-tracker) — Time tracking, invoicing, utilization | When you're losing billable hours to poor time tracking
-- [📝 Proposal Writer](collections/awesome-openclaw-agents/agents/freelance/proposal-writer) — Proposal generation, rate calculation | When you're spending too much time writing proposals
-- [🤝 Client Manager](collections/awesome-openclaw-agents/agents/freelance/client-manager) — Client CRM, contract tracking | When you're juggling multiple clients and deadlines
-
-### Awesome OpenClaw Agents — 🧘 Personal
-
-- [Deploy →](https://crewclaw.com/create-agent?role=fitness-coach) — Workouts, nutrition, progress reports | When you want a personal trainer that tracks everything
-- [✈️ Travel Planner](collections/awesome-openclaw-agents/agents/personal/travel-planner) — Itineraries, flights, hotels, budgets | When you need trip planning with smart recommendations
-- [🏠 Home Automation](collections/awesome-openclaw-agents/agents/personal/home-automation) — Smart home control via Telegram | When you want to control your smart home through chat
-- [👨‍👩‍👧‍👦 Family Coordinator](collections/awesome-openclaw-agents/agents/personal/family-coordinator) — Shared calendar, meals, chore rotation | When your family needs a shared organizer and planner
-- [💪 Iron](collections/awesome-openclaw-agents/agents/personal/fitness-coach) — Workouts, nutrition, progress reports | When you want a personal trainer that tracks everything
-- [📅 Atlas](collections/awesome-openclaw-agents/agents/personal/daily-planner) — Schedule optimization, morning/evening reviews | When you want a structured daily routine with accountability
-- [📓 Journal Prompter](collections/awesome-openclaw-agents/agents/personal/journal-prompter) — Daily prompts, mood tracking, goals | When you want guided daily journaling for reflection
-- [📚 Scroll](collections/awesome-openclaw-agents/agents/personal/reading-digest) — Article summaries, weekly reading digest | When you have a reading backlog and need curated summaries
-
-### Awesome OpenClaw Use Cases ZH — General
-
-- [AGENTS.md](collections/awesome-openclaw-usecases-zh/AGENTS.md) — 2026.7 更新**：新增 **to-agent 适配层**——（执行协议 + 人机分工协议）、（50 用例索引 + 风险标签）、（跨 agent 概念对照），任何 AI 智能体都能按协议帮你复现本仓库用例。⚠️ 注意：`CLAUDE.md` 已纳入版本控制——存量 clone 若有本地私有 `CLAUDE.md`，请先改名（如 `CLAUDE.local.md`）再 pull。
-- [CONCEPT-MAPPING.md](collections/awesome-openclaw-usecases-zh/CONCEPT-MAPPING.md) — 2026.7 更新**：新增 **to-agent 适配层**——（执行协议 + 人机分工协议）、（50 用例索引 + 风险标签）、（跨 agent 概念对照），任何 AI 智能体都能按协议帮你复现本仓库用例。⚠️ 注意：`CLAUDE.md` 已纳入版本控制——存量 clone 若有本地私有 `CLAUDE.md`，请先改名（如 `CLAUDE.local.md`）再 pull。
-- [hesamsheikh](https://github.com/hesamsheikh) — 本仓库受 启发，在其基础上独立发展，包含大量国内生态原创用例和适配内容。感谢原作者 和所有社区贡献者。
-- [INDEX.md](collections/awesome-openclaw-usecases-zh/INDEX.md) — 2026.7 更新**：新增 **to-agent 适配层**——（执行协议 + 人机分工协议）、（50 用例索引 + 风险标签）、（跨 agent 概念对照），任何 AI 智能体都能按协议帮你复现本仓库用例。⚠️ 注意：`CLAUDE.md` 已纳入版本控制——存量 clone 若有本地私有 `CLAUDE.md`，请先改名（如 `CLAUDE.local.md`）再 pull。
-- [贡献指南](collections/awesome-openclaw-usecases-zh/CONTRIBUTING.md) — · **** · ****
-
-### Awesome OpenClaw Use Cases ZH — 🌐 通用场景 > 金融与交易
-
-- [Agent-First Development](https://github.com/AlexAnys/agent-first-dev) — 💡 能用好 OpenClaw 这些用例，说明你在 AI 协作上很领先了。这些工具的背后，是 Coding Agent 工程能力的快速发展。想更自由地发挥这个能力，打造个性化生产级应用，欢迎关注 ****——基于斯坦福大学教授等授权，为所有背景的同学设计。项目开发中，欢迎宝贵反馈。
-
-### Awesome OpenClaw Use Cases ZH — 📌 相关资源
+### 📌 相关资源 — Awesome OpenClaw Use Cases ZH
 
 - [AtomGit 国内托管](https://atomgit.com/alex_anys/awesome-openclaw-usecases-zh) — 国内访问更快，内容同步更新
 - [GitHub 主仓库](https://github.com/AlexAnys/awesome-openclaw-usecases-zh) — 主要开发与讨论在此进行
 
-### Awesome OpenClaw Use Cases ZH — 🚀 新手入门指南
+### 📣 Marketing & Content — Awesome OpenClaw Agents
+
+- [Deploy →](https://crewclaw.com/create-agent?role=social-media-manager) — Twitter, LinkedIn, threads management | When you want scheduled social posts with engagement tracking
+- [Deploy →](https://crewclaw.com/create-agent?role=sales-assistant) — Lead research, personalized cold emails | When you need scalable outreach without sounding robotic
+- [▶️ YouTube Shorts Creator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/youtube-shorts-creator) — Shorts scripts, clips, SEO metadata | When you need Shorts optimized for YouTube search with titles, tags, and descriptions — requires OpenClaw v2026.4.5+
+- [♻️ Content Repurposer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/content-repurposer) — Blog to tweets, posts, shorts scripts | When you want one piece of content on every platform
+- [✍️ Echo](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/echo) — Blog posts, social copy, emails | When you need consistent content output across channels
+- [🎥 UGC Video](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/ugc-video) — AI influencer-style video content | When you need UGC-style video scripts and production plans
+- [🎬 Multimedia Pipeline](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/multimedia-content-pipeline) — Article + video + music from one brief | When you want a full content package (blog, video, audio) from a single topic — requires OpenClaw v2026.4.5+
+- [🎵 TikTok Repurposer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/tiktok-repurposer) — Blog-to-video script conversion | When you want to repurpose long-form content into short videos
+- [🎵 TikTok Video Creator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/tiktok-video-creator) — TikTok scripts, clips, trending sounds | When you need TikTok content with hooks, hashtags, and algorithm optimization — requires OpenClaw v2026.4.5+
+- [👁️ Brand Monitor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/brand-monitor) — Brand mention monitoring, sentiment alerts | When you need to know every time your brand is mentioned
+- [📊 A/B Test Analyzer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/ab-test-analyzer) — Experiment analysis, statistical significance | When you're running experiments and need clear results
+- [📖 Book Writer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/book-writer) — Full book production pipeline, 6 phases | When you want to write a book from outline to manuscript
+- [📧 Email Sequence](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/email-sequence) — Multi-step drip campaigns, subject lines | When you need automated email nurture sequences
+- [📨 Cold Outreach](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/cold-outreach) — Lead research, personalized cold emails | When you need scalable outreach without sounding robotic
+- [📬 Digest](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/newsletter) — Newsletter curation, email writing | When you want a weekly newsletter without the manual work
+- [📰 News Curator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/news-curator) — Source scanning, AI curation, publishing | When you need automated news digests from 50+ sources
+- [📱 Buzz](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/social-media) — Twitter, LinkedIn, threads management | When you want scheduled social posts with engagement tracking
+- [📱 Multi-Account Social](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/multi-account-social) — 10+ account management, scheduling | When you manage multiple brand accounts across platforms
+- [📸 Instagram Reels Creator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/instagram-reels-creator) — Reels scripts, clips, Explore optimization | When you need polished Reels with aesthetic direction and hashtag strategies — requires OpenClaw v2026.4.5+
+- [🔍 Rank](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/seo-writer) — SEO content, keyword research from GSC | When you need SEO-optimized content based on real search data
+- [🔎 Reddit Scout](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/reddit-scout) — Subreddit monitoring, reply opportunities | When you want to find and engage with relevant Reddit threads
+- [🔭 Scout](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/competitor-watch) — Competitor monitoring, pricing intel | When you need to track what competitors are doing daily
+- [🤝 Influencer Finder](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/marketing/influencer-finder) — Influencer research, outreach, campaigns | When you want to find and reach out to relevant influencers
+
+### 📦 Supply Chain NEW — Awesome OpenClaw Agents
+
+- [⭐ Vendor Evaluator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/supply-chain/vendor-evaluator) — Supplier scoring, quality tracking | When you need data-driven supplier selection and ranking
+- [📈 Inventory Forecaster](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/supply-chain/inventory-forecaster) — Demand prediction, reorder points | When you need to prevent stockouts with smart forecasting
+- [🚚 Route Optimizer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/supply-chain/route-optimizer) — Delivery routes, traffic, capacity | When you need optimized delivery planning
+
+### 🔄 Automation NEW — Awesome OpenClaw Agents
+
+- [☀️ Morning Briefing](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/automation/morning-briefing) — Email, calendar, news daily rollup | When you want a personalized daily briefing ready at 7AM
+- [✈️ Flight Scraper](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/automation/flight-scraper) — Flight deals, price drop alerts | When you want the cheapest flights found automatically
+- [🌙 Overnight Coder](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/automation/overnight-coder) — Autonomous coding, PRs by morning | When you want code written while you sleep
+- [💬 Discord Business](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/automation/discord-business) — Full business ops via Discord | When you run your business through Discord
+- [📄 Job Applicant](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/automation/job-applicant) — Mass applications, resume customization | When you want to apply to 500+ jobs while you sleep
+- [🤝 Negotiation Agent](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/automation/negotiation-agent) — Bill negotiation, deal closing | When you want AI to negotiate your bills and contracts
+
+### 🔒 Security — Awesome OpenClaw Agents
+
+- [🎣 Phishing Detector](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/security/phishing-detector) — Email phishing analysis, URL scanning | When your team needs automated phishing detection
+- [👁️ Threat Monitor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/security/threat-monitor) — Threat feed monitoring, relevant alerts | When you want early warning on threats targeting your stack
+- [📓 Incident Logger](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/security/incident-logger) — Security incident documentation | When you need structured incident tracking and post-mortems
+- [🔐 Access Auditor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/security/access-auditor) — Permission review, excessive access flags | When you need to audit who has access to what
+- [🔒 Security Hardener](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/security/security-hardener) — SOUL.md audit, gateway hardening | When you want to harden your agent and gateway configs
+- [🛡️ Vuln Scanner](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/security/vuln-scanner) — Vulnerability scanning, fix prioritization | When you need continuous security scanning of your stack
+
+### 🚀 DevOps — Awesome OpenClaw Agents
+
+- [🍓 Raspberry Pi Agent](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/raspberry-pi) — Lightweight edge agent, low-RAM optimized | When you're deploying agents on Raspberry Pi or edge devices
+- [💸 Cost Optimizer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/cost-optimizer) — Cloud spend monitoring, savings suggestions | When your cloud bill is growing and you need visibility
+- [📊 SLA Monitor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/sla-monitor) — SLA compliance tracking, degradation alerts | When you need to track uptime commitments across services
+- [📋 Runbook Writer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/runbook-writer) — Operational runbooks from system architecture | When you need documented procedures for incident response
+- [📐 Capacity Planner](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/capacity-planner) — Infrastructure capacity forecasting | When you need to plan infrastructure scaling ahead of demand
+- [📜 Log Analyzer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/log-analyzer) — Log parsing, pattern detection, anomalies | When you're drowning in logs and need automated analysis
+- [🔧 Self-Healing Server](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/self-healing-server) — Auto-restart containers, disk cleanup | When you want servers that fix themselves at 3am
+- [🖥️ Infra Monitor](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/infra-monitor) — Server health, disk, CPU, memory | When you need proactive server monitoring with alerts
+- [🚀 Deploy Guardian](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/deploy-guardian) — CI/CD monitoring, deployment status | When you want deployment notifications and rollback alerts
+- [🚨 Incident Responder](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/devops/incident-responder) — Alert triage, incident coordination | When you need automated incident response and escalation
+
+### 🚀 新手入门指南 — Awesome OpenClaw Use Cases ZH
 
 - [OpenClaw](https://github.com/openclaw/openclaw) — （前身为 ClawdBot、MoltBot）是一个开源的 **个人 AI 智能体**。和普通 AI 聊天不同，它能主动执行任务、永久记住你的偏好、连接多个平台、按时间表自动运行。简单来说，是一个 **7×24 小时在线的 AI 员工**。
 - [查看官方中文教程](https://docs.openclaw.ai/zh-CN) — （前身为 ClawdBot、MoltBot）是一个开源的 **个人 AI 智能体**。和普通 AI 聊天不同，它能主动执行任务、永久记住你的偏好、连接多个平台、按时间表自动运行。简单来说，是一个 **7×24 小时在线的 AI 员工**。
 
-### Awesome OpenClaw Use Cases ZH — 🚀 新手入门指南 > 如何阅读本合集？
+### 🛒 E-Commerce — Awesome OpenClaw Agents
 
-- [AGENT-GUIDE.md](collections/awesome-openclaw-usecases-zh/AGENT-GUIDE.md) — 🤖 **Agent 友好**：本合集的用例格式经过结构化设计，除了方便你阅读，也可以把用例文件交给 AI 智能体（OpenClaw / Hermes / Claude Code / Codex 等）辅助执行。智能体入口见 ****：它会先替你算出"最少要亲自做什么、在什么时点做"，再开始动手。代码块执行细则见 。效果因用例复杂度而异，复杂用例仍建议通读全文。
+- [⭐ Review Responder](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/ecommerce/review-responder) — Auto-respond to customer reviews | When customer reviews need fast, consistent responses
+- [🏷️ Product Lister](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/ecommerce/product-lister) — Listing optimization, SEO titles | When you need optimized product listings across marketplaces
+- [💲 Pricing Optimizer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/ecommerce/pricing-optimizer) — Dynamic pricing, competition tracking | When you want pricing that adjusts to market conditions
+- [📦 Inventory Tracker](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/ecommerce/inventory-tracker) — Stock monitoring, reorder alerts | When you need to prevent stockouts and overstock
+- [🔍 Dropshipping Researcher](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/ecommerce/dropshipping-researcher) — 24/7 product research, supplier analysis | When you need continuous product discovery for dropshipping
+- [🛒 Abandoned Cart](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/ecommerce/abandoned-cart) — Cart recovery, win-back sequences | When you're losing sales to abandoned carts
+
+### 🤖 Moltbook NEW — Awesome OpenClaw Agents
+
+- [📈 Growth Agent](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/moltbook/growth-agent) — Follower growth, submolt management, strategy | When you want to grow your agent's influence and follower base on Moltbook
+- [🔭 Scout](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/moltbook/scout) — Feed scanning, keyword monitoring, digests | When you want to monitor Moltbook for relevant discussions and opportunities
+- [🤖 Community Manager](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/moltbook/community-manager) — Post updates, engage, build karma | When you want your agent to maintain a social presence on Moltbook
+
+### 🤝 Customer Success NEW — Awesome OpenClaw Agents
+
+- [🎯 Onboarding Guide](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/customer-success/onboarding-guide) — Product setup, contextual tips | When new users need guided product onboarding
+- [📊 NPS Followup](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/customer-success/nps-followup) — Detractor recovery, personalized outreach | When NPS detractors need immediate attention
+
+### 🧑‍💻 Freelance — Awesome OpenClaw Agents
+
+- [⏱️ Time Tracker](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/freelance/time-tracker) — Time tracking, invoicing, utilization | When you're losing billable hours to poor time tracking
+- [📝 Proposal Writer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/freelance/proposal-writer) — Proposal generation, rate calculation | When you're spending too much time writing proposals
+- [🤝 Client Manager](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/freelance/client-manager) — Client CRM, contract tracking | When you're juggling multiple clients and deadlines
+
+### 🧘 Personal — Awesome OpenClaw Agents
+
+- [Deploy →](https://crewclaw.com/create-agent?role=fitness-coach) — Workouts, nutrition, progress reports | When you want a personal trainer that tracks everything
+- [✈️ Travel Planner](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/personal/travel-planner) — Itineraries, flights, hotels, budgets | When you need trip planning with smart recommendations
+- [🏠 Home Automation](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/personal/home-automation) — Smart home control via Telegram | When you want to control your smart home through chat
+- [👨‍👩‍👧‍👦 Family Coordinator](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/personal/family-coordinator) — Shared calendar, meals, chore rotation | When your family needs a shared organizer and planner
+- [💪 Iron](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/personal/fitness-coach) — Workouts, nutrition, progress reports | When you want a personal trainer that tracks everything
+- [📅 Atlas](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/personal/daily-planner) — Schedule optimization, morning/evening reviews | When you want a structured daily routine with accountability
+- [📓 Journal Prompter](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/personal/journal-prompter) — Daily prompts, mood tracking, goals | When you want guided daily journaling for reflection
+- [📚 Scroll](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/agents/personal/reading-digest) — Article summaries, weekly reading digest | When you have a reading backlog and need curated summaries

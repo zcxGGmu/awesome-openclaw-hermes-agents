@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Validate generated catalog structure without making network requests."""
+"""Validate generated catalog structure without network requests."""
 from __future__ import annotations
 
 import json
@@ -46,7 +46,7 @@ def main() -> int:
         urls[url.rstrip("/").lower()] += 1
         if is_external(url):
             pass
-        elif url.startswith("collections/"):
+        elif url.startswith("content/"):
             if not local_target_exists(root, url):
                 errors.append(f"Entry {entry.get('id', i)} points to missing local target: {url}")
         else:
@@ -60,10 +60,10 @@ def main() -> int:
     if dup_urls:
         errors.append(f"Duplicate URLs: {len(dup_urls)}")
     if errors:
-        for err in errors[:80]:
+        for err in errors[:100]:
             print("ERROR:", err, file=sys.stderr)
-        if len(errors) > 80:
-            print(f"... {len(errors)-80} more errors", file=sys.stderr)
+        if len(errors) > 100:
+            print(f"... {len(errors)-100} more errors", file=sys.stderr)
         return 1
     print(f"Catalog OK: {len(entries)} entries, {len(data.get('sources', []))} sources")
     return 0

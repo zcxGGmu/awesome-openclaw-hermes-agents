@@ -1,4 +1,4 @@
-name: validate-collection
+name: validate-content
 
 on:
   push:
@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Validate migrated collections
-        run: python scripts/validate_migration.py
+      - name: Validate semantic content library
+        run: python scripts/validate_content.py
       - name: Validate generated catalog
         run: python scripts/validate_catalog.py

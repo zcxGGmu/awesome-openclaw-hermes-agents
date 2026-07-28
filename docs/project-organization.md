@@ -1,30 +1,47 @@
 # Project Organization
 
-This repository separates preserved upstream content from newly curated organization.
+The repository uses a semantic library layout rather than upstream-repository folders.
 
-## Preserved Content
+## Why This Structure
 
-`collections/` contains complete migrated upstream repository trees. These files should stay as close to upstream as possible so attribution, licenses, paths and references remain understandable.
+The goal is to make the collection useful as a single GitHub project. Readers should not need to know which upstream repo an item came from before finding it. Therefore files are grouped by purpose:
 
-## New Organization Layer
+- ecosystem orientation
+- real-world use cases
+- agent templates
+- skills
+- configs
+- demos and operational playbooks
 
-The following files are maintained by this repository:
+## Directory Contract
 
-- `README.md` — top-level overview and navigation
-- `collections/README.md` — local collection map
-- `docs/reading-guide.md` — curated path through the merged content
-- `SOURCES.md` — source attribution and license summary
-- `CATALOG.md` — generated local-first catalog
-- `data/catalog.json` — generated machine-readable catalog
-- `data/migration-manifest.json` — generated migration manifest
-- `scripts/*.py` — repeatable sync/build/validation workflow
+| Directory | Contract |
+|---|---|
+| `content/00-ecosystem-guides/` | Overviews, source project docs, assets, contribution/security docs, conceptual maps. |
+| `content/10-use-cases/` | Standalone real-world workflows and implementation scenarios. |
+| `content/20-agent-templates/` | Reusable OpenClaw SOUL templates and machine-readable agent lists. |
+| `content/30-skills/` | Reusable skills and workflow building blocks. |
+| `content/40-configs/` | Model/provider/runtime configuration examples. |
+| `content/50-demos-and-playbooks/` | Runnable demos, quickstarts, verification docs, memory templates, scripts and operational notes. |
+
+## Provenance Model
+
+The semantic structure is generated from upstream clones. Provenance is not stored by keeping source repo folders; it is stored explicitly:
+
+- `data/path-map.json` — original upstream path to semantic path
+- `data/content-manifest.json` — file-level source metadata
+- `SOURCES.md` — human-readable attribution
+- `CATALOG.md` — browseable generated index
 
 ## Update Rule
 
-When upstream projects change, do not manually edit copied files under `collections/` unless intentionally maintaining a fork. Instead:
+Do not manually repopulate `content/` by copying source repositories. Use the repeatable workflow:
 
-1. Pull the upstream clone in `../_awesome_sources`.
-2. Run `python scripts/sync_collections.py --sources-dir ../_awesome_sources`.
-3. Run `python scripts/build_catalog.py`.
-4. Run both validation scripts.
-5. Commit the refreshed migrated content and generated navigation together.
+```bash
+python scripts/sync_content.py --sources-dir ../_awesome_sources
+python scripts/build_catalog.py
+python scripts/validate_content.py
+python scripts/validate_catalog.py
+```
+
+Manual edits should target the root navigation/docs/scripts unless intentionally curating a moved content file.

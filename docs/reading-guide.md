@@ -1,58 +1,49 @@
 # Reading Guide
 
-This guide is the reorganized path through the merged Hermes/OpenClaw collection. The original upstream directory structures are preserved in `collections/`; this page tells you where to start depending on what you want to build.
+This guide follows the new semantic `content/` organization. Use it when you want to understand the collection as a productized knowledge base rather than as four separate upstream repositories.
 
-## 1. Ecosystem Orientation
+## 1. Ecosystem Guides
 
-Start with:
+Start here when you need context before choosing a concrete use case or agent role:
 
-- [`collections/awesome-hermes-agent/README.md`](../collections/awesome-hermes-agent/README.md) — Hermes Agent ecosystem map: official resources, skills/plugins, memory providers, tools, integrations and playbooks.
-- [`collections/awesome-openclaw-agents/README.md`](../collections/awesome-openclaw-agents/README.md) — OpenClaw agent template ecosystem and quickstart.
+- [`content/00-ecosystem-guides/hermes-agent/`](../content/00-ecosystem-guides/hermes-agent/) — Hermes Agent ecosystem map, assets, trust-boundary notes, contribution/security material.
+- [`content/00-ecosystem-guides/hermes-usecases/`](../content/00-ecosystem-guides/hermes-usecases/) — Hermes use-case collection overview, verification criteria, source project docs.
+- [`content/00-ecosystem-guides/openclaw-agents/`](../content/00-ecosystem-guides/openclaw-agents/) — OpenClaw agent-template collection overview, troubleshooting, contribution docs.
+- [`content/00-ecosystem-guides/openclaw-usecases-cn/`](../content/00-ecosystem-guides/openclaw-usecases-cn/) — 中文 OpenClaw 用例指南、概念映射、AGENTS/CLAUDE 文档。
 
-Use this layer when you need to understand capabilities before choosing a concrete template or use case.
+## 2. Use Cases
 
-## 2. Real-World Use Cases
+Use these directories to pick a real workflow to implement:
 
-Use cases are split into English Hermes examples and Chinese OpenClaw-localized examples:
+- [`content/10-use-cases/hermes-agent/`](../content/10-use-cases/hermes-agent/) — Hermes automation, deployment, messaging, coding, observability, security, finance, research and media workflows.
+- [`content/10-use-cases/openclaw-cn/`](../content/10-use-cases/openclaw-cn/) — OpenClaw 中文案例，包括飞书、钉钉、企微、微信公众号、小红书、A 股监控、中文办公自动化等。
 
-- [`collections/awesome-hermes-usecases/usecases/`](../collections/awesome-hermes-usecases/usecases/) — automation, messaging, coding workflows, deployment patterns, content pipelines, observability, security, finance and research.
-- [`collections/awesome-openclaw-usecases-zh/usecases/`](../collections/awesome-openclaw-usecases-zh/usecases/) — 飞书/钉钉/微信/小红书/B站/A 股监控/中文办公自动化等本地化案例。
+## 3. Agent Templates
 
-If you are building a demo or article, start here.
+Use these when you need a reusable SOUL role or starting point:
 
-## 3. Reusable Agent Templates
+- [`content/20-agent-templates/openclaw/`](../content/20-agent-templates/openclaw/) — OpenClaw agent templates grouped by domain: productivity, development, marketing, business, finance, education, healthcare, legal, HR, data, SaaS, ecommerce, security, automation and more.
+- [`content/20-agent-templates/openclaw/agents.json`](../content/20-agent-templates/openclaw/agents.json) — machine-readable agent list retained from the source project.
 
-The largest runnable/template layer is:
+## 4. Skills and Configs
 
-- [`collections/awesome-openclaw-agents/agents/`](../collections/awesome-openclaw-agents/agents/) — SOUL agent templates grouped by domain.
-- [`collections/awesome-openclaw-agents/agents.json`](../collections/awesome-openclaw-agents/agents.json) — machine-readable agent list from the source project.
+Use these after choosing a use case or role:
 
-Good entry categories include productivity, development, marketing/content, business, finance, education, healthcare, legal, HR, data, SaaS, security and automation.
+- [`content/30-skills/openclaw/`](../content/30-skills/openclaw/) — Claude/Gemma skill examples and reusable workflow capabilities.
+- [`content/40-configs/openclaw/`](../content/40-configs/openclaw/) — OpenClaw provider/model/runtime configs, including Ollama and hybrid advisor setups.
 
-## 4. Skills, Configs and Demos
+## 5. Demos and Playbooks
 
-Implementation building blocks live here:
+Use these for runnable examples and operational patterns:
 
-- [`collections/awesome-openclaw-agents/skills/`](../collections/awesome-openclaw-agents/skills/) — reusable skill examples.
-- [`collections/awesome-openclaw-agents/configs/`](../collections/awesome-openclaw-agents/configs/) — model/provider and OpenClaw configuration examples.
-- [`collections/awesome-hermes-usecases/demos/`](../collections/awesome-hermes-usecases/demos/) — runnable Hermes demos and setup scripts.
+- [`content/50-demos-and-playbooks/hermes-agent/`](../content/50-demos-and-playbooks/hermes-agent/) — Hermes demos, setup scripts, verification docs and research notes.
+- [`content/50-demos-and-playbooks/openclaw/`](../content/50-demos-and-playbooks/openclaw/) — OpenClaw quickstart and memory-wiki templates.
 
-Use this layer after selecting the use case or agent role.
-
-## 5. Operations, Trust and Maintenance
-
-Before deploying any agent, review:
-
-- security-sensitive use cases in [`CATALOG.md#use-cases`](../CATALOG.md#usecase)
-- deployment/config examples in [`CATALOG.md#configs`](../CATALOG.md#config)
-- source attribution and licenses in [`SOURCES.md`](../SOURCES.md)
-- validation scripts under [`scripts/`](../scripts/)
-
-## 6. Fast Paths
+## Fast Paths
 
 | Scenario | Suggested Path |
 |---|---|
-| Build a Chinese platform automation demo | OpenClaw 中文 use cases → matching OpenClaw agent template → configs/skills |
-| Build a Hermes deployment article | Hermes use cases → Hermes Agent ecosystem resources → deployment playbooks |
-| Create a reusable SOUL agent | OpenClaw agents → choose domain template → adapt skills/configs |
-| Research the whole ecosystem | Awesome Hermes Agent → CATALOG.md → source-specific collections |
+| Build a Chinese platform automation demo | `10-use-cases/openclaw-cn` → `20-agent-templates/openclaw` → `40-configs/openclaw` |
+| Build a Hermes deployment article | `10-use-cases/hermes-agent` → `50-demos-and-playbooks/hermes-agent` → `00-ecosystem-guides/hermes-agent` |
+| Create a reusable OpenClaw agent | `20-agent-templates/openclaw` → `30-skills/openclaw` → `40-configs/openclaw` |
+| Research the whole ecosystem | `00-ecosystem-guides` → `CATALOG.md` → source attribution in `SOURCES.md` |
