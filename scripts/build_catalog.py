@@ -1,8 +1,13 @@
 #!/usr/bin/env python
-"""Build the aggregated catalog from upstream awesome Hermes/OpenClaw repositories.
+"""Build a local-first catalog from the migrated collections.
+
+The repository contains complete copies of the upstream projects under
+`collections/`. This script creates a generated navigation layer over those
+local copies while keeping upstream attribution in metadata.
 
 Usage:
-    python scripts/build_catalog.py --sources-dir ../_awesome_sources
+    python scripts/build_catalog.py
+    python scripts/build_catalog.py --sources-dir collections
 """
 from __future__ import annotations
 
@@ -11,7 +16,7 @@ import json
 import re
 import subprocess
 from collections import Counter, defaultdict
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 SOURCES = [
@@ -57,33 +62,23 @@ SOURCES = [
     },
 ]
 
-BADGE_OR_DECORATIVE_HOSTS = {
-    "awesome.re",
-    "img.shields.io",
-    "shields.io",
-}
 
-NOISY_TITLES = {
-    "awesome",
-    "license",
-    "stars",
-    "prs welcome",
-    "validate",
-    "last update",
-    "用例数量",
-    "中文",
-    "新手友好",
-}
-
+BADGE_OR_DECORATIVE_HOSTS = {"awesome.re", "img.shields.io", "shields.io"}
+NOISY_TITLES = {"awesome", "license", "stars", "prs welcome", "validate", "last update", "用例数量", "中文", "新手友好"}
 README_FILES = ["README.md", "INDEX.md", "USE-CASES.md", "AGENTS.md", "CONCEPT-MAPPING.md"]
 
 
 def repo_commit(path: Path) -> str:
+    meta_path = path / ".upstream.json"
+    if meta_path.exists():
+        try:
+            return json.loads(meta_path.read_text(encoding="utf-8"))["commit"]
+        except Exception:
+            pass
     try:
-        out = subprocess.check_output(["git", "-C", str(path), "rev-parse", "HEAD"], text=True).strip()
-        return out
+        return subprocess.check_output(["git", "-C", str(path), "rev-parse", "HEAD"], text=True).strip()
     except Exception:
-        return "HEAD"
+        return "UNKNOWN"
 
 
 def clean_ws(text: str) -> str:
@@ -117,27 +112,46 @@ def should_skip_link(title: str, url: str) -> bool:
     return False
 
 
-def resolve_url(url: str, source: dict, commit: str) -> str:
-    url = url.strip()
+def local_url(source: dict, rel: str, anchor: str = "") -> str:
+    rel = rel.strip("/") or "README.md"
+    return f"collections/{source['local']}/{rel}{anchor}"
+
+
+def upstream_blob_url(source: dict, commit: str, rel: str, anchor: str = "") -> str:
+    rel = rel.strip("/") or "README.md"
+    return f"{source['url']}/blob/{commit}/{rel}{anchor}"
+
+
+def resolve_url(raw_url: str, source_path: Path, source: dict, commit: str, md_rel: str) -> tuple[str, str | None]:
+    """Return (catalog_url, upstream_url).
+
+    External links stay external. Links to files that exist inside a migrated
+    collection are redirected to collections/. If an upstream README contains a
+    relative link that is not present in the migrated tree, keep the upstream
+    GitHub URL instead of creating a broken local link.
+    """
+    url = raw_url.strip()
     if is_http_url(url):
-        return strip_tracking(url)
+        return strip_tracking(url), None
     if url.startswith("#"):
-        return source["url"] + "/blob/" + commit + "/README.md" + url
+        return local_url(source, md_rel, url), upstream_blob_url(source, commit, md_rel, url)
     anchor = ""
     if "#" in url:
         url, anchor = url.split("#", 1)
         anchor = "#" + anchor
-    path = url.strip("./")
-    if not path:
-        path = "README.md"
-    kind = "tree" if path.endswith("/") or not Path(path).suffix else "blob"
-    return source["url"] + "/" + kind + "/" + commit + "/" + path.strip("/") + anchor
+    base_dir = PurePosixPath(md_rel).parent
+    path = PurePosixPath(url.strip("./") or md_rel)
+    rel = str((base_dir / path).as_posix()).lstrip("./")
+    if (source_path / rel).exists():
+        return local_url(source, rel, anchor), upstream_blob_url(source, commit, rel, anchor)
+    return upstream_blob_url(source, commit, rel, anchor), None
 
 
-def link_entries_from_markdown(md_path: Path, source: dict, commit: str) -> list[dict]:
+def link_entries_from_markdown(source_path: Path, md_path: Path, source: dict, commit: str) -> list[dict]:
     entries = []
     headings: list[tuple[int, str]] = []
     text = md_path.read_text(encoding="utf-8", errors="ignore")
+    md_rel = md_path.relative_to(source_path).as_posix()
     for lineno, line in enumerate(text.splitlines(), 1):
         heading_match = re.match(r"^(#{1,6})\s+(.+?)\s*$", line)
         if heading_match:
@@ -146,16 +160,14 @@ def link_entries_from_markdown(md_path: Path, source: dict, commit: str) -> list
             headings = [(lvl, h) for lvl, h in headings if lvl < level]
             headings.append((level, title))
             continue
-
         if "](" not in line:
             continue
-        # Skip pure TOC lines that only point to local anchors.
         category = " > ".join(h for lvl, h in headings[1:]) or "General"
         for match in re.finditer(r"(?<!!)\[([^\]]+)\]\(([^)]+)\)", line):
             title, raw_url = clean_ws(match.group(1)), match.group(2).strip()
             if should_skip_link(title, raw_url):
                 continue
-            url = resolve_url(raw_url, source, commit)
+            url, upstream_url = resolve_url(raw_url, source_path, source, commit, md_rel)
             cleaned = re.sub(r"!?\[[^\]]+\]\([^)]+\)", "", line)
             cleaned = re.sub(r"^[\s>*\-+|]+", "", cleaned)
             desc = clean_ws(cleaned.strip(" -–—|"))
@@ -170,9 +182,11 @@ def link_entries_from_markdown(md_path: Path, source: dict, commit: str) -> list
                 "category": category,
                 "language": source["language"],
                 "description": desc[:240],
-                "source_file": md_path.name,
+                "source_file": md_rel,
                 "source_line": lineno,
             }
+            if upstream_url:
+                entry["upstream_url"] = upstream_url
             entries.append(entry)
     return entries
 
@@ -210,7 +224,8 @@ def file_entries(source_path: Path, source: dict, commit: str) -> list[dict]:
             entries.append({
                 "type": typ,
                 "title": title,
-                "url": source["url"] + "/blob/" + commit + "/" + rel,
+                "url": local_url(source, rel),
+                "upstream_url": upstream_blob_url(source, commit, rel),
                 "source": source["key"],
                 "source_name": source["name"],
                 "category": category,
@@ -234,11 +249,13 @@ def agents_json_entries(source_path: Path, source: dict, commit: str) -> list[di
             continue
         title = agent.get("name") or agent.get("id") or rel
         desc = agent.get("role") or "OpenClaw SOUL agent template."
-        category = agent.get("category") or Path(rel).parts[1] if len(Path(rel).parts) > 1 else "agents"
+        parts = Path(rel).parts
+        category = agent.get("category") or (parts[1] if len(parts) > 1 else "agents")
         entries.append({
             "type": "agent-template",
             "title": clean_ws(title),
-            "url": source["url"] + "/blob/" + commit + "/" + rel,
+            "url": local_url(source, rel),
+            "upstream_url": upstream_blob_url(source, commit, rel),
             "source": source["key"],
             "source_name": source["name"],
             "category": category,
@@ -251,7 +268,7 @@ def agents_json_entries(source_path: Path, source: dict, commit: str) -> list[di
 
 
 def normalize_key(entry: dict) -> str:
-    url = strip_tracking(entry["url"])
+    url = strip_tracking(entry.get("upstream_url") or entry["url"])
     parsed = urlparse(url)
     return urlunparse(parsed._replace(fragment="")).rstrip("/").lower()
 
@@ -262,28 +279,20 @@ def collect(sources_dir: Path) -> tuple[list[dict], list[dict]]:
     for source in SOURCES:
         source_path = sources_dir / source["local"]
         if not source_path.exists():
-            raise FileNotFoundError(f"Missing source repo: {source_path}")
+            raise FileNotFoundError(f"Missing migrated collection: {source_path}")
         commit = repo_commit(source_path)
         meta = dict(source)
         meta["commit"] = commit
+        meta["local_path"] = f"collections/{source['local']}"
         source_meta.append(meta)
         for rel in README_FILES:
             md = source_path / rel
             if md.exists():
-                entries.extend(link_entries_from_markdown(md, source, commit))
+                entries.extend(link_entries_from_markdown(source_path, md, source, commit))
         entries.extend(file_entries(source_path, source, commit))
         entries.extend(agents_json_entries(source_path, source, commit))
 
-    # Prefer structured entries discovered from source files (usecase, agent-template,
-    # skill, config, demo) over generic README links when both point to the same URL.
-    type_priority = {
-        "agent-template": 0,
-        "usecase": 1,
-        "skill": 1,
-        "config": 2,
-        "demo": 2,
-        "resource": 9,
-    }
+    type_priority = {"agent-template": 0, "usecase": 1, "skill": 1, "config": 2, "demo": 2, "resource": 9}
     by_key = {}
     order = []
     for entry in entries:
@@ -294,7 +303,6 @@ def collect(sources_dir: Path) -> tuple[list[dict], list[dict]]:
             order.append(key)
             continue
         if type_priority.get(entry["type"], 5) < type_priority.get(current["type"], 5):
-            # Preserve any richer README description if the structured entry lacks one.
             if not entry.get("description") and current.get("description"):
                 entry["description"] = current["description"]
             by_key[key] = entry
@@ -309,35 +317,25 @@ def collect(sources_dir: Path) -> tuple[list[dict], list[dict]]:
 def write_catalog_md(entries: list[dict], source_meta: list[dict], out_path: Path) -> None:
     counts = Counter(e["type"] for e in entries)
     source_counts = Counter(e["source"] for e in entries)
-    lines = []
-    lines.append("# Catalog")
-    lines.append("")
-    lines.append("Generated catalog of resources aggregated from the upstream Hermes/OpenClaw awesome repositories.")
-    lines.append("")
-    lines.append("## Summary")
-    lines.append("")
-    lines.append(f"- Total entries: **{len(entries)}**")
+    lines = [
+        "# Catalog",
+        "",
+        "Generated local navigation catalog for the migrated Hermes/OpenClaw collections in this repository.",
+        "",
+        "## Summary",
+        "",
+        f"- Total entries: **{len(entries)}**",
+    ]
     for typ, count in sorted(counts.items()):
         lines.append(f"- {typ}: **{count}**")
-    lines.append("")
-    lines.append("## Source Coverage")
-    lines.append("")
-    lines.append("| Source | Entries | Commit | License |")
-    lines.append("|---|---:|---|---|")
+    lines.extend(["", "## Source Coverage", "", "| Source | Local Copy | Entries | Upstream Snapshot | License |", "|---|---|---:|---|---|"])
     for meta in source_meta:
         short = meta["commit"][:12]
-        lines.append(f"| [{meta['name']}]({meta['url']}) | {source_counts[meta['key']]} | `{short}` | {meta['license']} |")
+        lines.append(f"| [{meta['name']}]({meta['url']}) | [{meta['local_path']}]({meta['local_path']}/) | {source_counts[meta['key']]} | `{short}` | {meta['license']} |")
     lines.append("")
 
     type_order = ["usecase", "agent-template", "skill", "config", "demo", "resource"]
-    type_labels = {
-        "usecase": "Use Cases",
-        "agent-template": "Agent Templates",
-        "skill": "Skills",
-        "config": "Configs",
-        "demo": "Demos",
-        "resource": "Ecosystem Resources",
-    }
+    type_labels = {"usecase": "Use Cases", "agent-template": "Agent Templates", "skill": "Skills", "config": "Configs", "demo": "Demos", "resource": "Ecosystem Resources"}
     by_type = defaultdict(list)
     for e in entries:
         by_type[e["type"]].append(e)
@@ -365,15 +363,16 @@ def write_catalog_md(entries: list[dict], source_meta: list[dict], out_path: Pat
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--sources-dir", default="../_awesome_sources", help="Directory containing cloned upstream repositories")
+    parser.add_argument("--sources-dir", default="collections", help="Directory containing migrated upstream project copies")
     parser.add_argument("--root", default=".", help="Target repository root")
     args = parser.parse_args()
     root = Path(args.root).resolve()
     sources_dir = (root / args.sources_dir).resolve()
     entries, source_meta = collect(sources_dir)
     payload = {
-        "schema_version": 1,
+        "schema_version": 2,
         "generated_by": "scripts/build_catalog.py",
+        "link_mode": "local-first",
         "sources": source_meta,
         "counts": {
             "total": len(entries),
@@ -387,6 +386,7 @@ def main() -> None:
     (data_dir / "catalog.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     write_catalog_md(entries, source_meta, root / "CATALOG.md")
     print(json.dumps(payload["counts"], ensure_ascii=False, indent=2))
+
 
 if __name__ == "__main__":
     main()

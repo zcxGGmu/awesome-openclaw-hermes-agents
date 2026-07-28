@@ -1,4 +1,4 @@
-name: validate-catalog
+name: validate-collection
 
 on:
   push:
@@ -12,5 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Validate migrated collections
+        run: python scripts/validate_migration.py
       - name: Validate generated catalog
         run: python scripts/validate_catalog.py

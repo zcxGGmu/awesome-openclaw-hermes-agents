@@ -1,0 +1,261 @@
+{
+  "collections": [
+    {
+      "source": "awesome-hermes-usecases",
+      "name": "Awesome Hermes Agent Use Cases",
+      "repo": "aliaihub/awesome-hermes-usecases",
+      "url": "https://github.com/aliaihub/awesome-hermes-usecases",
+      "commit": "8f5b79e5d1614eee8c87d93a9d28737ab75cc088",
+      "license": "MIT",
+      "language": "English",
+      "local_path": "collections/awesome-hermes-usecases",
+      "file_count": 100,
+      "total_bytes": 571124,
+      "top_extensions": [
+        [
+          ".md",
+          82
+        ],
+        [
+          ".sh",
+          6
+        ],
+        [
+          "[no-ext]",
+          3
+        ],
+        [
+          ".yml",
+          3
+        ],
+        [
+          ".example",
+          3
+        ],
+        [
+          ".json",
+          1
+        ],
+        [
+          ".png",
+          1
+        ],
+        [
+          ".py",
+          1
+        ]
+      ],
+      "sample_files": [
+        ".gitattributes",
+        ".github/workflows/link-check-config.json",
+        ".github/workflows/link-check.yml",
+        ".github/workflows/verify.yml",
+        "assets/hermes-agent-usecases.png",
+        "CONTRIBUTING.md",
+        "demos/daily-briefing/.env.example",
+        "demos/daily-briefing/README.md",
+        "demos/daily-briefing/setup-local.sh",
+        "demos/daily-briefing/setup-telegram.sh",
+        "demos/daily-briefing/smoke.sh",
+        "demos/matt-pocock-skills/enterprise-messaging-feishu-wecom.verification.md",
+        "demos/matt-pocock-skills/feature-issues-vertical.md",
+        "demos/matt-pocock-skills/feature-issues.md",
+        "demos/matt-pocock-skills/feature-plan-grilled.md",
+        "demos/matt-pocock-skills/feature-plan.md",
+        "demos/matt-pocock-skills/feature-prd.md",
+        "demos/matt-pocock-skills/matt-pocock-skills-subagents.verification.md",
+        "demos/matt-pocock-skills/multi-platform-research.verification.md",
+        "demos/openwebui/.env.example",
+        "demos/openwebui/docker-compose.yml",
+        "demos/openwebui/README.md",
+        "demos/openwebui/smoke.sh",
+        "demos/team-telegram/.env.example",
+        "demos/team-telegram/README.md"
+      ]
+    },
+    {
+      "source": "awesome-openclaw-usecases-zh",
+      "name": "Awesome OpenClaw Use Cases ZH",
+      "repo": "AlexAnys/awesome-openclaw-usecases-zh",
+      "url": "https://github.com/AlexAnys/awesome-openclaw-usecases-zh",
+      "commit": "bf9a8beb7211669a6b92f93b20c10d9eccfae845",
+      "license": "MIT",
+      "language": "Chinese",
+      "local_path": "collections/awesome-openclaw-usecases-zh",
+      "file_count": 60,
+      "total_bytes": 369274,
+      "top_extensions": [
+        [
+          ".md",
+          58
+        ],
+        [
+          "[no-ext]",
+          2
+        ]
+      ],
+      "sample_files": [
+        ".claude/commands/screen-usecase.md",
+        ".gitignore",
+        "AGENT-GUIDE.md",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "CONCEPT-MAPPING.md",
+        "CONTRIBUTING.md",
+        "INDEX.md",
+        "LICENSE",
+        "README.md",
+        "usecases/agent-swarm-dev-team.md",
+        "usecases/arxiv-paper-reader-latex-writer.md",
+        "usecases/autonomous-project-management.md",
+        "usecases/cn-a-share-monitor.md",
+        "usecases/cn-dingtalk-ai-assistant.md",
+        "usecases/cn-ecommerce-multi-agent.md",
+        "usecases/cn-feishu-ai-assistant.md",
+        "usecases/cn-feishu-lark-cli.md",
+        "usecases/cn-internet-research-30days.md",
+        "usecases/cn-multi-agent-operating-system.md",
+        "usecases/cn-office-automation.md",
+        "usecases/cn-wechat-mp-automation.md",
+        "usecases/cn-wecom-ai-assistant.md",
+        "usecases/cn-xiaohongshu-automation.md",
+        "usecases/competitive-intelligence.md"
+      ]
+    },
+    {
+      "source": "awesome-openclaw-agents",
+      "name": "Awesome OpenClaw Agents",
+      "repo": "mergisi/awesome-openclaw-agents",
+      "url": "https://github.com/mergisi/awesome-openclaw-agents",
+      "commit": "05820c51125e86a979432e21651d34dc9b14621f",
+      "license": "MIT",
+      "language": "English",
+      "local_path": "collections/awesome-openclaw-agents",
+      "file_count": 433,
+      "total_bytes": 1332636,
+      "top_extensions": [
+        [
+          ".md",
+          397
+        ],
+        [
+          ".html",
+          22
+        ],
+        [
+          "[no-ext]",
+          4
+        ],
+        [
+          ".example",
+          4
+        ],
+        [
+          ".yml",
+          2
+        ],
+        [
+          ".json",
+          2
+        ],
+        [
+          ".sh",
+          1
+        ],
+        [
+          ".js",
+          1
+        ]
+      ],
+      "sample_files": [
+        ".github/FUNDING.yml",
+        ".github/ISSUE_TEMPLATE/agent-request.md",
+        ".github/ISSUE_TEMPLATE/agent-submission.md",
+        ".github/ISSUE_TEMPLATE/bug-report.md",
+        ".github/PULL_REQUEST_TEMPLATE.md",
+        ".gitignore",
+        ".nojekyll",
+        "agents/automation/discord-business/README.md",
+        "agents/automation/discord-business/SOUL.md",
+        "agents/automation/flight-scraper/README.md",
+        "agents/automation/flight-scraper/SOUL.md",
+        "agents/automation/job-applicant/README.md",
+        "agents/automation/job-applicant/SOUL.md",
+        "agents/automation/morning-briefing/README.md",
+        "agents/automation/morning-briefing/SOUL.md",
+        "agents/automation/negotiation-agent/README.md",
+        "agents/automation/negotiation-agent/SOUL.md",
+        "agents/automation/overnight-coder/README.md",
+        "agents/automation/overnight-coder/SOUL.md",
+        "agents/business/churn-predictor/README.md",
+        "agents/business/churn-predictor/SOUL.md",
+        "agents/business/competitor-pricing/SOUL.md",
+        "agents/business/customer-support/README.md",
+        "agents/business/customer-support/SOUL.md",
+        "agents/business/deal-forecaster/README.md"
+      ]
+    },
+    {
+      "source": "awesome-hermes-agent",
+      "name": "Awesome Hermes Agent",
+      "repo": "0xNyk/awesome-hermes-agent",
+      "url": "https://github.com/0xNyk/awesome-hermes-agent",
+      "commit": "27389ad544f923ee67b455457c214c679f26ad8a",
+      "license": "CC BY 4.0",
+      "language": "English",
+      "local_path": "collections/awesome-hermes-agent",
+      "file_count": 22,
+      "total_bytes": 2595112,
+      "top_extensions": [
+        [
+          ".md",
+          7
+        ],
+        [
+          ".jpeg",
+          5
+        ],
+        [
+          ".yml",
+          4
+        ],
+        [
+          ".svg",
+          3
+        ],
+        [
+          "[no-ext]",
+          2
+        ],
+        [
+          ".png",
+          1
+        ]
+      ],
+      "sample_files": [
+        ".github/ISSUE_TEMPLATE/config.yml",
+        ".github/ISSUE_TEMPLATE/resource-submission.yml",
+        ".github/PULL_REQUEST_TEMPLATE.md",
+        ".github/workflows/links.yml",
+        ".github/workflows/validate.yml",
+        ".gitignore",
+        "assets/BRAND.md",
+        "assets/github-social.jpeg",
+        "assets/github-social.svg",
+        "assets/hermes-agent-banner.png",
+        "assets/logo-mark.svg",
+        "assets/maturity-notes.jpeg",
+        "assets/runtime-map.jpeg",
+        "assets/start-path.jpeg",
+        "assets/system-blueprint.svg",
+        "assets/trust-boundary.jpeg",
+        "CHANGELOG.md",
+        "CODE_OF_CONDUCT.md",
+        "CONTRIBUTING.md",
+        "LICENSE",
+        "README.md",
+        "SECURITY.md"
+      ]
+    }
+  ]
+}
