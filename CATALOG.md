@@ -1208,7 +1208,7 @@ Generated catalog for the semantic `content/` library. Links point to reorganize
 - [skilldock.io](https://github.com/chigwell/skilldock.io) — [production]** by - Registry of reusable AI skills compatible with OpenClaw, Claude Code, and Hermes. Established cross-platform skills marketplace with an active catalog.
 - [TypeUI for Hermes](https://www.typeui.sh/docs/guides/hermes) — [production]** by - Registry of design skills that give Hermes better context when building user interfaces. Component and style guidance sourced from an established design-system vendor. 1.4k+ stars.
 
-### Skills > [Claude](./skills/claude/) — Claude Code — Awesome OpenClaw Agents
+### Skills > Claude — Claude Code — Awesome OpenClaw Agents
 
 - [Browse all skills →](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills)
 - [Claude Code](https://claude.com/claude-code) — Skills for , invoked via slash commands or automatic triggers.
@@ -1218,7 +1218,7 @@ Generated catalog for the semantic `content/` library. Links point to reorganize
 - [model-cost-compare](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/claude/model-cost-compare) — Estimate token cost across Opus, Sonnet, GLM-5.1, Minimax M2.7, local Gemma for a task
 - [openclaw-debugger](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/claude/openclaw-debugger) — 6-step diagnosis checklist when an OpenClaw agent is dead or misbehaving
 
-### Skills > [Gemma](./skills/gemma/) — Google AI Edge Gallery — Awesome OpenClaw Agents
+### Skills > Gemma — Google AI Edge Gallery — Awesome OpenClaw Agents
 
 - [code-explainer](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/code-explainer) — Paste code, get a plain English explanation
 - [commit-message](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/skills/gemma/commit-message) — Generate a conventional commit message from a change description
@@ -1246,7 +1246,7 @@ Generated catalog for the semantic `content/` library. Links point to reorganize
 - [**SEO Analyst**](https://crewclaw.com/create-agent?role=seo-specialist) — · · · ·
 - [Subscribe to the newsletter →](https://docs.google.com/forms/d/e/1FAIpQLSeIqBjV1LXnR2qQqGSGa-48rAveAmpSKVqlzLqDK2d4D4aVWg/viewform)
 
-### Subagents > [Claude](./subagents/claude/) — Claude Code subagents — Awesome OpenClaw Agents
+### Subagents > Claude — Claude Code subagents — Awesome OpenClaw Agents
 
 - [Browse all subagents →](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude)
 - [build-error-resolver](https://github.com/mergisi/awesome-openclaw-agents/blob/05820c51125e86a979432e21651d34dc9b14621f/subagents/claude/build-error-resolver) — Next.js / Vercel / Turbopack build failure diagnosis

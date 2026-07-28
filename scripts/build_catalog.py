@@ -241,7 +241,8 @@ def resource_entries(root: Path, manifest: dict, source_meta: dict, path_map: di
             heading_match = re.match(r"^(#{1,6})\s+(.+?)\s*$", line)
             if heading_match:
                 level = len(heading_match.group(1))
-                title = clean_ws(re.sub(r"[#`*_]+", "", heading_match.group(2)))
+                heading_raw = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", heading_match.group(2))
+                title = clean_ws(re.sub(r"[#`*_]+", "", heading_raw))
                 headings = [(lvl, h) for lvl, h in headings if lvl < level]
                 headings.append((level, title))
                 continue

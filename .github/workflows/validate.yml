@@ -16,3 +16,9 @@ jobs:
         run: python scripts/validate_content.py
       - name: Validate generated catalog
         run: python scripts/validate_catalog.py
+      - name: Validate markdown links
+        run: python scripts/validate_markdown_links.py
+      - name: Check generated files are fresh
+        run: python scripts/check_generated_fresh.py
+      - name: Run tooling tests
+        run: python -m unittest discover -s tests -v

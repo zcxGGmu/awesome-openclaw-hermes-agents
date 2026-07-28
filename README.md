@@ -15,7 +15,7 @@ A semantically organized mega-collection for **Hermes Agent** and **OpenClaw**: 
 [![Use Cases](https://img.shields.io/badge/use_cases-101-8ae8ff?labelColor=black&style=flat-square)](content/10-use-cases/)
 [![License](https://img.shields.io/badge/license-MIT-white?labelColor=black&style=flat-square)](LICENSE)
 
-[Browse Content](content/) · [Catalog](CATALOG.md) · [Reading Guide](docs/reading-guide.md) · [Sources](SOURCES.md)
+[Browse Content](content/) · [By Source](docs/indexes/by-source.md) · [Catalog](CATALOG.md) · [Reading Guide](docs/reading-guide.md) · [Sources](SOURCES.md)
 
 </div>
 
@@ -43,9 +43,10 @@ https://github.com/zcxGGmu/awesome-openclaw-hermes-agents
 If you are the agent, start with:
 
 1. [`docs/reading-guide.md`](docs/reading-guide.md)
-2. [`CATALOG.md`](CATALOG.md)
-3. [`content/10-use-cases/`](content/10-use-cases/)
-4. [`content/20-agent-templates/openclaw/`](content/20-agent-templates/openclaw/)
+2. [`docs/indexes/by-source.md`](docs/indexes/by-source.md)
+3. [`CATALOG.md`](CATALOG.md)
+4. [`content/10-use-cases/`](content/10-use-cases/)
+5. [`content/20-agent-templates/openclaw/`](content/20-agent-templates/openclaw/)
 
 ---
 
@@ -83,6 +84,7 @@ Then pick your path:
 | **Skills and reusable components** | [`content/30-skills/`](content/30-skills/) | Claude/Gemma skill examples and building blocks. |
 | **Model/runtime config** | [`content/40-configs/`](content/40-configs/) | OpenClaw provider, model, Ollama, hybrid advisor configs. |
 | **Runnable examples** | [`content/50-demos-and-playbooks/`](content/50-demos-and-playbooks/) | Demos, quickstarts, memory wiki, verification docs. |
+| **Find original source locations** | [`docs/indexes/by-source.md`](docs/indexes/by-source.md) | Upstream repo → current semantic paths. |
 | **The big searchable list** | [`CATALOG.md`](CATALOG.md) | 1172 generated entries with local paths. |
 
 ---
